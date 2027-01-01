@@ -114,7 +114,7 @@ def materialise(r, deck, folder):
             (site/filename).write_bytes(payload(data.read(key)))
         with (folder/'Input_sources.txt').open('w',encoding='utf8') as f:
             for filename,key in sorted(deck.items()):
-                note=data.getinfo(key).comment.decode('ascii')
+                note=data.read(key).partition(b'\n')[0].decode('ascii')
                 print(filename, note, file=f)
     shutil.copyfile(HOME/'Turbine'/'LICENSE.txt', folder/'Model_license.txt')
     return site
