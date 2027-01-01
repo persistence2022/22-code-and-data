@@ -1,0 +1,9 @@
+﻿method,U,H,paths,requests,event,count,total_deferred
+spectrum,20,4,32,128,false_low,2,2
+spectrum,20,5,30,120,false_low,4,3
+spectrum,22,4,39,156,false_low,5,2
+spectrum,22,5,27,108,false_low,6,6
+finite,20,4,32,128,false_low,0,13
+finite,20,5,30,120,false_low,1,13
+finite,22,4,39,156,false_low,1,11
+finite,22,5,27,108,false_low,0,19

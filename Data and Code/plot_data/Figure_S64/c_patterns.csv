@@ -1,0 +1,1501 @@
+﻿phase,reference,supports,tag,old_Nm,rank,minimum,patterns,failed_patterns,failed
+evaluation,joint,7.5,jt001,269158850,90,6,2,0,none
+evaluation,joint,7.5,jt002,269353540,91,6,2,0,none
+evaluation,joint,7.5,jt003,223180110,33,6,2,0,none
+evaluation,joint,7.5,jt004,246927230,66,6,2,0,none
+evaluation,joint,7.5,jt005,250015700,69,6,2,0,none
+evaluation,joint,7.5,jt006,236317120,54,6,2,0,none
+evaluation,joint,7.5,jt007,255460050,77,6,2,0,none
+evaluation,joint,7.5,jt008,280352130,95,6,2,0,none
+evaluation,joint,7.5,jt009,236873980,55,6,2,0,none
+evaluation,joint,7.5,jt010,254842720,75,6,2,0,none
+evaluation,joint,7.5,jt011,243006000,61,6,2,0,none
+evaluation,joint,7.5,jt012,257250340,79,6,2,0,none
+evaluation,joint,7.5,jt013,233745100,50,6,2,0,none
+evaluation,joint,7.5,jt014,281215200,96,6,2,0,none
+evaluation,joint,7.5,jt015,196440620,2,6,2,0,none
+evaluation,joint,7.5,jt016,257956820,81,6,2,0,none
+evaluation,joint,7.5,jt017,188002590,1,6,2,0,none
+evaluation,joint,7.5,jt018,231511740,49,6,2,2,all
+evaluation,joint,7.5,jt019,216411390,23,6,2,0,none
+evaluation,joint,7.5,jt020,214842690,19,6,2,0,none
+evaluation,joint,7.5,jt021,204760660,9,6,2,0,none
+evaluation,joint,7.5,jt022,228937020,44,6,2,0,none
+evaluation,joint,7.5,jt023,210874750,13,6,2,0,none
+evaluation,joint,7.5,jt024,263516660,86,6,2,0,none
+evaluation,joint,7.5,jt025,224412940,38,6,2,0,none
+evaluation,joint,7.5,jt026,213864060,17,6,2,0,none
+evaluation,joint,7.5,jt027,263711650,87,6,2,0,none
+evaluation,joint,7.5,jt028,231134980,47,6,2,0,none
+evaluation,joint,7.5,jt029,219025390,28,6,2,0,none
+evaluation,joint,7.5,jt030,224057970,36,6,2,0,none
+evaluation,joint,7.5,jt031,239092940,58,6,2,0,none
+evaluation,joint,7.5,jt032,230761730,46,6,2,2,all
+evaluation,joint,7.5,jt033,208792540,12,6,2,0,none
+evaluation,joint,7.5,jt034,203410500,7,6,2,0,none
+evaluation,joint,7.5,jt035,262060100,85,6,2,0,none
+evaluation,joint,7.5,jt036,223349540,35,6,2,0,none
+evaluation,joint,7.5,jt037,229907390,45,6,2,0,none
+evaluation,joint,7.5,jt038,231357060,48,6,2,2,all
+evaluation,joint,7.5,jt039,218494060,25,6,2,2,all
+evaluation,joint,7.5,jt040,218838690,26,6,2,0,none
+evaluation,joint,7.5,jt041,227124530,40,6,2,0,none
+evaluation,joint,7.5,jt042,238682130,57,6,2,0,none
+evaluation,joint,7.5,jt043,252237300,72,6,2,0,none
+evaluation,joint,7.5,jt044,228109090,42,6,2,0,none
+evaluation,joint,7.5,jt045,211452400,15,6,2,0,none
+evaluation,joint,7.5,jt046,252726750,74,6,2,0,none
+evaluation,joint,7.5,jt047,248602000,68,6,2,0,none
+evaluation,joint,7.5,jt048,206075010,10,6,2,0,none
+evaluation,joint,7.5,jt049,259244560,82,6,2,0,none
+evaluation,joint,7.5,jt050,329446430,100,6,2,0,none
+evaluation,joint,7.5,jt051,216316100,22,6,2,0,none
+evaluation,joint,7.5,jt052,212768930,16,6,2,0,none
+evaluation,joint,7.5,jt053,208316500,11,6,2,0,none
+evaluation,joint,7.5,jt054,266018980,88,6,2,0,none
+evaluation,joint,7.5,jt055,243784400,63,6,2,0,none
+evaluation,joint,7.5,jt056,216875760,24,6,2,0,none
+evaluation,joint,7.5,jt057,224251650,37,6,2,0,none
+evaluation,joint,7.5,jt058,287450340,97,6,2,0,none
+evaluation,joint,7.5,jt059,274655390,93,6,2,0,none
+evaluation,joint,7.5,jt060,198925580,3,6,2,0,none
+evaluation,joint,7.5,jt061,203085600,6,6,2,0,none
+evaluation,joint,7.5,jt062,252663660,73,6,2,0,none
+evaluation,joint,7.5,jt063,273883870,92,6,2,0,none
+evaluation,joint,7.5,jt064,199461410,4,6,2,0,none
+evaluation,joint,7.5,jt065,274856700,94,6,2,0,none
+evaluation,joint,7.5,jt066,227566190,41,6,2,0,none
+evaluation,joint,7.5,jt067,215134240,20,6,2,0,none
+evaluation,joint,7.5,jt068,200900450,5,6,2,0,none
+evaluation,joint,7.5,jt069,244113950,64,6,2,0,none
+evaluation,joint,7.5,jt070,224976060,39,6,2,0,none
+evaluation,joint,7.5,jt071,257455810,80,6,2,0,none
+evaluation,joint,7.5,jt072,260496300,83,6,2,0,none
+evaluation,joint,7.5,jt073,235314780,53,6,2,0,none
+evaluation,joint,7.5,jt074,257073630,78,6,2,0,none
+evaluation,joint,7.5,jt075,204524430,8,6,2,0,none
+evaluation,joint,7.5,jt076,244481220,65,6,2,0,none
+evaluation,joint,7.5,jt077,255064620,76,6,2,0,none
+evaluation,joint,7.5,jt078,219811490,30,6,2,0,none
+evaluation,joint,7.5,jt079,237326260,56,6,2,0,none
+evaluation,joint,7.5,jt080,240252880,60,6,2,0,none
+evaluation,joint,7.5,jt081,214610000,18,6,2,0,none
+evaluation,joint,7.5,jt082,287986750,99,6,2,0,none
+evaluation,joint,7.5,jt083,261383090,84,6,2,0,none
+evaluation,joint,7.5,jt084,247327780,67,6,2,0,none
+evaluation,joint,7.5,jt085,215381570,21,6,2,0,none
+evaluation,joint,7.5,jt086,234654340,51,6,2,0,none
+evaluation,joint,7.5,jt087,250469420,71,6,2,0,none
+evaluation,joint,7.5,jt088,211363920,14,6,2,0,none
+evaluation,joint,7.5,jt089,221984050,32,6,2,2,all
+evaluation,joint,7.5,jt090,219602260,29,6,2,0,none
+evaluation,joint,7.5,jt091,239093280,59,6,2,0,none
+evaluation,joint,7.5,jt092,221728850,31,6,2,0,none
+evaluation,joint,7.5,jt093,250399060,70,6,2,0,none
+evaluation,joint,7.5,jt094,287780960,98,6,2,0,none
+evaluation,joint,7.5,jt095,266416430,89,6,2,0,none
+evaluation,joint,7.5,jt096,235202740,52,6,2,2,all
+evaluation,joint,7.5,jt097,223234180,34,6,2,0,none
+evaluation,joint,7.5,jt098,243724940,62,6,2,0,none
+evaluation,joint,7.5,jt099,218972340,27,6,2,0,none
+evaluation,joint,7.5,jt100,228146740,43,6,2,0,none
+evaluation,joint,10,jt001,269158850,90,8,10,0,none
+evaluation,joint,10,jt002,269353540,91,8,10,0,none
+evaluation,joint,10,jt003,223180110,33,8,10,0,none
+evaluation,joint,10,jt004,246927230,66,8,10,0,none
+evaluation,joint,10,jt005,250015700,69,8,10,0,none
+evaluation,joint,10,jt006,236317120,54,8,10,0,none
+evaluation,joint,10,jt007,255460050,77,8,10,0,none
+evaluation,joint,10,jt008,280352130,95,8,10,0,none
+evaluation,joint,10,jt009,236873980,55,8,10,0,none
+evaluation,joint,10,jt010,254842720,75,8,10,0,none
+evaluation,joint,10,jt011,243006000,61,8,10,0,none
+evaluation,joint,10,jt012,257250340,79,8,10,0,none
+evaluation,joint,10,jt013,233745100,50,8,10,0,none
+evaluation,joint,10,jt014,281215200,96,8,10,0,none
+evaluation,joint,10,jt015,196440620,2,8,10,0,none
+evaluation,joint,10,jt016,257956820,81,8,10,0,none
+evaluation,joint,10,jt017,188002590,1,8,10,0,none
+evaluation,joint,10,jt018,231511740,49,8,10,10,all
+evaluation,joint,10,jt019,216411390,23,8,10,0,none
+evaluation,joint,10,jt020,214842690,19,8,10,0,none
+evaluation,joint,10,jt021,204760660,9,8,10,0,none
+evaluation,joint,10,jt022,228937020,44,8,10,0,none
+evaluation,joint,10,jt023,210874750,13,8,10,0,none
+evaluation,joint,10,jt024,263516660,86,8,10,0,none
+evaluation,joint,10,jt025,224412940,38,8,10,0,none
+evaluation,joint,10,jt026,213864060,17,8,10,0,none
+evaluation,joint,10,jt027,263711650,87,8,10,0,none
+evaluation,joint,10,jt028,231134980,47,8,10,0,none
+evaluation,joint,10,jt029,219025390,28,8,10,0,none
+evaluation,joint,10,jt030,224057970,36,8,10,0,none
+evaluation,joint,10,jt031,239092940,58,8,10,0,none
+evaluation,joint,10,jt032,230761730,46,8,10,10,all
+evaluation,joint,10,jt033,208792540,12,8,10,0,none
+evaluation,joint,10,jt034,203410500,7,8,10,0,none
+evaluation,joint,10,jt035,262060100,85,8,10,0,none
+evaluation,joint,10,jt036,223349540,35,8,10,6,some
+evaluation,joint,10,jt037,229907390,45,8,10,10,all
+evaluation,joint,10,jt038,231357060,48,8,10,10,all
+evaluation,joint,10,jt039,218494060,25,8,10,10,all
+evaluation,joint,10,jt040,218838690,26,8,10,0,none
+evaluation,joint,10,jt041,227124530,40,8,10,0,none
+evaluation,joint,10,jt042,238682130,57,8,10,0,none
+evaluation,joint,10,jt043,252237300,72,8,10,0,none
+evaluation,joint,10,jt044,228109090,42,8,10,10,all
+evaluation,joint,10,jt045,211452400,15,8,10,0,none
+evaluation,joint,10,jt046,252726750,74,8,10,0,none
+evaluation,joint,10,jt047,248602000,68,8,10,0,none
+evaluation,joint,10,jt048,206075010,10,8,10,0,none
+evaluation,joint,10,jt049,259244560,82,8,10,0,none
+evaluation,joint,10,jt050,329446430,100,8,10,0,none
+evaluation,joint,10,jt051,216316100,22,8,10,0,none
+evaluation,joint,10,jt052,212768930,16,8,10,0,none
+evaluation,joint,10,jt053,208316500,11,8,10,0,none
+evaluation,joint,10,jt054,266018980,88,8,10,0,none
+evaluation,joint,10,jt055,243784400,63,8,10,0,none
+evaluation,joint,10,jt056,216875760,24,8,10,0,none
+evaluation,joint,10,jt057,224251650,37,8,10,0,none
+evaluation,joint,10,jt058,287450340,97,8,10,0,none
+evaluation,joint,10,jt059,274655390,93,8,10,0,none
+evaluation,joint,10,jt060,198925580,3,8,10,0,none
+evaluation,joint,10,jt061,203085600,6,8,10,0,none
+evaluation,joint,10,jt062,252663660,73,8,10,0,none
+evaluation,joint,10,jt063,273883870,92,8,10,0,none
+evaluation,joint,10,jt064,199461410,4,8,10,0,none
+evaluation,joint,10,jt065,274856700,94,8,10,0,none
+evaluation,joint,10,jt066,227566190,41,8,10,0,none
+evaluation,joint,10,jt067,215134240,20,8,10,0,none
+evaluation,joint,10,jt068,200900450,5,8,10,0,none
+evaluation,joint,10,jt069,244113950,64,8,10,0,none
+evaluation,joint,10,jt070,224976060,39,8,10,0,none
+evaluation,joint,10,jt071,257455810,80,8,10,0,none
+evaluation,joint,10,jt072,260496300,83,8,10,0,none
+evaluation,joint,10,jt073,235314780,53,8,10,0,none
+evaluation,joint,10,jt074,257073630,78,8,10,0,none
+evaluation,joint,10,jt075,204524430,8,8,10,0,none
+evaluation,joint,10,jt076,244481220,65,8,10,0,none
+evaluation,joint,10,jt077,255064620,76,8,10,0,none
+evaluation,joint,10,jt078,219811490,30,8,10,0,none
+evaluation,joint,10,jt079,237326260,56,8,10,0,none
+evaluation,joint,10,jt080,240252880,60,8,10,0,none
+evaluation,joint,10,jt081,214610000,18,8,10,0,none
+evaluation,joint,10,jt082,287986750,99,8,10,0,none
+evaluation,joint,10,jt083,261383090,84,8,10,0,none
+evaluation,joint,10,jt084,247327780,67,8,10,0,none
+evaluation,joint,10,jt085,215381570,21,8,10,0,none
+evaluation,joint,10,jt086,234654340,51,8,10,0,none
+evaluation,joint,10,jt087,250469420,71,8,10,0,none
+evaluation,joint,10,jt088,211363920,14,8,10,0,none
+evaluation,joint,10,jt089,221984050,32,8,10,4,some
+evaluation,joint,10,jt090,219602260,29,8,10,0,none
+evaluation,joint,10,jt091,239093280,59,8,10,0,none
+evaluation,joint,10,jt092,221728850,31,8,10,0,none
+evaluation,joint,10,jt093,250399060,70,8,10,0,none
+evaluation,joint,10,jt094,287780960,98,8,10,0,none
+evaluation,joint,10,jt095,266416430,89,8,10,0,none
+evaluation,joint,10,jt096,235202740,52,8,10,10,all
+evaluation,joint,10,jt097,223234180,34,8,10,0,none
+evaluation,joint,10,jt098,243724940,62,8,10,0,none
+evaluation,joint,10,jt099,218972340,27,8,10,0,none
+evaluation,joint,10,jt100,228146740,43,8,10,0,none
+evaluation,joint,22.5,jt001,269158850,90,14,1,0,none
+evaluation,joint,22.5,jt002,269353540,91,14,1,0,none
+evaluation,joint,22.5,jt003,223180110,33,14,1,0,none
+evaluation,joint,22.5,jt004,246927230,66,14,1,0,none
+evaluation,joint,22.5,jt005,250015700,69,14,1,0,none
+evaluation,joint,22.5,jt006,236317120,54,14,1,1,all
+evaluation,joint,22.5,jt007,255460050,77,14,1,0,none
+evaluation,joint,22.5,jt008,280352130,95,14,1,0,none
+evaluation,joint,22.5,jt009,236873980,55,14,1,1,all
+evaluation,joint,22.5,jt010,254842720,75,14,1,0,none
+evaluation,joint,22.5,jt011,243006000,61,14,1,0,none
+evaluation,joint,22.5,jt012,257250340,79,14,1,0,none
+evaluation,joint,22.5,jt013,233745100,50,14,1,1,all
+evaluation,joint,22.5,jt014,281215200,96,14,1,0,none
+evaluation,joint,22.5,jt015,196440620,2,14,1,0,none
+evaluation,joint,22.5,jt016,257956820,81,14,1,0,none
+evaluation,joint,22.5,jt017,188002590,1,14,1,0,none
+evaluation,joint,22.5,jt018,231511740,49,14,1,0,none
+evaluation,joint,22.5,jt019,216411390,23,14,1,0,none
+evaluation,joint,22.5,jt020,214842690,19,14,1,0,none
+evaluation,joint,22.5,jt021,204760660,9,14,1,0,none
+evaluation,joint,22.5,jt022,228937020,44,14,1,0,none
+evaluation,joint,22.5,jt023,210874750,13,14,1,0,none
+evaluation,joint,22.5,jt024,263516660,86,14,1,0,none
+evaluation,joint,22.5,jt025,224412940,38,14,1,1,all
+evaluation,joint,22.5,jt026,213864060,17,14,1,0,none
+evaluation,joint,22.5,jt027,263711650,87,14,1,0,none
+evaluation,joint,22.5,jt028,231134980,47,14,1,0,none
+evaluation,joint,22.5,jt029,219025390,28,14,1,0,none
+evaluation,joint,22.5,jt030,224057970,36,14,1,0,none
+evaluation,joint,22.5,jt031,239092940,58,14,1,0,none
+evaluation,joint,22.5,jt032,230761730,46,14,1,0,none
+evaluation,joint,22.5,jt033,208792540,12,14,1,1,all
+evaluation,joint,22.5,jt034,203410500,7,14,1,0,none
+evaluation,joint,22.5,jt035,262060100,85,14,1,0,none
+evaluation,joint,22.5,jt036,223349540,35,14,1,1,all
+evaluation,joint,22.5,jt037,229907390,45,14,1,1,all
+evaluation,joint,22.5,jt038,231357060,48,14,1,0,none
+evaluation,joint,22.5,jt039,218494060,25,14,1,0,none
+evaluation,joint,22.5,jt040,218838690,26,14,1,0,none
+evaluation,joint,22.5,jt041,227124530,40,14,1,1,all
+evaluation,joint,22.5,jt042,238682130,57,14,1,0,none
+evaluation,joint,22.5,jt043,252237300,72,14,1,0,none
+evaluation,joint,22.5,jt044,228109090,42,14,1,0,none
+evaluation,joint,22.5,jt045,211452400,15,14,1,0,none
+evaluation,joint,22.5,jt046,252726750,74,14,1,0,none
+evaluation,joint,22.5,jt047,248602000,68,14,1,0,none
+evaluation,joint,22.5,jt048,206075010,10,14,1,0,none
+evaluation,joint,22.5,jt049,259244560,82,14,1,0,none
+evaluation,joint,22.5,jt050,329446430,100,14,1,0,none
+evaluation,joint,22.5,jt051,216316100,22,14,1,0,none
+evaluation,joint,22.5,jt052,212768930,16,14,1,0,none
+evaluation,joint,22.5,jt053,208316500,11,14,1,1,all
+evaluation,joint,22.5,jt054,266018980,88,14,1,0,none
+evaluation,joint,22.5,jt055,243784400,63,14,1,0,none
+evaluation,joint,22.5,jt056,216875760,24,14,1,0,none
+evaluation,joint,22.5,jt057,224251650,37,14,1,0,none
+evaluation,joint,22.5,jt058,287450340,97,14,1,0,none
+evaluation,joint,22.5,jt059,274655390,93,14,1,0,none
+evaluation,joint,22.5,jt060,198925580,3,14,1,0,none
+evaluation,joint,22.5,jt061,203085600,6,14,1,1,all
+evaluation,joint,22.5,jt062,252663660,73,14,1,0,none
+evaluation,joint,22.5,jt063,273883870,92,14,1,0,none
+evaluation,joint,22.5,jt064,199461410,4,14,1,0,none
+evaluation,joint,22.5,jt065,274856700,94,14,1,0,none
+evaluation,joint,22.5,jt066,227566190,41,14,1,1,all
+evaluation,joint,22.5,jt067,215134240,20,14,1,0,none
+evaluation,joint,22.5,jt068,200900450,5,14,1,0,none
+evaluation,joint,22.5,jt069,244113950,64,14,1,1,all
+evaluation,joint,22.5,jt070,224976060,39,14,1,0,none
+evaluation,joint,22.5,jt071,257455810,80,14,1,0,none
+evaluation,joint,22.5,jt072,260496300,83,14,1,0,none
+evaluation,joint,22.5,jt073,235314780,53,14,1,0,none
+evaluation,joint,22.5,jt074,257073630,78,14,1,0,none
+evaluation,joint,22.5,jt075,204524430,8,14,1,0,none
+evaluation,joint,22.5,jt076,244481220,65,14,1,0,none
+evaluation,joint,22.5,jt077,255064620,76,14,1,0,none
+evaluation,joint,22.5,jt078,219811490,30,14,1,0,none
+evaluation,joint,22.5,jt079,237326260,56,14,1,1,all
+evaluation,joint,22.5,jt080,240252880,60,14,1,0,none
+evaluation,joint,22.5,jt081,214610000,18,14,1,0,none
+evaluation,joint,22.5,jt082,287986750,99,14,1,0,none
+evaluation,joint,22.5,jt083,261383090,84,14,1,0,none
+evaluation,joint,22.5,jt084,247327780,67,14,1,0,none
+evaluation,joint,22.5,jt085,215381570,21,14,1,0,none
+evaluation,joint,22.5,jt086,234654340,51,14,1,0,none
+evaluation,joint,22.5,jt087,250469420,71,14,1,0,none
+evaluation,joint,22.5,jt088,211363920,14,14,1,0,none
+evaluation,joint,22.5,jt089,221984050,32,14,1,0,none
+evaluation,joint,22.5,jt090,219602260,29,14,1,0,none
+evaluation,joint,22.5,jt091,239093280,59,14,1,0,none
+evaluation,joint,22.5,jt092,221728850,31,14,1,0,none
+evaluation,joint,22.5,jt093,250399060,70,14,1,0,none
+evaluation,joint,22.5,jt094,287780960,98,14,1,0,none
+evaluation,joint,22.5,jt095,266416430,89,14,1,0,none
+evaluation,joint,22.5,jt096,235202740,52,14,1,0,none
+evaluation,joint,22.5,jt097,223234180,34,14,1,1,all
+evaluation,joint,22.5,jt098,243724940,62,14,1,0,none
+evaluation,joint,22.5,jt099,218972340,27,14,1,0,none
+evaluation,joint,22.5,jt100,228146740,43,14,1,0,none
+evaluation,joint,30,jt001,269158850,90,15,2,0,none
+evaluation,joint,30,jt002,269353540,91,15,2,0,none
+evaluation,joint,30,jt003,223180110,33,15,2,0,none
+evaluation,joint,30,jt004,246927230,66,15,2,0,none
+evaluation,joint,30,jt005,250015700,69,15,2,2,all
+evaluation,joint,30,jt006,236317120,54,15,2,0,none
+evaluation,joint,30,jt007,255460050,77,15,2,0,none
+evaluation,joint,30,jt008,280352130,95,15,2,0,none
+evaluation,joint,30,jt009,236873980,55,15,2,2,all
+evaluation,joint,30,jt010,254842720,75,15,2,0,none
+evaluation,joint,30,jt011,243006000,61,15,2,2,all
+evaluation,joint,30,jt012,257250340,79,15,2,0,none
+evaluation,joint,30,jt013,233745100,50,15,2,2,all
+evaluation,joint,30,jt014,281215200,96,15,2,0,none
+evaluation,joint,30,jt015,196440620,2,15,2,2,all
+evaluation,joint,30,jt016,257956820,81,15,2,0,none
+evaluation,joint,30,jt017,188002590,1,15,2,0,none
+evaluation,joint,30,jt018,231511740,49,15,2,0,none
+evaluation,joint,30,jt019,216411390,23,15,2,1,some
+evaluation,joint,30,jt020,214842690,19,15,2,0,none
+evaluation,joint,30,jt021,204760660,9,15,2,0,none
+evaluation,joint,30,jt022,228937020,44,15,2,0,none
+evaluation,joint,30,jt023,210874750,13,15,2,0,none
+evaluation,joint,30,jt024,263516660,86,15,2,0,none
+evaluation,joint,30,jt025,224412940,38,15,2,2,all
+evaluation,joint,30,jt026,213864060,17,15,2,0,none
+evaluation,joint,30,jt027,263711650,87,15,2,0,none
+evaluation,joint,30,jt028,231134980,47,15,2,0,none
+evaluation,joint,30,jt029,219025390,28,15,2,0,none
+evaluation,joint,30,jt030,224057970,36,15,2,0,none
+evaluation,joint,30,jt031,239092940,58,15,2,0,none
+evaluation,joint,30,jt032,230761730,46,15,2,0,none
+evaluation,joint,30,jt033,208792540,12,15,2,2,all
+evaluation,joint,30,jt034,203410500,7,15,2,0,none
+evaluation,joint,30,jt035,262060100,85,15,2,0,none
+evaluation,joint,30,jt036,223349540,35,15,2,2,all
+evaluation,joint,30,jt037,229907390,45,15,2,2,all
+evaluation,joint,30,jt038,231357060,48,15,2,0,none
+evaluation,joint,30,jt039,218494060,25,15,2,0,none
+evaluation,joint,30,jt040,218838690,26,15,2,0,none
+evaluation,joint,30,jt041,227124530,40,15,2,2,all
+evaluation,joint,30,jt042,238682130,57,15,2,0,none
+evaluation,joint,30,jt043,252237300,72,15,2,0,none
+evaluation,joint,30,jt044,228109090,42,15,2,0,none
+evaluation,joint,30,jt045,211452400,15,15,2,0,none
+evaluation,joint,30,jt046,252726750,74,15,2,0,none
+evaluation,joint,30,jt047,248602000,68,15,2,0,none
+evaluation,joint,30,jt048,206075010,10,15,2,0,none
+evaluation,joint,30,jt049,259244560,82,15,2,0,none
+evaluation,joint,30,jt050,329446430,100,15,2,0,none
+evaluation,joint,30,jt051,216316100,22,15,2,0,none
+evaluation,joint,30,jt052,212768930,16,15,2,0,none
+evaluation,joint,30,jt053,208316500,11,15,2,2,all
+evaluation,joint,30,jt054,266018980,88,15,2,0,none
+evaluation,joint,30,jt055,243784400,63,15,2,0,none
+evaluation,joint,30,jt056,216875760,24,15,2,1,some
+evaluation,joint,30,jt057,224251650,37,15,2,0,none
+evaluation,joint,30,jt058,287450340,97,15,2,0,none
+evaluation,joint,30,jt059,274655390,93,15,2,0,none
+evaluation,joint,30,jt060,198925580,3,15,2,0,none
+evaluation,joint,30,jt061,203085600,6,15,2,2,all
+evaluation,joint,30,jt062,252663660,73,15,2,0,none
+evaluation,joint,30,jt063,273883870,92,15,2,0,none
+evaluation,joint,30,jt064,199461410,4,15,2,0,none
+evaluation,joint,30,jt065,274856700,94,15,2,0,none
+evaluation,joint,30,jt066,227566190,41,15,2,0,none
+evaluation,joint,30,jt067,215134240,20,15,2,0,none
+evaluation,joint,30,jt068,200900450,5,15,2,0,none
+evaluation,joint,30,jt069,244113950,64,15,2,0,none
+evaluation,joint,30,jt070,224976060,39,15,2,0,none
+evaluation,joint,30,jt071,257455810,80,15,2,0,none
+evaluation,joint,30,jt072,260496300,83,15,2,0,none
+evaluation,joint,30,jt073,235314780,53,15,2,0,none
+evaluation,joint,30,jt074,257073630,78,15,2,0,none
+evaluation,joint,30,jt075,204524430,8,15,2,0,none
+evaluation,joint,30,jt076,244481220,65,15,2,0,none
+evaluation,joint,30,jt077,255064620,76,15,2,0,none
+evaluation,joint,30,jt078,219811490,30,15,2,0,none
+evaluation,joint,30,jt079,237326260,56,15,2,2,all
+evaluation,joint,30,jt080,240252880,60,15,2,0,none
+evaluation,joint,30,jt081,214610000,18,15,2,2,all
+evaluation,joint,30,jt082,287986750,99,15,2,0,none
+evaluation,joint,30,jt083,261383090,84,15,2,0,none
+evaluation,joint,30,jt084,247327780,67,15,2,0,none
+evaluation,joint,30,jt085,215381570,21,15,2,0,none
+evaluation,joint,30,jt086,234654340,51,15,2,0,none
+evaluation,joint,30,jt087,250469420,71,15,2,0,none
+evaluation,joint,30,jt088,211363920,14,15,2,0,none
+evaluation,joint,30,jt089,221984050,32,15,2,0,none
+evaluation,joint,30,jt090,219602260,29,15,2,0,none
+evaluation,joint,30,jt091,239093280,59,15,2,0,none
+evaluation,joint,30,jt092,221728850,31,15,2,0,none
+evaluation,joint,30,jt093,250399060,70,15,2,0,none
+evaluation,joint,30,jt094,287780960,98,15,2,0,none
+evaluation,joint,30,jt095,266416430,89,15,2,0,none
+evaluation,joint,30,jt096,235202740,52,15,2,0,none
+evaluation,joint,30,jt097,223234180,34,15,2,0,none
+evaluation,joint,30,jt098,243724940,62,15,2,0,none
+evaluation,joint,30,jt099,218972340,27,15,2,0,none
+evaluation,joint,30,jt100,228146740,43,15,2,0,none
+evaluation,joint,7.5 10,jt001,269158850,90,8,8,0,none
+evaluation,joint,7.5 10,jt002,269353540,91,8,8,0,none
+evaluation,joint,7.5 10,jt003,223180110,33,8,8,0,none
+evaluation,joint,7.5 10,jt004,246927230,66,8,8,0,none
+evaluation,joint,7.5 10,jt005,250015700,69,8,8,0,none
+evaluation,joint,7.5 10,jt006,236317120,54,8,8,0,none
+evaluation,joint,7.5 10,jt007,255460050,77,8,8,0,none
+evaluation,joint,7.5 10,jt008,280352130,95,8,8,0,none
+evaluation,joint,7.5 10,jt009,236873980,55,8,8,0,none
+evaluation,joint,7.5 10,jt010,254842720,75,8,8,0,none
+evaluation,joint,7.5 10,jt011,243006000,61,8,8,0,none
+evaluation,joint,7.5 10,jt012,257250340,79,8,8,0,none
+evaluation,joint,7.5 10,jt013,233745100,50,8,8,0,none
+evaluation,joint,7.5 10,jt014,281215200,96,8,8,0,none
+evaluation,joint,7.5 10,jt015,196440620,2,8,8,0,none
+evaluation,joint,7.5 10,jt016,257956820,81,8,8,0,none
+evaluation,joint,7.5 10,jt017,188002590,1,8,8,0,none
+evaluation,joint,7.5 10,jt018,231511740,49,8,8,8,all
+evaluation,joint,7.5 10,jt019,216411390,23,8,8,0,none
+evaluation,joint,7.5 10,jt020,214842690,19,8,8,0,none
+evaluation,joint,7.5 10,jt021,204760660,9,8,8,0,none
+evaluation,joint,7.5 10,jt022,228937020,44,8,8,0,none
+evaluation,joint,7.5 10,jt023,210874750,13,8,8,0,none
+evaluation,joint,7.5 10,jt024,263516660,86,8,8,0,none
+evaluation,joint,7.5 10,jt025,224412940,38,8,8,0,none
+evaluation,joint,7.5 10,jt026,213864060,17,8,8,0,none
+evaluation,joint,7.5 10,jt027,263711650,87,8,8,0,none
+evaluation,joint,7.5 10,jt028,231134980,47,8,8,0,none
+evaluation,joint,7.5 10,jt029,219025390,28,8,8,0,none
+evaluation,joint,7.5 10,jt030,224057970,36,8,8,0,none
+evaluation,joint,7.5 10,jt031,239092940,58,8,8,0,none
+evaluation,joint,7.5 10,jt032,230761730,46,8,8,8,all
+evaluation,joint,7.5 10,jt033,208792540,12,8,8,0,none
+evaluation,joint,7.5 10,jt034,203410500,7,8,8,0,none
+evaluation,joint,7.5 10,jt035,262060100,85,8,8,0,none
+evaluation,joint,7.5 10,jt036,223349540,35,8,8,0,none
+evaluation,joint,7.5 10,jt037,229907390,45,8,8,8,all
+evaluation,joint,7.5 10,jt038,231357060,48,8,8,8,all
+evaluation,joint,7.5 10,jt039,218494060,25,8,8,8,all
+evaluation,joint,7.5 10,jt040,218838690,26,8,8,0,none
+evaluation,joint,7.5 10,jt041,227124530,40,8,8,0,none
+evaluation,joint,7.5 10,jt042,238682130,57,8,8,0,none
+evaluation,joint,7.5 10,jt043,252237300,72,8,8,0,none
+evaluation,joint,7.5 10,jt044,228109090,42,8,8,8,all
+evaluation,joint,7.5 10,jt045,211452400,15,8,8,0,none
+evaluation,joint,7.5 10,jt046,252726750,74,8,8,0,none
+evaluation,joint,7.5 10,jt047,248602000,68,8,8,0,none
+evaluation,joint,7.5 10,jt048,206075010,10,8,8,0,none
+evaluation,joint,7.5 10,jt049,259244560,82,8,8,0,none
+evaluation,joint,7.5 10,jt050,329446430,100,8,8,0,none
+evaluation,joint,7.5 10,jt051,216316100,22,8,8,0,none
+evaluation,joint,7.5 10,jt052,212768930,16,8,8,0,none
+evaluation,joint,7.5 10,jt053,208316500,11,8,8,0,none
+evaluation,joint,7.5 10,jt054,266018980,88,8,8,0,none
+evaluation,joint,7.5 10,jt055,243784400,63,8,8,0,none
+evaluation,joint,7.5 10,jt056,216875760,24,8,8,0,none
+evaluation,joint,7.5 10,jt057,224251650,37,8,8,0,none
+evaluation,joint,7.5 10,jt058,287450340,97,8,8,0,none
+evaluation,joint,7.5 10,jt059,274655390,93,8,8,0,none
+evaluation,joint,7.5 10,jt060,198925580,3,8,8,0,none
+evaluation,joint,7.5 10,jt061,203085600,6,8,8,0,none
+evaluation,joint,7.5 10,jt062,252663660,73,8,8,0,none
+evaluation,joint,7.5 10,jt063,273883870,92,8,8,0,none
+evaluation,joint,7.5 10,jt064,199461410,4,8,8,0,none
+evaluation,joint,7.5 10,jt065,274856700,94,8,8,0,none
+evaluation,joint,7.5 10,jt066,227566190,41,8,8,0,none
+evaluation,joint,7.5 10,jt067,215134240,20,8,8,0,none
+evaluation,joint,7.5 10,jt068,200900450,5,8,8,0,none
+evaluation,joint,7.5 10,jt069,244113950,64,8,8,0,none
+evaluation,joint,7.5 10,jt070,224976060,39,8,8,0,none
+evaluation,joint,7.5 10,jt071,257455810,80,8,8,0,none
+evaluation,joint,7.5 10,jt072,260496300,83,8,8,0,none
+evaluation,joint,7.5 10,jt073,235314780,53,8,8,0,none
+evaluation,joint,7.5 10,jt074,257073630,78,8,8,0,none
+evaluation,joint,7.5 10,jt075,204524430,8,8,8,0,none
+evaluation,joint,7.5 10,jt076,244481220,65,8,8,0,none
+evaluation,joint,7.5 10,jt077,255064620,76,8,8,0,none
+evaluation,joint,7.5 10,jt078,219811490,30,8,8,0,none
+evaluation,joint,7.5 10,jt079,237326260,56,8,8,0,none
+evaluation,joint,7.5 10,jt080,240252880,60,8,8,0,none
+evaluation,joint,7.5 10,jt081,214610000,18,8,8,0,none
+evaluation,joint,7.5 10,jt082,287986750,99,8,8,0,none
+evaluation,joint,7.5 10,jt083,261383090,84,8,8,0,none
+evaluation,joint,7.5 10,jt084,247327780,67,8,8,0,none
+evaluation,joint,7.5 10,jt085,215381570,21,8,8,0,none
+evaluation,joint,7.5 10,jt086,234654340,51,8,8,0,none
+evaluation,joint,7.5 10,jt087,250469420,71,8,8,0,none
+evaluation,joint,7.5 10,jt088,211363920,14,8,8,0,none
+evaluation,joint,7.5 10,jt089,221984050,32,8,8,8,all
+evaluation,joint,7.5 10,jt090,219602260,29,8,8,0,none
+evaluation,joint,7.5 10,jt091,239093280,59,8,8,0,none
+evaluation,joint,7.5 10,jt092,221728850,31,8,8,0,none
+evaluation,joint,7.5 10,jt093,250399060,70,8,8,0,none
+evaluation,joint,7.5 10,jt094,287780960,98,8,8,0,none
+evaluation,joint,7.5 10,jt095,266416430,89,8,8,0,none
+evaluation,joint,7.5 10,jt096,235202740,52,8,8,8,all
+evaluation,joint,7.5 10,jt097,223234180,34,8,8,0,none
+evaluation,joint,7.5 10,jt098,243724940,62,8,8,0,none
+evaluation,joint,7.5 10,jt099,218972340,27,8,8,0,none
+evaluation,joint,7.5 10,jt100,228146740,43,8,8,0,none
+evaluation,joint,7.5 22.5,jt001,269158850,90,17,50,0,none
+evaluation,joint,7.5 22.5,jt002,269353540,91,17,50,0,none
+evaluation,joint,7.5 22.5,jt003,223180110,33,17,50,2,some
+evaluation,joint,7.5 22.5,jt004,246927230,66,17,50,0,none
+evaluation,joint,7.5 22.5,jt005,250015700,69,17,50,0,none
+evaluation,joint,7.5 22.5,jt006,236317120,54,17,50,50,all
+evaluation,joint,7.5 22.5,jt007,255460050,77,17,50,0,none
+evaluation,joint,7.5 22.5,jt008,280352130,95,17,50,0,none
+evaluation,joint,7.5 22.5,jt009,236873980,55,17,50,50,all
+evaluation,joint,7.5 22.5,jt010,254842720,75,17,50,0,none
+evaluation,joint,7.5 22.5,jt011,243006000,61,17,50,0,none
+evaluation,joint,7.5 22.5,jt012,257250340,79,17,50,0,none
+evaluation,joint,7.5 22.5,jt013,233745100,50,17,50,50,all
+evaluation,joint,7.5 22.5,jt014,281215200,96,17,50,0,none
+evaluation,joint,7.5 22.5,jt015,196440620,2,17,50,0,none
+evaluation,joint,7.5 22.5,jt016,257956820,81,17,50,0,none
+evaluation,joint,7.5 22.5,jt017,188002590,1,17,50,0,none
+evaluation,joint,7.5 22.5,jt018,231511740,49,17,50,0,none
+evaluation,joint,7.5 22.5,jt019,216411390,23,17,50,0,none
+evaluation,joint,7.5 22.5,jt020,214842690,19,17,50,0,none
+evaluation,joint,7.5 22.5,jt021,204760660,9,17,50,0,none
+evaluation,joint,7.5 22.5,jt022,228937020,44,17,50,0,none
+evaluation,joint,7.5 22.5,jt023,210874750,13,17,50,0,none
+evaluation,joint,7.5 22.5,jt024,263516660,86,17,50,0,none
+evaluation,joint,7.5 22.5,jt025,224412940,38,17,50,50,all
+evaluation,joint,7.5 22.5,jt026,213864060,17,17,50,0,none
+evaluation,joint,7.5 22.5,jt027,263711650,87,17,50,0,none
+evaluation,joint,7.5 22.5,jt028,231134980,47,17,50,0,none
+evaluation,joint,7.5 22.5,jt029,219025390,28,17,50,0,none
+evaluation,joint,7.5 22.5,jt030,224057970,36,17,50,36,some
+evaluation,joint,7.5 22.5,jt031,239092940,58,17,50,0,none
+evaluation,joint,7.5 22.5,jt032,230761730,46,17,50,0,none
+evaluation,joint,7.5 22.5,jt033,208792540,12,17,50,50,all
+evaluation,joint,7.5 22.5,jt034,203410500,7,17,50,0,none
+evaluation,joint,7.5 22.5,jt035,262060100,85,17,50,0,none
+evaluation,joint,7.5 22.5,jt036,223349540,35,17,50,48,some
+evaluation,joint,7.5 22.5,jt037,229907390,45,17,50,50,all
+evaluation,joint,7.5 22.5,jt038,231357060,48,17,50,0,none
+evaluation,joint,7.5 22.5,jt039,218494060,25,17,50,50,all
+evaluation,joint,7.5 22.5,jt040,218838690,26,17,50,0,none
+evaluation,joint,7.5 22.5,jt041,227124530,40,17,50,50,all
+evaluation,joint,7.5 22.5,jt042,238682130,57,17,50,0,none
+evaluation,joint,7.5 22.5,jt043,252237300,72,17,50,0,none
+evaluation,joint,7.5 22.5,jt044,228109090,42,17,50,0,none
+evaluation,joint,7.5 22.5,jt045,211452400,15,17,50,0,none
+evaluation,joint,7.5 22.5,jt046,252726750,74,17,50,0,none
+evaluation,joint,7.5 22.5,jt047,248602000,68,17,50,0,none
+evaluation,joint,7.5 22.5,jt048,206075010,10,17,50,0,none
+evaluation,joint,7.5 22.5,jt049,259244560,82,17,50,0,none
+evaluation,joint,7.5 22.5,jt050,329446430,100,17,50,0,none
+evaluation,joint,7.5 22.5,jt051,216316100,22,17,50,0,none
+evaluation,joint,7.5 22.5,jt052,212768930,16,17,50,0,none
+evaluation,joint,7.5 22.5,jt053,208316500,11,17,50,50,all
+evaluation,joint,7.5 22.5,jt054,266018980,88,17,50,0,none
+evaluation,joint,7.5 22.5,jt055,243784400,63,17,50,0,none
+evaluation,joint,7.5 22.5,jt056,216875760,24,17,50,0,none
+evaluation,joint,7.5 22.5,jt057,224251650,37,17,50,0,none
+evaluation,joint,7.5 22.5,jt058,287450340,97,17,50,0,none
+evaluation,joint,7.5 22.5,jt059,274655390,93,17,50,0,none
+evaluation,joint,7.5 22.5,jt060,198925580,3,17,50,0,none
+evaluation,joint,7.5 22.5,jt061,203085600,6,17,50,50,all
+evaluation,joint,7.5 22.5,jt062,252663660,73,17,50,0,none
+evaluation,joint,7.5 22.5,jt063,273883870,92,17,50,0,none
+evaluation,joint,7.5 22.5,jt064,199461410,4,17,50,0,none
+evaluation,joint,7.5 22.5,jt065,274856700,94,17,50,0,none
+evaluation,joint,7.5 22.5,jt066,227566190,41,17,50,48,some
+evaluation,joint,7.5 22.5,jt067,215134240,20,17,50,0,none
+evaluation,joint,7.5 22.5,jt068,200900450,5,17,50,0,none
+evaluation,joint,7.5 22.5,jt069,244113950,64,17,50,50,all
+evaluation,joint,7.5 22.5,jt070,224976060,39,17,50,0,none
+evaluation,joint,7.5 22.5,jt071,257455810,80,17,50,0,none
+evaluation,joint,7.5 22.5,jt072,260496300,83,17,50,0,none
+evaluation,joint,7.5 22.5,jt073,235314780,53,17,50,0,none
+evaluation,joint,7.5 22.5,jt074,257073630,78,17,50,0,none
+evaluation,joint,7.5 22.5,jt075,204524430,8,17,50,0,none
+evaluation,joint,7.5 22.5,jt076,244481220,65,17,50,0,none
+evaluation,joint,7.5 22.5,jt077,255064620,76,17,50,0,none
+evaluation,joint,7.5 22.5,jt078,219811490,30,17,50,2,some
+evaluation,joint,7.5 22.5,jt079,237326260,56,17,50,50,all
+evaluation,joint,7.5 22.5,jt080,240252880,60,17,50,0,none
+evaluation,joint,7.5 22.5,jt081,214610000,18,17,50,0,none
+evaluation,joint,7.5 22.5,jt082,287986750,99,17,50,0,none
+evaluation,joint,7.5 22.5,jt083,261383090,84,17,50,0,none
+evaluation,joint,7.5 22.5,jt084,247327780,67,17,50,0,none
+evaluation,joint,7.5 22.5,jt085,215381570,21,17,50,0,none
+evaluation,joint,7.5 22.5,jt086,234654340,51,17,50,50,all
+evaluation,joint,7.5 22.5,jt087,250469420,71,17,50,0,none
+evaluation,joint,7.5 22.5,jt088,211363920,14,17,50,0,none
+evaluation,joint,7.5 22.5,jt089,221984050,32,17,50,14,some
+evaluation,joint,7.5 22.5,jt090,219602260,29,17,50,0,none
+evaluation,joint,7.5 22.5,jt091,239093280,59,17,50,0,none
+evaluation,joint,7.5 22.5,jt092,221728850,31,17,50,2,some
+evaluation,joint,7.5 22.5,jt093,250399060,70,17,50,0,none
+evaluation,joint,7.5 22.5,jt094,287780960,98,17,50,0,none
+evaluation,joint,7.5 22.5,jt095,266416430,89,17,50,0,none
+evaluation,joint,7.5 22.5,jt096,235202740,52,17,50,0,none
+evaluation,joint,7.5 22.5,jt097,223234180,34,17,50,48,some
+evaluation,joint,7.5 22.5,jt098,243724940,62,17,50,0,none
+evaluation,joint,7.5 22.5,jt099,218972340,27,17,50,0,none
+evaluation,joint,7.5 22.5,jt100,228146740,43,17,50,0,none
+evaluation,joint,7.5 30,jt001,269158850,90,19,40,0,none
+evaluation,joint,7.5 30,jt002,269353540,91,19,40,0,none
+evaluation,joint,7.5 30,jt003,223180110,33,19,40,0,none
+evaluation,joint,7.5 30,jt004,246927230,66,19,40,0,none
+evaluation,joint,7.5 30,jt005,250015700,69,19,40,40,all
+evaluation,joint,7.5 30,jt006,236317120,54,19,40,40,all
+evaluation,joint,7.5 30,jt007,255460050,77,19,40,0,none
+evaluation,joint,7.5 30,jt008,280352130,95,19,40,0,none
+evaluation,joint,7.5 30,jt009,236873980,55,19,40,40,all
+evaluation,joint,7.5 30,jt010,254842720,75,19,40,0,none
+evaluation,joint,7.5 30,jt011,243006000,61,19,40,40,all
+evaluation,joint,7.5 30,jt012,257250340,79,19,40,0,none
+evaluation,joint,7.5 30,jt013,233745100,50,19,40,40,all
+evaluation,joint,7.5 30,jt014,281215200,96,19,40,0,none
+evaluation,joint,7.5 30,jt015,196440620,2,19,40,40,all
+evaluation,joint,7.5 30,jt016,257956820,81,19,40,0,none
+evaluation,joint,7.5 30,jt017,188002590,1,19,40,0,none
+evaluation,joint,7.5 30,jt018,231511740,49,19,40,0,none
+evaluation,joint,7.5 30,jt019,216411390,23,19,40,32,some
+evaluation,joint,7.5 30,jt020,214842690,19,19,40,0,none
+evaluation,joint,7.5 30,jt021,204760660,9,19,40,0,none
+evaluation,joint,7.5 30,jt022,228937020,44,19,40,0,none
+evaluation,joint,7.5 30,jt023,210874750,13,19,40,0,none
+evaluation,joint,7.5 30,jt024,263516660,86,19,40,0,none
+evaluation,joint,7.5 30,jt025,224412940,38,19,40,40,all
+evaluation,joint,7.5 30,jt026,213864060,17,19,40,0,none
+evaluation,joint,7.5 30,jt027,263711650,87,19,40,0,none
+evaluation,joint,7.5 30,jt028,231134980,47,19,40,0,none
+evaluation,joint,7.5 30,jt029,219025390,28,19,40,0,none
+evaluation,joint,7.5 30,jt030,224057970,36,19,40,30,some
+evaluation,joint,7.5 30,jt031,239092940,58,19,40,0,none
+evaluation,joint,7.5 30,jt032,230761730,46,19,40,0,none
+evaluation,joint,7.5 30,jt033,208792540,12,19,40,40,all
+evaluation,joint,7.5 30,jt034,203410500,7,19,40,0,none
+evaluation,joint,7.5 30,jt035,262060100,85,19,40,0,none
+evaluation,joint,7.5 30,jt036,223349540,35,19,40,40,all
+evaluation,joint,7.5 30,jt037,229907390,45,19,40,40,all
+evaluation,joint,7.5 30,jt038,231357060,48,19,40,0,none
+evaluation,joint,7.5 30,jt039,218494060,25,19,40,40,all
+evaluation,joint,7.5 30,jt040,218838690,26,19,40,0,none
+evaluation,joint,7.5 30,jt041,227124530,40,19,40,40,all
+evaluation,joint,7.5 30,jt042,238682130,57,19,40,0,none
+evaluation,joint,7.5 30,jt043,252237300,72,19,40,0,none
+evaluation,joint,7.5 30,jt044,228109090,42,19,40,0,none
+evaluation,joint,7.5 30,jt045,211452400,15,19,40,0,none
+evaluation,joint,7.5 30,jt046,252726750,74,19,40,0,none
+evaluation,joint,7.5 30,jt047,248602000,68,19,40,0,none
+evaluation,joint,7.5 30,jt048,206075010,10,19,40,0,none
+evaluation,joint,7.5 30,jt049,259244560,82,19,40,0,none
+evaluation,joint,7.5 30,jt050,329446430,100,19,40,0,none
+evaluation,joint,7.5 30,jt051,216316100,22,19,40,0,none
+evaluation,joint,7.5 30,jt052,212768930,16,19,40,0,none
+evaluation,joint,7.5 30,jt053,208316500,11,19,40,40,all
+evaluation,joint,7.5 30,jt054,266018980,88,19,40,0,none
+evaluation,joint,7.5 30,jt055,243784400,63,19,40,0,none
+evaluation,joint,7.5 30,jt056,216875760,24,19,40,8,some
+evaluation,joint,7.5 30,jt057,224251650,37,19,40,0,none
+evaluation,joint,7.5 30,jt058,287450340,97,19,40,0,none
+evaluation,joint,7.5 30,jt059,274655390,93,19,40,0,none
+evaluation,joint,7.5 30,jt060,198925580,3,19,40,0,none
+evaluation,joint,7.5 30,jt061,203085600,6,19,40,40,all
+evaluation,joint,7.5 30,jt062,252663660,73,19,40,0,none
+evaluation,joint,7.5 30,jt063,273883870,92,19,40,0,none
+evaluation,joint,7.5 30,jt064,199461410,4,19,40,0,none
+evaluation,joint,7.5 30,jt065,274856700,94,19,40,0,none
+evaluation,joint,7.5 30,jt066,227566190,41,19,40,0,none
+evaluation,joint,7.5 30,jt067,215134240,20,19,40,0,none
+evaluation,joint,7.5 30,jt068,200900450,5,19,40,0,none
+evaluation,joint,7.5 30,jt069,244113950,64,19,40,0,none
+evaluation,joint,7.5 30,jt070,224976060,39,19,40,0,none
+evaluation,joint,7.5 30,jt071,257455810,80,19,40,0,none
+evaluation,joint,7.5 30,jt072,260496300,83,19,40,0,none
+evaluation,joint,7.5 30,jt073,235314780,53,19,40,0,none
+evaluation,joint,7.5 30,jt074,257073630,78,19,40,0,none
+evaluation,joint,7.5 30,jt075,204524430,8,19,40,0,none
+evaluation,joint,7.5 30,jt076,244481220,65,19,40,0,none
+evaluation,joint,7.5 30,jt077,255064620,76,19,40,0,none
+evaluation,joint,7.5 30,jt078,219811490,30,19,40,0,none
+evaluation,joint,7.5 30,jt079,237326260,56,19,40,40,all
+evaluation,joint,7.5 30,jt080,240252880,60,19,40,0,none
+evaluation,joint,7.5 30,jt081,214610000,18,19,40,40,all
+evaluation,joint,7.5 30,jt082,287986750,99,19,40,0,none
+evaluation,joint,7.5 30,jt083,261383090,84,19,40,0,none
+evaluation,joint,7.5 30,jt084,247327780,67,19,40,0,none
+evaluation,joint,7.5 30,jt085,215381570,21,19,40,0,none
+evaluation,joint,7.5 30,jt086,234654340,51,19,40,40,all
+evaluation,joint,7.5 30,jt087,250469420,71,19,40,0,none
+evaluation,joint,7.5 30,jt088,211363920,14,19,40,0,none
+evaluation,joint,7.5 30,jt089,221984050,32,19,40,10,some
+evaluation,joint,7.5 30,jt090,219602260,29,19,40,0,none
+evaluation,joint,7.5 30,jt091,239093280,59,19,40,0,none
+evaluation,joint,7.5 30,jt092,221728850,31,19,40,0,none
+evaluation,joint,7.5 30,jt093,250399060,70,19,40,0,none
+evaluation,joint,7.5 30,jt094,287780960,98,19,40,0,none
+evaluation,joint,7.5 30,jt095,266416430,89,19,40,0,none
+evaluation,joint,7.5 30,jt096,235202740,52,19,40,0,none
+evaluation,joint,7.5 30,jt097,223234180,34,19,40,0,none
+evaluation,joint,7.5 30,jt098,243724940,62,19,40,0,none
+evaluation,joint,7.5 30,jt099,218972340,27,19,40,0,none
+evaluation,joint,7.5 30,jt100,228146740,43,19,40,0,none
+evaluation,joint,10 22.5,jt001,269158850,90,17,90,0,none
+evaluation,joint,10 22.5,jt002,269353540,91,17,90,0,none
+evaluation,joint,10 22.5,jt003,223180110,33,17,90,0,none
+evaluation,joint,10 22.5,jt004,246927230,66,17,90,0,none
+evaluation,joint,10 22.5,jt005,250015700,69,17,90,0,none
+evaluation,joint,10 22.5,jt006,236317120,54,17,90,90,all
+evaluation,joint,10 22.5,jt007,255460050,77,17,90,0,none
+evaluation,joint,10 22.5,jt008,280352130,95,17,90,0,none
+evaluation,joint,10 22.5,jt009,236873980,55,17,90,90,all
+evaluation,joint,10 22.5,jt010,254842720,75,17,90,0,none
+evaluation,joint,10 22.5,jt011,243006000,61,17,90,0,none
+evaluation,joint,10 22.5,jt012,257250340,79,17,90,0,none
+evaluation,joint,10 22.5,jt013,233745100,50,17,90,90,all
+evaluation,joint,10 22.5,jt014,281215200,96,17,90,0,none
+evaluation,joint,10 22.5,jt015,196440620,2,17,90,0,none
+evaluation,joint,10 22.5,jt016,257956820,81,17,90,0,none
+evaluation,joint,10 22.5,jt017,188002590,1,17,90,0,none
+evaluation,joint,10 22.5,jt018,231511740,49,17,90,0,none
+evaluation,joint,10 22.5,jt019,216411390,23,17,90,0,none
+evaluation,joint,10 22.5,jt020,214842690,19,17,90,0,none
+evaluation,joint,10 22.5,jt021,204760660,9,17,90,0,none
+evaluation,joint,10 22.5,jt022,228937020,44,17,90,54,some
+evaluation,joint,10 22.5,jt023,210874750,13,17,90,0,none
+evaluation,joint,10 22.5,jt024,263516660,86,17,90,0,none
+evaluation,joint,10 22.5,jt025,224412940,38,17,90,90,all
+evaluation,joint,10 22.5,jt026,213864060,17,17,90,0,none
+evaluation,joint,10 22.5,jt027,263711650,87,17,90,0,none
+evaluation,joint,10 22.5,jt028,231134980,47,17,90,0,none
+evaluation,joint,10 22.5,jt029,219025390,28,17,90,0,none
+evaluation,joint,10 22.5,jt030,224057970,36,17,90,0,none
+evaluation,joint,10 22.5,jt031,239092940,58,17,90,0,none
+evaluation,joint,10 22.5,jt032,230761730,46,17,90,0,none
+evaluation,joint,10 22.5,jt033,208792540,12,17,90,90,all
+evaluation,joint,10 22.5,jt034,203410500,7,17,90,0,none
+evaluation,joint,10 22.5,jt035,262060100,85,17,90,0,none
+evaluation,joint,10 22.5,jt036,223349540,35,17,90,90,all
+evaluation,joint,10 22.5,jt037,229907390,45,17,90,90,all
+evaluation,joint,10 22.5,jt038,231357060,48,17,90,0,none
+evaluation,joint,10 22.5,jt039,218494060,25,17,90,90,all
+evaluation,joint,10 22.5,jt040,218838690,26,17,90,0,none
+evaluation,joint,10 22.5,jt041,227124530,40,17,90,90,all
+evaluation,joint,10 22.5,jt042,238682130,57,17,90,0,none
+evaluation,joint,10 22.5,jt043,252237300,72,17,90,0,none
+evaluation,joint,10 22.5,jt044,228109090,42,17,90,36,some
+evaluation,joint,10 22.5,jt045,211452400,15,17,90,0,none
+evaluation,joint,10 22.5,jt046,252726750,74,17,90,0,none
+evaluation,joint,10 22.5,jt047,248602000,68,17,90,0,none
+evaluation,joint,10 22.5,jt048,206075010,10,17,90,0,none
+evaluation,joint,10 22.5,jt049,259244560,82,17,90,0,none
+evaluation,joint,10 22.5,jt050,329446430,100,17,90,0,none
+evaluation,joint,10 22.5,jt051,216316100,22,17,90,0,none
+evaluation,joint,10 22.5,jt052,212768930,16,17,90,0,none
+evaluation,joint,10 22.5,jt053,208316500,11,17,90,90,all
+evaluation,joint,10 22.5,jt054,266018980,88,17,90,0,none
+evaluation,joint,10 22.5,jt055,243784400,63,17,90,0,none
+evaluation,joint,10 22.5,jt056,216875760,24,17,90,0,none
+evaluation,joint,10 22.5,jt057,224251650,37,17,90,0,none
+evaluation,joint,10 22.5,jt058,287450340,97,17,90,0,none
+evaluation,joint,10 22.5,jt059,274655390,93,17,90,0,none
+evaluation,joint,10 22.5,jt060,198925580,3,17,90,0,none
+evaluation,joint,10 22.5,jt061,203085600,6,17,90,90,all
+evaluation,joint,10 22.5,jt062,252663660,73,17,90,0,none
+evaluation,joint,10 22.5,jt063,273883870,92,17,90,0,none
+evaluation,joint,10 22.5,jt064,199461410,4,17,90,0,none
+evaluation,joint,10 22.5,jt065,274856700,94,17,90,0,none
+evaluation,joint,10 22.5,jt066,227566190,41,17,90,90,all
+evaluation,joint,10 22.5,jt067,215134240,20,17,90,0,none
+evaluation,joint,10 22.5,jt068,200900450,5,17,90,0,none
+evaluation,joint,10 22.5,jt069,244113950,64,17,90,90,all
+evaluation,joint,10 22.5,jt070,224976060,39,17,90,0,none
+evaluation,joint,10 22.5,jt071,257455810,80,17,90,0,none
+evaluation,joint,10 22.5,jt072,260496300,83,17,90,0,none
+evaluation,joint,10 22.5,jt073,235314780,53,17,90,0,none
+evaluation,joint,10 22.5,jt074,257073630,78,17,90,0,none
+evaluation,joint,10 22.5,jt075,204524430,8,17,90,0,none
+evaluation,joint,10 22.5,jt076,244481220,65,17,90,0,none
+evaluation,joint,10 22.5,jt077,255064620,76,17,90,0,none
+evaluation,joint,10 22.5,jt078,219811490,30,17,90,0,none
+evaluation,joint,10 22.5,jt079,237326260,56,17,90,90,all
+evaluation,joint,10 22.5,jt080,240252880,60,17,90,0,none
+evaluation,joint,10 22.5,jt081,214610000,18,17,90,0,none
+evaluation,joint,10 22.5,jt082,287986750,99,17,90,0,none
+evaluation,joint,10 22.5,jt083,261383090,84,17,90,0,none
+evaluation,joint,10 22.5,jt084,247327780,67,17,90,0,none
+evaluation,joint,10 22.5,jt085,215381570,21,17,90,0,none
+evaluation,joint,10 22.5,jt086,234654340,51,17,90,90,all
+evaluation,joint,10 22.5,jt087,250469420,71,17,90,0,none
+evaluation,joint,10 22.5,jt088,211363920,14,17,90,0,none
+evaluation,joint,10 22.5,jt089,221984050,32,17,90,0,none
+evaluation,joint,10 22.5,jt090,219602260,29,17,90,0,none
+evaluation,joint,10 22.5,jt091,239093280,59,17,90,0,none
+evaluation,joint,10 22.5,jt092,221728850,31,17,90,0,none
+evaluation,joint,10 22.5,jt093,250399060,70,17,90,0,none
+evaluation,joint,10 22.5,jt094,287780960,98,17,90,0,none
+evaluation,joint,10 22.5,jt095,266416430,89,17,90,0,none
+evaluation,joint,10 22.5,jt096,235202740,52,17,90,0,none
+evaluation,joint,10 22.5,jt097,223234180,34,17,90,90,all
+evaluation,joint,10 22.5,jt098,243724940,62,17,90,0,none
+evaluation,joint,10 22.5,jt099,218972340,27,17,90,0,none
+evaluation,joint,10 22.5,jt100,228146740,43,17,90,0,none
+evaluation,joint,10 30,jt001,269158850,90,19,45,0,none
+evaluation,joint,10 30,jt002,269353540,91,19,45,0,none
+evaluation,joint,10 30,jt003,223180110,33,19,45,0,none
+evaluation,joint,10 30,jt004,246927230,66,19,45,0,none
+evaluation,joint,10 30,jt005,250015700,69,19,45,45,all
+evaluation,joint,10 30,jt006,236317120,54,19,45,45,all
+evaluation,joint,10 30,jt007,255460050,77,19,45,0,none
+evaluation,joint,10 30,jt008,280352130,95,19,45,0,none
+evaluation,joint,10 30,jt009,236873980,55,19,45,45,all
+evaluation,joint,10 30,jt010,254842720,75,19,45,0,none
+evaluation,joint,10 30,jt011,243006000,61,19,45,45,all
+evaluation,joint,10 30,jt012,257250340,79,19,45,0,none
+evaluation,joint,10 30,jt013,233745100,50,19,45,45,all
+evaluation,joint,10 30,jt014,281215200,96,19,45,0,none
+evaluation,joint,10 30,jt015,196440620,2,19,45,45,all
+evaluation,joint,10 30,jt016,257956820,81,19,45,0,none
+evaluation,joint,10 30,jt017,188002590,1,19,45,0,none
+evaluation,joint,10 30,jt018,231511740,49,19,45,0,none
+evaluation,joint,10 30,jt019,216411390,23,19,45,36,some
+evaluation,joint,10 30,jt020,214842690,19,19,45,0,none
+evaluation,joint,10 30,jt021,204760660,9,19,45,0,none
+evaluation,joint,10 30,jt022,228937020,44,19,45,15,some
+evaluation,joint,10 30,jt023,210874750,13,19,45,0,none
+evaluation,joint,10 30,jt024,263516660,86,19,45,0,none
+evaluation,joint,10 30,jt025,224412940,38,19,45,45,all
+evaluation,joint,10 30,jt026,213864060,17,19,45,0,none
+evaluation,joint,10 30,jt027,263711650,87,19,45,0,none
+evaluation,joint,10 30,jt028,231134980,47,19,45,0,none
+evaluation,joint,10 30,jt029,219025390,28,19,45,0,none
+evaluation,joint,10 30,jt030,224057970,36,19,45,0,none
+evaluation,joint,10 30,jt031,239092940,58,19,45,0,none
+evaluation,joint,10 30,jt032,230761730,46,19,45,0,none
+evaluation,joint,10 30,jt033,208792540,12,19,45,45,all
+evaluation,joint,10 30,jt034,203410500,7,19,45,0,none
+evaluation,joint,10 30,jt035,262060100,85,19,45,0,none
+evaluation,joint,10 30,jt036,223349540,35,19,45,45,all
+evaluation,joint,10 30,jt037,229907390,45,19,45,45,all
+evaluation,joint,10 30,jt038,231357060,48,19,45,0,none
+evaluation,joint,10 30,jt039,218494060,25,19,45,45,all
+evaluation,joint,10 30,jt040,218838690,26,19,45,0,none
+evaluation,joint,10 30,jt041,227124530,40,19,45,45,all
+evaluation,joint,10 30,jt042,238682130,57,19,45,0,none
+evaluation,joint,10 30,jt043,252237300,72,19,45,0,none
+evaluation,joint,10 30,jt044,228109090,42,19,45,30,some
+evaluation,joint,10 30,jt045,211452400,15,19,45,0,none
+evaluation,joint,10 30,jt046,252726750,74,19,45,0,none
+evaluation,joint,10 30,jt047,248602000,68,19,45,0,none
+evaluation,joint,10 30,jt048,206075010,10,19,45,0,none
+evaluation,joint,10 30,jt049,259244560,82,19,45,0,none
+evaluation,joint,10 30,jt050,329446430,100,19,45,0,none
+evaluation,joint,10 30,jt051,216316100,22,19,45,0,none
+evaluation,joint,10 30,jt052,212768930,16,19,45,0,none
+evaluation,joint,10 30,jt053,208316500,11,19,45,45,all
+evaluation,joint,10 30,jt054,266018980,88,19,45,0,none
+evaluation,joint,10 30,jt055,243784400,63,19,45,0,none
+evaluation,joint,10 30,jt056,216875760,24,19,45,9,some
+evaluation,joint,10 30,jt057,224251650,37,19,45,0,none
+evaluation,joint,10 30,jt058,287450340,97,19,45,0,none
+evaluation,joint,10 30,jt059,274655390,93,19,45,0,none
+evaluation,joint,10 30,jt060,198925580,3,19,45,0,none
+evaluation,joint,10 30,jt061,203085600,6,19,45,45,all
+evaluation,joint,10 30,jt062,252663660,73,19,45,0,none
+evaluation,joint,10 30,jt063,273883870,92,19,45,0,none
+evaluation,joint,10 30,jt064,199461410,4,19,45,0,none
+evaluation,joint,10 30,jt065,274856700,94,19,45,0,none
+evaluation,joint,10 30,jt066,227566190,41,19,45,0,none
+evaluation,joint,10 30,jt067,215134240,20,19,45,0,none
+evaluation,joint,10 30,jt068,200900450,5,19,45,0,none
+evaluation,joint,10 30,jt069,244113950,64,19,45,0,none
+evaluation,joint,10 30,jt070,224976060,39,19,45,0,none
+evaluation,joint,10 30,jt071,257455810,80,19,45,0,none
+evaluation,joint,10 30,jt072,260496300,83,19,45,0,none
+evaluation,joint,10 30,jt073,235314780,53,19,45,0,none
+evaluation,joint,10 30,jt074,257073630,78,19,45,0,none
+evaluation,joint,10 30,jt075,204524430,8,19,45,0,none
+evaluation,joint,10 30,jt076,244481220,65,19,45,0,none
+evaluation,joint,10 30,jt077,255064620,76,19,45,0,none
+evaluation,joint,10 30,jt078,219811490,30,19,45,0,none
+evaluation,joint,10 30,jt079,237326260,56,19,45,45,all
+evaluation,joint,10 30,jt080,240252880,60,19,45,0,none
+evaluation,joint,10 30,jt081,214610000,18,19,45,45,all
+evaluation,joint,10 30,jt082,287986750,99,19,45,0,none
+evaluation,joint,10 30,jt083,261383090,84,19,45,0,none
+evaluation,joint,10 30,jt084,247327780,67,19,45,0,none
+evaluation,joint,10 30,jt085,215381570,21,19,45,0,none
+evaluation,joint,10 30,jt086,234654340,51,19,45,45,all
+evaluation,joint,10 30,jt087,250469420,71,19,45,0,none
+evaluation,joint,10 30,jt088,211363920,14,19,45,0,none
+evaluation,joint,10 30,jt089,221984050,32,19,45,0,none
+evaluation,joint,10 30,jt090,219602260,29,19,45,0,none
+evaluation,joint,10 30,jt091,239093280,59,19,45,0,none
+evaluation,joint,10 30,jt092,221728850,31,19,45,0,none
+evaluation,joint,10 30,jt093,250399060,70,19,45,0,none
+evaluation,joint,10 30,jt094,287780960,98,19,45,0,none
+evaluation,joint,10 30,jt095,266416430,89,19,45,0,none
+evaluation,joint,10 30,jt096,235202740,52,19,45,0,none
+evaluation,joint,10 30,jt097,223234180,34,19,45,0,none
+evaluation,joint,10 30,jt098,243724940,62,19,45,0,none
+evaluation,joint,10 30,jt099,218972340,27,19,45,0,none
+evaluation,joint,10 30,jt100,228146740,43,19,45,0,none
+evaluation,joint,22.5 30,jt001,269158850,90,19,4,0,none
+evaluation,joint,22.5 30,jt002,269353540,91,19,4,0,none
+evaluation,joint,22.5 30,jt003,223180110,33,19,4,0,none
+evaluation,joint,22.5 30,jt004,246927230,66,19,4,0,none
+evaluation,joint,22.5 30,jt005,250015700,69,19,4,4,all
+evaluation,joint,22.5 30,jt006,236317120,54,19,4,4,all
+evaluation,joint,22.5 30,jt007,255460050,77,19,4,0,none
+evaluation,joint,22.5 30,jt008,280352130,95,19,4,0,none
+evaluation,joint,22.5 30,jt009,236873980,55,19,4,4,all
+evaluation,joint,22.5 30,jt010,254842720,75,19,4,0,none
+evaluation,joint,22.5 30,jt011,243006000,61,19,4,4,all
+evaluation,joint,22.5 30,jt012,257250340,79,19,4,0,none
+evaluation,joint,22.5 30,jt013,233745100,50,19,4,4,all
+evaluation,joint,22.5 30,jt014,281215200,96,19,4,0,none
+evaluation,joint,22.5 30,jt015,196440620,2,19,4,4,all
+evaluation,joint,22.5 30,jt016,257956820,81,19,4,0,none
+evaluation,joint,22.5 30,jt017,188002590,1,19,4,0,none
+evaluation,joint,22.5 30,jt018,231511740,49,19,4,0,none
+evaluation,joint,22.5 30,jt019,216411390,23,19,4,1,some
+evaluation,joint,22.5 30,jt020,214842690,19,19,4,0,none
+evaluation,joint,22.5 30,jt021,204760660,9,19,4,0,none
+evaluation,joint,22.5 30,jt022,228937020,44,19,4,0,none
+evaluation,joint,22.5 30,jt023,210874750,13,19,4,0,none
+evaluation,joint,22.5 30,jt024,263516660,86,19,4,0,none
+evaluation,joint,22.5 30,jt025,224412940,38,19,4,4,all
+evaluation,joint,22.5 30,jt026,213864060,17,19,4,0,none
+evaluation,joint,22.5 30,jt027,263711650,87,19,4,0,none
+evaluation,joint,22.5 30,jt028,231134980,47,19,4,0,none
+evaluation,joint,22.5 30,jt029,219025390,28,19,4,0,none
+evaluation,joint,22.5 30,jt030,224057970,36,19,4,0,none
+evaluation,joint,22.5 30,jt031,239092940,58,19,4,0,none
+evaluation,joint,22.5 30,jt032,230761730,46,19,4,0,none
+evaluation,joint,22.5 30,jt033,208792540,12,19,4,4,all
+evaluation,joint,22.5 30,jt034,203410500,7,19,4,0,none
+evaluation,joint,22.5 30,jt035,262060100,85,19,4,0,none
+evaluation,joint,22.5 30,jt036,223349540,35,19,4,4,all
+evaluation,joint,22.5 30,jt037,229907390,45,19,4,4,all
+evaluation,joint,22.5 30,jt038,231357060,48,19,4,0,none
+evaluation,joint,22.5 30,jt039,218494060,25,19,4,0,none
+evaluation,joint,22.5 30,jt040,218838690,26,19,4,0,none
+evaluation,joint,22.5 30,jt041,227124530,40,19,4,4,all
+evaluation,joint,22.5 30,jt042,238682130,57,19,4,0,none
+evaluation,joint,22.5 30,jt043,252237300,72,19,4,0,none
+evaluation,joint,22.5 30,jt044,228109090,42,19,4,0,none
+evaluation,joint,22.5 30,jt045,211452400,15,19,4,0,none
+evaluation,joint,22.5 30,jt046,252726750,74,19,4,0,none
+evaluation,joint,22.5 30,jt047,248602000,68,19,4,0,none
+evaluation,joint,22.5 30,jt048,206075010,10,19,4,0,none
+evaluation,joint,22.5 30,jt049,259244560,82,19,4,0,none
+evaluation,joint,22.5 30,jt050,329446430,100,19,4,0,none
+evaluation,joint,22.5 30,jt051,216316100,22,19,4,0,none
+evaluation,joint,22.5 30,jt052,212768930,16,19,4,0,none
+evaluation,joint,22.5 30,jt053,208316500,11,19,4,4,all
+evaluation,joint,22.5 30,jt054,266018980,88,19,4,0,none
+evaluation,joint,22.5 30,jt055,243784400,63,19,4,0,none
+evaluation,joint,22.5 30,jt056,216875760,24,19,4,3,some
+evaluation,joint,22.5 30,jt057,224251650,37,19,4,0,none
+evaluation,joint,22.5 30,jt058,287450340,97,19,4,0,none
+evaluation,joint,22.5 30,jt059,274655390,93,19,4,0,none
+evaluation,joint,22.5 30,jt060,198925580,3,19,4,0,none
+evaluation,joint,22.5 30,jt061,203085600,6,19,4,4,all
+evaluation,joint,22.5 30,jt062,252663660,73,19,4,0,none
+evaluation,joint,22.5 30,jt063,273883870,92,19,4,0,none
+evaluation,joint,22.5 30,jt064,199461410,4,19,4,0,none
+evaluation,joint,22.5 30,jt065,274856700,94,19,4,0,none
+evaluation,joint,22.5 30,jt066,227566190,41,19,4,4,all
+evaluation,joint,22.5 30,jt067,215134240,20,19,4,0,none
+evaluation,joint,22.5 30,jt068,200900450,5,19,4,0,none
+evaluation,joint,22.5 30,jt069,244113950,64,19,4,4,all
+evaluation,joint,22.5 30,jt070,224976060,39,19,4,0,none
+evaluation,joint,22.5 30,jt071,257455810,80,19,4,0,none
+evaluation,joint,22.5 30,jt072,260496300,83,19,4,0,none
+evaluation,joint,22.5 30,jt073,235314780,53,19,4,0,none
+evaluation,joint,22.5 30,jt074,257073630,78,19,4,0,none
+evaluation,joint,22.5 30,jt075,204524430,8,19,4,0,none
+evaluation,joint,22.5 30,jt076,244481220,65,19,4,0,none
+evaluation,joint,22.5 30,jt077,255064620,76,19,4,0,none
+evaluation,joint,22.5 30,jt078,219811490,30,19,4,0,none
+evaluation,joint,22.5 30,jt079,237326260,56,19,4,4,all
+evaluation,joint,22.5 30,jt080,240252880,60,19,4,0,none
+evaluation,joint,22.5 30,jt081,214610000,18,19,4,4,all
+evaluation,joint,22.5 30,jt082,287986750,99,19,4,0,none
+evaluation,joint,22.5 30,jt083,261383090,84,19,4,0,none
+evaluation,joint,22.5 30,jt084,247327780,67,19,4,0,none
+evaluation,joint,22.5 30,jt085,215381570,21,19,4,0,none
+evaluation,joint,22.5 30,jt086,234654340,51,19,4,0,none
+evaluation,joint,22.5 30,jt087,250469420,71,19,4,0,none
+evaluation,joint,22.5 30,jt088,211363920,14,19,4,0,none
+evaluation,joint,22.5 30,jt089,221984050,32,19,4,0,none
+evaluation,joint,22.5 30,jt090,219602260,29,19,4,0,none
+evaluation,joint,22.5 30,jt091,239093280,59,19,4,0,none
+evaluation,joint,22.5 30,jt092,221728850,31,19,4,0,none
+evaluation,joint,22.5 30,jt093,250399060,70,19,4,0,none
+evaluation,joint,22.5 30,jt094,287780960,98,19,4,0,none
+evaluation,joint,22.5 30,jt095,266416430,89,19,4,0,none
+evaluation,joint,22.5 30,jt096,235202740,52,19,4,0,none
+evaluation,joint,22.5 30,jt097,223234180,34,19,4,4,all
+evaluation,joint,22.5 30,jt098,243724940,62,19,4,0,none
+evaluation,joint,22.5 30,jt099,218972340,27,19,4,0,none
+evaluation,joint,22.5 30,jt100,228146740,43,19,4,0,none
+evaluation,joint,7.5 10 22.5,jt001,269158850,90,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt002,269353540,91,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt003,223180110,33,18,2600,50,some
+evaluation,joint,7.5 10 22.5,jt004,246927230,66,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt005,250015700,69,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt006,236317120,54,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt007,255460050,77,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt008,280352130,95,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt009,236873980,55,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt010,254842720,75,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt011,243006000,61,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt012,257250340,79,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt013,233745100,50,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt014,281215200,96,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt015,196440620,2,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt016,257956820,81,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt017,188002590,1,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt018,231511740,49,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt019,216411390,23,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt020,214842690,19,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt021,204760660,9,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt022,228937020,44,18,2600,2152,some
+evaluation,joint,7.5 10 22.5,jt023,210874750,13,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt024,263516660,86,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt025,224412940,38,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt026,213864060,17,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt027,263711650,87,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt028,231134980,47,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt029,219025390,28,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt030,224057970,36,18,2600,1350,some
+evaluation,joint,7.5 10 22.5,jt031,239092940,58,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt032,230761730,46,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt033,208792540,12,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt034,203410500,7,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt035,262060100,85,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt036,223349540,35,18,2600,2550,some
+evaluation,joint,7.5 10 22.5,jt037,229907390,45,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt038,231357060,48,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt039,218494060,25,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt040,218838690,26,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt041,227124530,40,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt042,238682130,57,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt043,252237300,72,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt044,228109090,42,18,2600,448,some
+evaluation,joint,7.5 10 22.5,jt045,211452400,15,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt046,252726750,74,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt047,248602000,68,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt048,206075010,10,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt049,259244560,82,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt050,329446430,100,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt051,216316100,22,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt052,212768930,16,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt053,208316500,11,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt054,266018980,88,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt055,243784400,63,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt056,216875760,24,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt057,224251650,37,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt058,287450340,97,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt059,274655390,93,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt060,198925580,3,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt061,203085600,6,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt062,252663660,73,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt063,273883870,92,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt064,199461410,4,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt065,274856700,94,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt066,227566190,41,18,2600,2550,some
+evaluation,joint,7.5 10 22.5,jt067,215134240,20,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt068,200900450,5,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt069,244113950,64,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt070,224976060,39,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt071,257455810,80,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt072,260496300,83,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt073,235314780,53,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt074,257073630,78,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt075,204524430,8,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt076,244481220,65,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt077,255064620,76,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt078,219811490,30,18,2600,50,some
+evaluation,joint,7.5 10 22.5,jt079,237326260,56,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt080,240252880,60,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt081,214610000,18,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt082,287986750,99,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt083,261383090,84,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt084,247327780,67,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt085,215381570,21,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt086,234654340,51,18,2600,2600,all
+evaluation,joint,7.5 10 22.5,jt087,250469420,71,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt088,211363920,14,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt089,221984050,32,18,2600,1250,some
+evaluation,joint,7.5 10 22.5,jt090,219602260,29,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt091,239093280,59,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt092,221728850,31,18,2600,50,some
+evaluation,joint,7.5 10 22.5,jt093,250399060,70,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt094,287780960,98,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt095,266416430,89,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt096,235202740,52,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt097,223234180,34,18,2600,2550,some
+evaluation,joint,7.5 10 22.5,jt098,243724940,62,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt099,218972340,27,18,2600,0,none
+evaluation,joint,7.5 10 22.5,jt100,228146740,43,18,2600,0,none
+evaluation,joint,7.5 10 30,jt001,269158850,90,20,765,0,none
+evaluation,joint,7.5 10 30,jt002,269353540,91,20,765,0,none
+evaluation,joint,7.5 10 30,jt003,223180110,33,20,765,0,none
+evaluation,joint,7.5 10 30,jt004,246927230,66,20,765,0,none
+evaluation,joint,7.5 10 30,jt005,250015700,69,20,765,765,all
+evaluation,joint,7.5 10 30,jt006,236317120,54,20,765,765,all
+evaluation,joint,7.5 10 30,jt007,255460050,77,20,765,0,none
+evaluation,joint,7.5 10 30,jt008,280352130,95,20,765,0,none
+evaluation,joint,7.5 10 30,jt009,236873980,55,20,765,765,all
+evaluation,joint,7.5 10 30,jt010,254842720,75,20,765,0,none
+evaluation,joint,7.5 10 30,jt011,243006000,61,20,765,765,all
+evaluation,joint,7.5 10 30,jt012,257250340,79,20,765,0,none
+evaluation,joint,7.5 10 30,jt013,233745100,50,20,765,765,all
+evaluation,joint,7.5 10 30,jt014,281215200,96,20,765,0,none
+evaluation,joint,7.5 10 30,jt015,196440620,2,20,765,765,all
+evaluation,joint,7.5 10 30,jt016,257956820,81,20,765,0,none
+evaluation,joint,7.5 10 30,jt017,188002590,1,20,765,0,none
+evaluation,joint,7.5 10 30,jt018,231511740,49,20,765,0,none
+evaluation,joint,7.5 10 30,jt019,216411390,23,20,765,612,some
+evaluation,joint,7.5 10 30,jt020,214842690,19,20,765,0,none
+evaluation,joint,7.5 10 30,jt021,204760660,9,20,765,0,none
+evaluation,joint,7.5 10 30,jt022,228937020,44,20,765,425,some
+evaluation,joint,7.5 10 30,jt023,210874750,13,20,765,0,none
+evaluation,joint,7.5 10 30,jt024,263516660,86,20,765,0,none
+evaluation,joint,7.5 10 30,jt025,224412940,38,20,765,765,all
+evaluation,joint,7.5 10 30,jt026,213864060,17,20,765,0,none
+evaluation,joint,7.5 10 30,jt027,263711650,87,20,765,0,none
+evaluation,joint,7.5 10 30,jt028,231134980,47,20,765,0,none
+evaluation,joint,7.5 10 30,jt029,219025390,28,20,765,0,none
+evaluation,joint,7.5 10 30,jt030,224057970,36,20,765,405,some
+evaluation,joint,7.5 10 30,jt031,239092940,58,20,765,0,none
+evaluation,joint,7.5 10 30,jt032,230761730,46,20,765,0,none
+evaluation,joint,7.5 10 30,jt033,208792540,12,20,765,765,all
+evaluation,joint,7.5 10 30,jt034,203410500,7,20,765,0,none
+evaluation,joint,7.5 10 30,jt035,262060100,85,20,765,0,none
+evaluation,joint,7.5 10 30,jt036,223349540,35,20,765,765,all
+evaluation,joint,7.5 10 30,jt037,229907390,45,20,765,765,all
+evaluation,joint,7.5 10 30,jt038,231357060,48,20,765,0,none
+evaluation,joint,7.5 10 30,jt039,218494060,25,20,765,765,all
+evaluation,joint,7.5 10 30,jt040,218838690,26,20,765,0,none
+evaluation,joint,7.5 10 30,jt041,227124530,40,20,765,765,all
+evaluation,joint,7.5 10 30,jt042,238682130,57,20,765,0,none
+evaluation,joint,7.5 10 30,jt043,252237300,72,20,765,0,none
+evaluation,joint,7.5 10 30,jt044,228109090,42,20,765,340,some
+evaluation,joint,7.5 10 30,jt045,211452400,15,20,765,0,none
+evaluation,joint,7.5 10 30,jt046,252726750,74,20,765,0,none
+evaluation,joint,7.5 10 30,jt047,248602000,68,20,765,0,none
+evaluation,joint,7.5 10 30,jt048,206075010,10,20,765,0,none
+evaluation,joint,7.5 10 30,jt049,259244560,82,20,765,0,none
+evaluation,joint,7.5 10 30,jt050,329446430,100,20,765,0,none
+evaluation,joint,7.5 10 30,jt051,216316100,22,20,765,0,none
+evaluation,joint,7.5 10 30,jt052,212768930,16,20,765,0,none
+evaluation,joint,7.5 10 30,jt053,208316500,11,20,765,765,all
+evaluation,joint,7.5 10 30,jt054,266018980,88,20,765,0,none
+evaluation,joint,7.5 10 30,jt055,243784400,63,20,765,0,none
+evaluation,joint,7.5 10 30,jt056,216875760,24,20,765,153,some
+evaluation,joint,7.5 10 30,jt057,224251650,37,20,765,0,none
+evaluation,joint,7.5 10 30,jt058,287450340,97,20,765,0,none
+evaluation,joint,7.5 10 30,jt059,274655390,93,20,765,0,none
+evaluation,joint,7.5 10 30,jt060,198925580,3,20,765,0,none
+evaluation,joint,7.5 10 30,jt061,203085600,6,20,765,765,all
+evaluation,joint,7.5 10 30,jt062,252663660,73,20,765,0,none
+evaluation,joint,7.5 10 30,jt063,273883870,92,20,765,0,none
+evaluation,joint,7.5 10 30,jt064,199461410,4,20,765,0,none
+evaluation,joint,7.5 10 30,jt065,274856700,94,20,765,0,none
+evaluation,joint,7.5 10 30,jt066,227566190,41,20,765,0,none
+evaluation,joint,7.5 10 30,jt067,215134240,20,20,765,0,none
+evaluation,joint,7.5 10 30,jt068,200900450,5,20,765,0,none
+evaluation,joint,7.5 10 30,jt069,244113950,64,20,765,0,none
+evaluation,joint,7.5 10 30,jt070,224976060,39,20,765,0,none
+evaluation,joint,7.5 10 30,jt071,257455810,80,20,765,0,none
+evaluation,joint,7.5 10 30,jt072,260496300,83,20,765,0,none
+evaluation,joint,7.5 10 30,jt073,235314780,53,20,765,0,none
+evaluation,joint,7.5 10 30,jt074,257073630,78,20,765,0,none
+evaluation,joint,7.5 10 30,jt075,204524430,8,20,765,0,none
+evaluation,joint,7.5 10 30,jt076,244481220,65,20,765,0,none
+evaluation,joint,7.5 10 30,jt077,255064620,76,20,765,0,none
+evaluation,joint,7.5 10 30,jt078,219811490,30,20,765,0,none
+evaluation,joint,7.5 10 30,jt079,237326260,56,20,765,765,all
+evaluation,joint,7.5 10 30,jt080,240252880,60,20,765,0,none
+evaluation,joint,7.5 10 30,jt081,214610000,18,20,765,765,all
+evaluation,joint,7.5 10 30,jt082,287986750,99,20,765,0,none
+evaluation,joint,7.5 10 30,jt083,261383090,84,20,765,0,none
+evaluation,joint,7.5 10 30,jt084,247327780,67,20,765,0,none
+evaluation,joint,7.5 10 30,jt085,215381570,21,20,765,0,none
+evaluation,joint,7.5 10 30,jt086,234654340,51,20,765,765,all
+evaluation,joint,7.5 10 30,jt087,250469420,71,20,765,0,none
+evaluation,joint,7.5 10 30,jt088,211363920,14,20,765,0,none
+evaluation,joint,7.5 10 30,jt089,221984050,32,20,765,360,some
+evaluation,joint,7.5 10 30,jt090,219602260,29,20,765,0,none
+evaluation,joint,7.5 10 30,jt091,239093280,59,20,765,0,none
+evaluation,joint,7.5 10 30,jt092,221728850,31,20,765,0,none
+evaluation,joint,7.5 10 30,jt093,250399060,70,20,765,0,none
+evaluation,joint,7.5 10 30,jt094,287780960,98,20,765,0,none
+evaluation,joint,7.5 10 30,jt095,266416430,89,20,765,0,none
+evaluation,joint,7.5 10 30,jt096,235202740,52,20,765,0,none
+evaluation,joint,7.5 10 30,jt097,223234180,34,20,765,0,none
+evaluation,joint,7.5 10 30,jt098,243724940,62,20,765,0,none
+evaluation,joint,7.5 10 30,jt099,218972340,27,20,765,0,none
+evaluation,joint,7.5 10 30,jt100,228146740,43,20,765,0,none
+evaluation,joint,7.5 22.5 30,jt001,269158850,90,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt002,269353540,91,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt003,223180110,33,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt004,246927230,66,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt005,250015700,69,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt006,236317120,54,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt007,255460050,77,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt008,280352130,95,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt009,236873980,55,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt010,254842720,75,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt011,243006000,61,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt012,257250340,79,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt013,233745100,50,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt014,281215200,96,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt015,196440620,2,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt016,257956820,81,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt017,188002590,1,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt018,231511740,49,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt019,216411390,23,22,256,192,some
+evaluation,joint,7.5 22.5 30,jt020,214842690,19,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt021,204760660,9,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt022,228937020,44,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt023,210874750,13,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt024,263516660,86,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt025,224412940,38,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt026,213864060,17,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt027,263711650,87,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt028,231134980,47,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt029,219025390,28,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt030,224057970,36,22,256,192,some
+evaluation,joint,7.5 22.5 30,jt031,239092940,58,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt032,230761730,46,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt033,208792540,12,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt034,203410500,7,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt035,262060100,85,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt036,223349540,35,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt037,229907390,45,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt038,231357060,48,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt039,218494060,25,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt040,218838690,26,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt041,227124530,40,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt042,238682130,57,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt043,252237300,72,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt044,228109090,42,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt045,211452400,15,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt046,252726750,74,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt047,248602000,68,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt048,206075010,10,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt049,259244560,82,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt050,329446430,100,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt051,216316100,22,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt052,212768930,16,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt053,208316500,11,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt054,266018980,88,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt055,243784400,63,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt056,216875760,24,22,256,64,some
+evaluation,joint,7.5 22.5 30,jt057,224251650,37,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt058,287450340,97,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt059,274655390,93,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt060,198925580,3,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt061,203085600,6,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt062,252663660,73,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt063,273883870,92,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt064,199461410,4,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt065,274856700,94,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt066,227566190,41,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt067,215134240,20,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt068,200900450,5,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt069,244113950,64,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt070,224976060,39,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt071,257455810,80,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt072,260496300,83,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt073,235314780,53,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt074,257073630,78,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt075,204524430,8,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt076,244481220,65,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt077,255064620,76,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt078,219811490,30,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt079,237326260,56,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt080,240252880,60,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt081,214610000,18,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt082,287986750,99,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt083,261383090,84,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt084,247327780,67,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt085,215381570,21,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt086,234654340,51,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt087,250469420,71,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt088,211363920,14,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt089,221984050,32,22,256,64,some
+evaluation,joint,7.5 22.5 30,jt090,219602260,29,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt091,239093280,59,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt092,221728850,31,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt093,250399060,70,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt094,287780960,98,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt095,266416430,89,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt096,235202740,52,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt097,223234180,34,22,256,256,all
+evaluation,joint,7.5 22.5 30,jt098,243724940,62,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt099,218972340,27,22,256,0,none
+evaluation,joint,7.5 22.5 30,jt100,228146740,43,22,256,0,none
+evaluation,joint,10 22.5 30,jt001,269158850,90,22,480,0,none
+evaluation,joint,10 22.5 30,jt002,269353540,91,22,480,0,none
+evaluation,joint,10 22.5 30,jt003,223180110,33,22,480,0,none
+evaluation,joint,10 22.5 30,jt004,246927230,66,22,480,0,none
+evaluation,joint,10 22.5 30,jt005,250015700,69,22,480,480,all
+evaluation,joint,10 22.5 30,jt006,236317120,54,22,480,480,all
+evaluation,joint,10 22.5 30,jt007,255460050,77,22,480,0,none
+evaluation,joint,10 22.5 30,jt008,280352130,95,22,480,0,none
+evaluation,joint,10 22.5 30,jt009,236873980,55,22,480,480,all
+evaluation,joint,10 22.5 30,jt010,254842720,75,22,480,0,none
+evaluation,joint,10 22.5 30,jt011,243006000,61,22,480,480,all
+evaluation,joint,10 22.5 30,jt012,257250340,79,22,480,0,none
+evaluation,joint,10 22.5 30,jt013,233745100,50,22,480,480,all
+evaluation,joint,10 22.5 30,jt014,281215200,96,22,480,0,none
+evaluation,joint,10 22.5 30,jt015,196440620,2,22,480,480,all
+evaluation,joint,10 22.5 30,jt016,257956820,81,22,480,0,none
+evaluation,joint,10 22.5 30,jt017,188002590,1,22,480,0,none
+evaluation,joint,10 22.5 30,jt018,231511740,49,22,480,0,none
+evaluation,joint,10 22.5 30,jt019,216411390,23,22,480,360,some
+evaluation,joint,10 22.5 30,jt020,214842690,19,22,480,0,none
+evaluation,joint,10 22.5 30,jt021,204760660,9,22,480,0,none
+evaluation,joint,10 22.5 30,jt022,228937020,44,22,480,288,some
+evaluation,joint,10 22.5 30,jt023,210874750,13,22,480,0,none
+evaluation,joint,10 22.5 30,jt024,263516660,86,22,480,0,none
+evaluation,joint,10 22.5 30,jt025,224412940,38,22,480,480,all
+evaluation,joint,10 22.5 30,jt026,213864060,17,22,480,0,none
+evaluation,joint,10 22.5 30,jt027,263711650,87,22,480,0,none
+evaluation,joint,10 22.5 30,jt028,231134980,47,22,480,0,none
+evaluation,joint,10 22.5 30,jt029,219025390,28,22,480,0,none
+evaluation,joint,10 22.5 30,jt030,224057970,36,22,480,0,none
+evaluation,joint,10 22.5 30,jt031,239092940,58,22,480,0,none
+evaluation,joint,10 22.5 30,jt032,230761730,46,22,480,0,none
+evaluation,joint,10 22.5 30,jt033,208792540,12,22,480,480,all
+evaluation,joint,10 22.5 30,jt034,203410500,7,22,480,0,none
+evaluation,joint,10 22.5 30,jt035,262060100,85,22,480,0,none
+evaluation,joint,10 22.5 30,jt036,223349540,35,22,480,480,all
+evaluation,joint,10 22.5 30,jt037,229907390,45,22,480,480,all
+evaluation,joint,10 22.5 30,jt038,231357060,48,22,480,0,none
+evaluation,joint,10 22.5 30,jt039,218494060,25,22,480,480,all
+evaluation,joint,10 22.5 30,jt040,218838690,26,22,480,0,none
+evaluation,joint,10 22.5 30,jt041,227124530,40,22,480,480,all
+evaluation,joint,10 22.5 30,jt042,238682130,57,22,480,0,none
+evaluation,joint,10 22.5 30,jt043,252237300,72,22,480,0,none
+evaluation,joint,10 22.5 30,jt044,228109090,42,22,480,192,some
+evaluation,joint,10 22.5 30,jt045,211452400,15,22,480,0,none
+evaluation,joint,10 22.5 30,jt046,252726750,74,22,480,0,none
+evaluation,joint,10 22.5 30,jt047,248602000,68,22,480,0,none
+evaluation,joint,10 22.5 30,jt048,206075010,10,22,480,0,none
+evaluation,joint,10 22.5 30,jt049,259244560,82,22,480,0,none
+evaluation,joint,10 22.5 30,jt050,329446430,100,22,480,0,none
+evaluation,joint,10 22.5 30,jt051,216316100,22,22,480,0,none
+evaluation,joint,10 22.5 30,jt052,212768930,16,22,480,0,none
+evaluation,joint,10 22.5 30,jt053,208316500,11,22,480,480,all
+evaluation,joint,10 22.5 30,jt054,266018980,88,22,480,0,none
+evaluation,joint,10 22.5 30,jt055,243784400,63,22,480,0,none
+evaluation,joint,10 22.5 30,jt056,216875760,24,22,480,120,some
+evaluation,joint,10 22.5 30,jt057,224251650,37,22,480,0,none
+evaluation,joint,10 22.5 30,jt058,287450340,97,22,480,0,none
+evaluation,joint,10 22.5 30,jt059,274655390,93,22,480,0,none
+evaluation,joint,10 22.5 30,jt060,198925580,3,22,480,0,none
+evaluation,joint,10 22.5 30,jt061,203085600,6,22,480,480,all
+evaluation,joint,10 22.5 30,jt062,252663660,73,22,480,0,none
+evaluation,joint,10 22.5 30,jt063,273883870,92,22,480,0,none
+evaluation,joint,10 22.5 30,jt064,199461410,4,22,480,0,none
+evaluation,joint,10 22.5 30,jt065,274856700,94,22,480,0,none
+evaluation,joint,10 22.5 30,jt066,227566190,41,22,480,480,all
+evaluation,joint,10 22.5 30,jt067,215134240,20,22,480,0,none
+evaluation,joint,10 22.5 30,jt068,200900450,5,22,480,0,none
+evaluation,joint,10 22.5 30,jt069,244113950,64,22,480,480,all
+evaluation,joint,10 22.5 30,jt070,224976060,39,22,480,0,none
+evaluation,joint,10 22.5 30,jt071,257455810,80,22,480,0,none
+evaluation,joint,10 22.5 30,jt072,260496300,83,22,480,0,none
+evaluation,joint,10 22.5 30,jt073,235314780,53,22,480,0,none
+evaluation,joint,10 22.5 30,jt074,257073630,78,22,480,0,none
+evaluation,joint,10 22.5 30,jt075,204524430,8,22,480,0,none
+evaluation,joint,10 22.5 30,jt076,244481220,65,22,480,0,none
+evaluation,joint,10 22.5 30,jt077,255064620,76,22,480,0,none
+evaluation,joint,10 22.5 30,jt078,219811490,30,22,480,0,none
+evaluation,joint,10 22.5 30,jt079,237326260,56,22,480,480,all
+evaluation,joint,10 22.5 30,jt080,240252880,60,22,480,0,none
+evaluation,joint,10 22.5 30,jt081,214610000,18,22,480,480,all
+evaluation,joint,10 22.5 30,jt082,287986750,99,22,480,0,none
+evaluation,joint,10 22.5 30,jt083,261383090,84,22,480,0,none
+evaluation,joint,10 22.5 30,jt084,247327780,67,22,480,0,none
+evaluation,joint,10 22.5 30,jt085,215381570,21,22,480,0,none
+evaluation,joint,10 22.5 30,jt086,234654340,51,22,480,480,all
+evaluation,joint,10 22.5 30,jt087,250469420,71,22,480,0,none
+evaluation,joint,10 22.5 30,jt088,211363920,14,22,480,0,none
+evaluation,joint,10 22.5 30,jt089,221984050,32,22,480,0,none
+evaluation,joint,10 22.5 30,jt090,219602260,29,22,480,0,none
+evaluation,joint,10 22.5 30,jt091,239093280,59,22,480,0,none
+evaluation,joint,10 22.5 30,jt092,221728850,31,22,480,0,none
+evaluation,joint,10 22.5 30,jt093,250399060,70,22,480,0,none
+evaluation,joint,10 22.5 30,jt094,287780960,98,22,480,0,none
+evaluation,joint,10 22.5 30,jt095,266416430,89,22,480,0,none
+evaluation,joint,10 22.5 30,jt096,235202740,52,22,480,0,none
+evaluation,joint,10 22.5 30,jt097,223234180,34,22,480,480,all
+evaluation,joint,10 22.5 30,jt098,243724940,62,22,480,0,none
+evaluation,joint,10 22.5 30,jt099,218972340,27,22,480,0,none
+evaluation,joint,10 22.5 30,jt100,228146740,43,22,480,0,none
+evaluation,joint,7.5 10 22.5 30,jt001,269158850,90,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt002,269353540,91,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt003,223180110,33,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt004,246927230,66,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt005,250015700,69,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt006,236317120,54,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt007,255460050,77,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt008,280352130,95,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt009,236873980,55,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt010,254842720,75,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt011,243006000,61,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt012,257250340,79,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt013,233745100,50,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt014,281215200,96,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt015,196440620,2,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt016,257956820,81,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt017,188002590,1,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt018,231511740,49,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt019,216411390,23,23,13600,10200,some
+evaluation,joint,7.5 10 22.5 30,jt020,214842690,19,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt021,204760660,9,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt022,228937020,44,23,13600,11424,some
+evaluation,joint,7.5 10 22.5 30,jt023,210874750,13,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt024,263516660,86,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt025,224412940,38,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt026,213864060,17,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt027,263711650,87,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt028,231134980,47,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt029,219025390,28,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt030,224057970,36,23,13600,7200,some
+evaluation,joint,7.5 10 22.5 30,jt031,239092940,58,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt032,230761730,46,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt033,208792540,12,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt034,203410500,7,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt035,262060100,85,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt036,223349540,35,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt037,229907390,45,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt038,231357060,48,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt039,218494060,25,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt040,218838690,26,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt041,227124530,40,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt042,238682130,57,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt043,252237300,72,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt044,228109090,42,23,13600,2176,some
+evaluation,joint,7.5 10 22.5 30,jt045,211452400,15,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt046,252726750,74,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt047,248602000,68,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt048,206075010,10,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt049,259244560,82,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt050,329446430,100,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt051,216316100,22,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt052,212768930,16,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt053,208316500,11,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt054,266018980,88,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt055,243784400,63,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt056,216875760,24,23,13600,3400,some
+evaluation,joint,7.5 10 22.5 30,jt057,224251650,37,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt058,287450340,97,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt059,274655390,93,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt060,198925580,3,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt061,203085600,6,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt062,252663660,73,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt063,273883870,92,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt064,199461410,4,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt065,274856700,94,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt066,227566190,41,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt067,215134240,20,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt068,200900450,5,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt069,244113950,64,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt070,224976060,39,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt071,257455810,80,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt072,260496300,83,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt073,235314780,53,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt074,257073630,78,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt075,204524430,8,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt076,244481220,65,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt077,255064620,76,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt078,219811490,30,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt079,237326260,56,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt080,240252880,60,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt081,214610000,18,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt082,287986750,99,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt083,261383090,84,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt084,247327780,67,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt085,215381570,21,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt086,234654340,51,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt087,250469420,71,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt088,211363920,14,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt089,221984050,32,23,13600,6400,some
+evaluation,joint,7.5 10 22.5 30,jt090,219602260,29,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt091,239093280,59,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt092,221728850,31,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt093,250399060,70,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt094,287780960,98,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt095,266416430,89,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt096,235202740,52,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt097,223234180,34,23,13600,13600,all
+evaluation,joint,7.5 10 22.5 30,jt098,243724940,62,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt099,218972340,27,23,13600,0,none
+evaluation,joint,7.5 10 22.5 30,jt100,228146740,43,23,13600,0,none

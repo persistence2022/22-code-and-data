@@ -1,0 +1,92 @@
+{
+  "physics": "IEA-15-240-RWT-Monopile",
+  "turbine_release": "v1.1.18",
+  "turbine_commit": "86d51c8a1ee65be4f3686087a5c443c0b57e5cfb",
+  "OpenFAST": "4.2.0",
+  "seed": 842125911,
+  "engine": "PCG64",
+  "ell_m": [
+    10,
+    22.5
+  ],
+  "a_m": 15,
+  "main_z_m": -14.999,
+  "secondary_z_m": 0.001,
+  "duration_s": 400,
+  "eval_s": [
+    120,
+    390
+  ],
+  "step_s": 0.005,
+  "record_s": 0.05,
+  "wind_s": 440,
+  "normal_UH": [
+    [
+      20,
+      4
+    ],
+    [
+      20,
+      5
+    ],
+    [
+      22,
+      4
+    ],
+    [
+      22,
+      5
+    ]
+  ],
+  "shift_UH": [
+    [
+      18,
+      4
+    ],
+    [
+      18,
+      6
+    ],
+    [
+      22,
+      6
+    ]
+  ],
+  "n_cal": 39,
+  "main_cut_MNm": 230,
+  "required_margin_MNm": 11.5,
+  "other_cut_MNm": [
+    180,
+    200,
+    210,
+    220,
+    225,
+    229,
+    231,
+    235,
+    240,
+    250,
+    260,
+    280,
+    300
+  ],
+  "alpha": 0.05,
+  "training_sets": [
+    "U22_001..U22_032",
+    "U20_001..U20_032"
+  ],
+  "Ridge": 0.001,
+  "FIR_history_s": 80,
+  "FIR_sub": 4,
+  "H_samples": 1600,
+  "companion_G": [
+    0.05,
+    0.15,
+    0.3
+  ],
+  "bin_SHA256": {
+    "openfast_x64.exe": "dfd0f1456d7f92125ebcf77997b4eb99fd8932fd7df6f54566a3cd4af54cd4e4",
+    "TurbSim_x64.exe": "35056d8d7601f6582972c15847031af97d0e3dd6bbe2f5bbb960d895c83c6ff0",
+    "libdiscon.dll": "b7655a42a3a4084fbf8e3c98fa631d63f56beecf82c69b9851a8dc5449bdbf37"
+  }
+}

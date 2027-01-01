@@ -1,0 +1,9 @@
+﻿cohort,scheme,method,n,fail,edges,self_edges,levels,g_min,gap,at_min_a,at_min_b,worst_g,a,b,p_num,p_den,p,lower_a,lower_b,lower,calls,reuse,comparable,ordered_pairs,total_pairs,gate_open,pass_step,status,lower_status
+C,M,spectrum,39,0,32,0,1,7,0.1794871794871795,7,0,7,7,0,1,128,0.0078125,7,0,-0.040705527366616215,33,14,741,741,741,,,calibration fit,descriptive
+C,M,finite,39,0,32,0,1,7,0.1794871794871795,7,0,7,7,0,1,128,0.0078125,7,0,-0.040705527366616215,33,14,741,741,741,,,calibration fit,descriptive
+C,MR,spectrum,39,0,21,0,1,6,0.15384615384615385,6,0,6,6,0,1,64,0.015625,6,0,-0.05610427827948128,28,14,628,628,741,,,calibration fit,descriptive
+C,MR,finite,39,0,21,0,1,6,0.15384615384615385,6,0,6,6,0,1,64,0.015625,6,0,-0.05610427827948128,28,14,628,628,741,,,calibration fit,descriptive
+C,MR_UH,spectrum,39,0,7,0,1,5,0.1282051282051282,5,0,5,5,0,1,32,0.03125,5,0,-0.0703227521393793,16,8,159,159,741,,,calibration fit,descriptive
+C,MR_UH,finite,39,0,7,0,1,5,0.1282051282051282,5,0,5,5,0,1,32,0.03125,5,0,-0.0703227521393793,16,8,159,159,741,,,calibration fit,descriptive
+C,MR_UH_sync,spectrum,39,0,5,0,1,3,0.07692307692307693,3,0,3,3,0,1,8,0.125,3,0,-0.0938752732917786,10,4,139,139,741,,,calibration fit,descriptive
+C,MR_UH_sync,finite,39,0,5,0,1,3,0.07692307692307693,3,0,3,3,0,1,8,0.125,3,0,-0.0938752732917786,10,4,139,139,741,,,calibration fit,descriptive

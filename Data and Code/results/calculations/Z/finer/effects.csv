@@ -1,0 +1,6 @@
+﻿cohort,scope,requests,measured,assumed,altered,paths,none,beyond,max_down_Nm,max_up_Nm,changed
+Z,primary,512,0,0,0,0,0,0,0,0,
+Z,allocated_common,512,128,0,9,9,0,1,2301040,3703140,zt007@22.5 zt015@30 zt026@22.5 zt047@22.5 zt060@30 zt076@10 zt098@22.5 zt102@10 zt107@10
+Z,allocated_native,512,128,0,9,9,0,1,2160020,3841960,zt007@22.5 zt015@30 zt026@22.5 zt047@22.5 zt060@30 zt076@10 zt098@22.5 zt102@10 zt107@10
+Z,allocated_joint,512,128,0,9,9,0,1,2301040,3841960,zt007@22.5 zt015@30 zt026@22.5 zt047@22.5 zt060@30 zt076@10 zt098@22.5 zt102@10 zt107@10
+Z,unqueried_envelope,512,128,384,17,17,0,1,3000000,3841960,zt007@22.5 zt015@30 zt018@10 zt023@22.5 zt026@22.5 zt033@7.5 zt047@22.5 zt053@30 zt060@30 zt074@22.5 zt076@10 zt098@22.5 zt099@30 zt102@10 zt105@22.5 zt107@10 zt120@30

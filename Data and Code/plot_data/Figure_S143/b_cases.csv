@@ -1,0 +1,2 @@
+﻿winner,group,tag,ell,clock,threshold_Nm,method,qualifying,first_max,max_ties,hit_first,separation,all_tick,connected_tick,free,free_min,free_max,local,local_min,local_max,direction_fixed,closed_free,closed_local,extra_inside,extra_outside,left,right,peak_MNm,A_MNm,B_MNm,difference_MNm
+local,Z,zt100,22.5,standard,230000000,old,1,930,1,0,0.03413375365831716,949,949,181,181,181,40,40,40,-1,181,41,9,149,910,950,222.64677,183.44718,175.84741,7.59977

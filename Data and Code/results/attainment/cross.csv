@@ -1,0 +1,7 @@
+﻿method,condition,records,parents,high_hit,low_hit,high_miss,low_miss
+spectrum,all,174,53,161,12,0,1
+spectrum,under_three,21,16,14,6,0,1
+spectrum,at_least_three,153,49,147,6,0,0
+finite,all,174,53,160,11,1,2
+finite,under_three,21,16,12,6,1,2
+finite,at_least_three,153,49,148,5,0,0

@@ -1,0 +1,5 @@
+﻿fit,calibration,new_paths,ell_m,references,unit
+64,39,128,7.5,std_common both_common both_native,"one trajectory, four supports, three numerical readings"
+64,39,128,10.0,std_common both_common both_native,"one trajectory, four supports, three numerical readings"
+64,39,128,22.5,std_common both_common both_native,"one trajectory, four supports, three numerical readings"
+64,39,128,30.0,std_common both_common both_native,"one trajectory, four supports, three numerical readings"

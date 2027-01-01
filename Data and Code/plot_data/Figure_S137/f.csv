@@ -1,0 +1,11 @@
+﻿group,method,rule,target,paths,requests,bad_paths,rescued_paths,new_bad_paths,both,neither,matched_paths,deferred,false_low,false_high,wrong,omitted,bad,compulsory,actions_changed,reversed,regained,newly_lost
+Z,spectrum,zero,O1,128,512,13,5,5,8,110,13,13,9,4,13,0,13,297,20,3,5,5
+Z,spectrum,original,O1,128,512,15,7,5,8,108,13,9,13,3,16,0,16,297,21,6,8,5
+Z,spectrum,section,O1,128,512,14,6,5,8,109,13,15,12,3,15,0,15,297,24,5,7,5
+Z,spectrum,reaction,O1,128,512,16,9,6,7,106,13,13,6,13,19,0,19,297,30,11,12,6
+Z,spectrum,separate,O1,128,512,13,2,2,11,113,13,12,9,5,14,0,14,297,19,3,3,2
+Z,finite,zero,O1,128,512,2,1,0,1,126,1,55,1,1,2,0,2,297,10,0,1,0
+Z,finite,original,O1,128,512,4,3,0,1,124,1,54,4,0,4,0,4,297,17,0,3,0
+Z,finite,section,O1,128,512,1,1,1,0,126,1,56,1,0,1,0,1,297,20,1,1,1
+Z,finite,reaction,O1,128,512,6,5,0,1,122,1,50,1,7,8,0,8,297,33,2,7,0
+Z,finite,separate,O1,128,512,1,1,1,0,126,1,54,0,1,1,0,1,297,15,0,1,1

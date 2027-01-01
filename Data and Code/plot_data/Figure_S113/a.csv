@@ -1,0 +1,9 @@
+﻿cohort,scheme,method,n,baseline,comparator_patterns,distinct_local_graphs,smallest,few_ordered_pairs,denominator,baseline_comparable,fixed,maximum_num,maximum_den,maximum_p,worst_total,status
+Z,MR_sign,spectrum,128,MR,16,16,26,7484,32512,25028,18,462411533,4294967296,0.10766357486136258,26,descriptive
+Z,MR_sign,finite,128,MR,16,16,26,7484,32512,25028,2,27,67108864,4.023313522338867e-07,26,descriptive
+Z,MR_UH_sign,spectrum,128,MR_UH,65536,31,17,4628,8092,6256,18,2773191,4194304,0.6611802577972412,17,descriptive
+Z,MR_UH_sign,finite,128,MR_UH,65536,31,17,4628,8092,6256,2,191,524288,0.0003643035888671875,17,descriptive
+Z,MR_UH_sync_Rsign,spectrum,128,MR_UH_sync,65536,27,10,1936,8092,5584,18,256719,262144,0.9793052673339844,10,descriptive
+Z,MR_UH_sync_Rsign,finite,128,MR_UH_sync,65536,27,10,1936,8092,5584,2,79,4096,0.019287109375,10,descriptive
+Z,MR_UH_sync_both,spectrum,128,MR_UH_sync,4294967296,210,7,2660,8092,5584,18,2047,2048,0.99951171875,7,descriptive
+Z,MR_UH_sync_both,finite,128,MR_UH_sync,4294967296,210,7,2660,8092,5584,2,23,256,0.08984375,7,descriptive

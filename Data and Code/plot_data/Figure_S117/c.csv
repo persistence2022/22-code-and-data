@@ -1,0 +1,9 @@
+﻿cohort,view,method,setting,U,H,paths,requests,answered,answered_paths,required,required_paths,wrong,wrong_paths,false_low,false_low_paths,false_high,false_high_paths,violated_requirement,violated_requirement_paths,miss_defer,miss_defer_paths,bad,bad_paths,required_correct,failed_tags,failure_rate,ci_lo,ci_hi
+Z,decisions,spectrum,spectrum,20,4,32,128,126,32,73,26,3,2,2,2,1,1,0,0,0,0,3,2,73,zt031 zt106,0.0625,0.007660736346456386,0.20806942989500743
+Z,decisions,spectrum,spectrum,20,5,30,120,117,30,79,25,5,5,4,4,1,1,0,0,0,0,5,5,79,zt009 zt036 zt060 zt068 zt120,0.16666666666666666,0.056421696468071485,0.3472116988341438
+Z,decisions,spectrum,spectrum,22,4,39,156,154,39,99,35,5,5,5,5,0,0,0,0,0,0,5,5,99,zt030 zt065 zt067 zt100 zt123,0.1282051282051282,0.04296834300178916,0.27429941044471584
+Z,decisions,spectrum,spectrum,22,5,27,108,102,27,49,20,6,6,6,6,0,0,0,0,0,0,6,6,49,zt008 zt040 zt079 zt088 zt098 zt124,0.2222222222222222,0.08621693994756671,0.42258306004437884
+Z,decisions,finite,finite,20,4,32,128,115,32,73,26,0,0,0,0,0,0,0,0,0,0,0,0,73,,0.0,0.0,0.10888116067935294
+Z,decisions,finite,finite,20,5,30,120,107,30,79,25,1,1,1,1,0,0,0,0,0,0,1,1,79,zt009,0.03333333333333333,0.0008435709266304789,0.17216945563341268
+Z,decisions,finite,finite,22,4,39,156,145,39,99,35,1,1,1,1,0,0,0,0,0,0,1,1,99,zt123,0.02564102564102564,0.0006489638954819452,0.134763921559498
+Z,decisions,finite,finite,22,5,27,108,89,27,49,20,0,0,0,0,0,0,0,0,0,0,0,0,49,,0.0,0.0,0.12770286761543237

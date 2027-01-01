@@ -1,0 +1,15 @@
+{
+  "circle_steps": 520,
+  "n": 5,
+  "target": 10.36,
+  "witness_denominator": 1000000,
+  "counts": {
+    "split_0": 1098,
+    "split_1": 1259,
+    "split_2": 1871,
+    "split_3": 2610,
+    "leaf": 6795,
+    "empty": 44
+  },
+  "sha256": "fd04bd7e7877f9b70a6d44bfb7636501b2adfc9de5b60b2f55c5080593d0e767"
+}

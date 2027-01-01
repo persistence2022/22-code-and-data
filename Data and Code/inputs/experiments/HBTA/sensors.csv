@@ -1,0 +1,75 @@
+﻿name,direction,location,position,unit
+AS,z,Modal vibration shaker (MVS),According to the MVS position,m/s2
+AG01,z,North bridge wall (joint at bridge deck level),[[-14.     2.25   0.6 ]],m/s2
+AG02,z,North bridge wall (top girder joint),[[-10.5    2.25   4.1 ]],m/s2
+AG03,z,North bridge wall (joint at bridge deck level),[[-7.    2.25  0.6 ]],m/s2
+AG04,z,North bridge wall (top girder joint),[[-3.5   2.25  4.9 ]],m/s2
+AG05,z,North bridge wall (joint at bridge deck level),[[0.   2.25 0.6 ]],m/s2
+AG06,z,North bridge wall (top girder joint),[[3.5  2.25 4.9 ]],m/s2
+AG07,z,North bridge wall (joint at bridge deck level),[[7.   2.25 0.6 ]],m/s2
+AG08,z,North bridge wall (top girder joint),[[10.5   2.25  4.1 ]],m/s2
+AG09,z,North bridge wall (joint at bridge deck level),[[14.    2.25  0.6 ]],m/s2
+AG10,z,South bridge wall (top girder joint),[[-14.    -2.25   3.4 ]],m/s2
+AG11,z,South bridge wall (joint at bridge deck level),[[-10.5   -2.25   0.6 ]],m/s2
+AG12,z,South bridge wall (top girder joint),[[-7.   -2.25  4.6 ]],m/s2
+AG13,z,South bridge wall (joint at bridge deck level),[[-3.5  -2.25  0.6 ]],m/s2
+AG14,z,South bridge wall (top girder joint),[[ 0.   -2.25  5.  ]],m/s2
+AG15,z,South bridge wall (joint at bridge deck level),[[ 3.5  -2.25  0.6 ]],m/s2
+AG16,z,South bridge wall (top girder joint),[[ 7.   -2.25  4.6 ]],m/s2
+AG17,z,South bridge wall (joint at bridge deck level),[[10.5  -2.25  0.6 ]],m/s2
+AG18,z,South bridge wall (top girder joint),[[14.   -2.25  3.4 ]],m/s2
+AL01,z,Below bridge deck at the bridge deck stringer,[[-15.75  -0.95   0.19]],m/s2
+AL02,z,Below bridge deck at the bridge deck stringer,[[-15.75  -0.55   0.19]],m/s2
+AL03,z,Below bridge deck at the bridge deck stringer,[[-15.75   0.55   0.19]],m/s2
+AL04,z,Below bridge deck at the bridge deck stringer,[[-15.75   0.95   0.19]],m/s2
+AL05,z,Below bridge deck at the bridge deck stringer,[[-12.25  -0.95   0.19]],m/s2
+AL06,z,Below bridge deck at the bridge deck stringer,[[-12.25  -0.55   0.19]],m/s2
+AL07,z,Below bridge deck at the bridge deck stringer,[[-12.25   0.55   0.19]],m/s2
+AL08,z,Below bridge deck at the bridge deck stringer,[[-12.25   0.95   0.19]],m/s2
+AL09,z,Below bridge deck at the bridge deck stringer,[[-8.75 -0.95  0.19]],m/s2
+AL10,z,Below bridge deck at the bridge deck stringer,[[-8.75 -0.55  0.19]],m/s2
+AL11,z,Below bridge deck at the bridge deck stringer,[[-8.75  0.55  0.19]],m/s2
+AL12,z,Below bridge deck at the bridge deck stringer,[[-8.75  0.95  0.19]],m/s2
+AL13,z,Below bridge deck at the bridge deck stringer,[[-5.25 -0.95  0.19]],m/s2
+AL14,z,Below bridge deck at the bridge deck stringer,[[-5.25 -0.55  0.19]],m/s2
+AL15,z,Below bridge deck at the bridge deck stringer,[[-5.25  0.55  0.19]],m/s2
+AL16,z,Below bridge deck at the bridge deck stringer,[[-5.25  0.95  0.19]],m/s2
+AL17,z,Below bridge deck at the bridge deck stringer,[[-1.75 -0.95  0.19]],m/s2
+AL18,z,Below bridge deck at the bridge deck stringer,[[-1.75 -0.55  0.19]],m/s2
+AL19,z,Below bridge deck at the bridge deck stringer,[[-1.75  0.55  0.19]],m/s2
+AL20,z,Below bridge deck at the bridge deck stringer,[[-1.75  0.95  0.19]],m/s2
+AL21,z,Below bridge deck at the bridge deck stringer,[[ 1.75 -0.95  0.19]],m/s2
+AL22,z,Below bridge deck at the bridge deck stringer,[[ 1.75 -0.55  0.19]],m/s2
+AL23,z,Below bridge deck at the bridge deck stringer,[[1.75 0.55 0.19]],m/s2
+AL24,z,Below bridge deck at the bridge deck stringer,[[1.75 0.95 0.19]],m/s2
+AL25,z,Below bridge deck at the bridge deck stringer,[[ 5.25 -0.95  0.19]],m/s2
+AL26,z,Below bridge deck at the bridge deck stringer,[[ 5.25 -0.55  0.19]],m/s2
+AL27,z,Below bridge deck at the bridge deck stringer,[[5.25 0.55 0.19]],m/s2
+AL28,z,Below bridge deck at the bridge deck stringer,[[5.25 0.95 0.19]],m/s2
+AL29,z,Below bridge deck at the bridge deck stringer,[[ 8.75 -0.95  0.19]],m/s2
+AL30,z,Below bridge deck at the bridge deck stringer,[[ 8.75 -0.55  0.19]],m/s2
+AL31,z,Below bridge deck at the bridge deck stringer,[[8.75 0.55 0.19]],m/s2
+AL32,z,Below bridge deck at the bridge deck stringer,[[8.75 0.95 0.19]],m/s2
+AL33,z,Below bridge deck at the bridge deck stringer,[[12.25 -0.95  0.19]],m/s2
+AL34,z,Below bridge deck at the bridge deck stringer,[[12.25 -0.55  0.19]],m/s2
+AL35,z,Below bridge deck at the bridge deck stringer,[[12.25  0.55  0.19]],m/s2
+AL36,z,Below bridge deck at the bridge deck stringer,[[12.25  0.95  0.19]],m/s2
+AL37,z,Below bridge deck at the bridge deck stringer,[[15.75 -0.95  0.19]],m/s2
+AL38,z,Below bridge deck at the bridge deck stringer,[[15.75 -0.55  0.19]],m/s2
+AL39,z,Below bridge deck at the bridge deck stringer,[[15.75  0.55  0.19]],m/s2
+AL40,z,Below bridge deck at the bridge deck stringer,[[15.75  0.95  0.19]],m/s2
+SB01,x,South bridge bottom girder,[[-12.25  -2.25   0.  ]],MPa
+SB02,x,North bridge bottom girder,[[-12.25   2.25   0.  ]],MPa
+SB03,x,South bridge bottom girder,[[-5.25 -2.25  0.  ]],MPa
+SB04,x,North bridge bottom girder,[[-5.25  2.25  0.  ]],MPa
+SB05,x,South bridge bottom girder,[[ 5.25 -2.25  0.  ]],MPa
+SB06,x,North bridge bottom girder,[[5.25 2.25 0.  ]],MPa
+SB07,x,South bridge bottom girder,[[12.25 -2.25  0.  ]],MPa
+SB08,x,North bridge bottom girder,[[12.25  2.25  0.  ]],MPa
+SC01,y,Cross girder,[[-10.5   0.    0. ]],MPa
+SC02,y,Cross girder,[[-7.  0.  0.]],MPa
+SC03,y,Cross girder,[[-3.5  0.   0. ]],MPa
+SC04,y,Cross girder,[[0. 0. 0.]],MPa
+SC05,y,Cross girder,[[3.5 0.  0. ]],MPa
+SC06,y,Cross girder,[[7. 0. 0.]],MPa
+SC07,y,Cross girder,[[10.5  0.   0. ]],MPa

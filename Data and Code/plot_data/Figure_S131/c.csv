@@ -1,0 +1,11 @@
+﻿group,method,unit,n,old1,target1,old2,target2,before,after,rescued,added,both,neither,net,pos
+J,spectrum,paths,100,N,N1,O,N1,6,5,1,0,5,94,-1,0
+J,finite,paths,100,N,N1,O,N1,0,1,0,1,0,99,1,0
+J,spectrum,paths,100,N,N1,N,O1,6,4,3,1,3,93,-2,1
+J,finite,paths,100,N,N1,N,O1,0,0,0,0,0,100,0,1
+J,spectrum,paths,100,N,N1,O,O1,6,2,4,0,2,94,-4,2
+J,finite,paths,100,N,N1,O,O1,0,0,0,0,0,100,0,2
+J,spectrum,paths,100,N,N1,N,N3,6,7,0,1,6,93,1,3
+J,finite,paths,100,N,N1,N,N3,0,1,0,1,0,99,1,3
+J,spectrum,paths,100,N,N3,N,N3O1,7,8,0,1,7,92,1,4
+J,finite,paths,100,N,N3,N,N3O1,1,1,0,0,1,99,0,4

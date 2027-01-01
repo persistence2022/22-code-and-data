@@ -1,0 +1,6 @@
+﻿scope,scheme,cap_MNm,eta_MNm,qualification,positive_margin,delta_ms_low,delta_ms_high,axis
+four,complete,.025,.005,sharp,1,21.329745877,21.329745881,4
+four,six,.025,.005,sufficient,1,1.131348056,1.131348057,0
+four,six_long,.025,.005,sufficient,1,1.678733370,1.678733371,1
+four,seven,.025,.005,sufficient,1,6.586054924,6.586054925,2
+four,eight,.025,.005,sufficient,1,10.121999198,10.121999199,3

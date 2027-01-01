@@ -1,0 +1,13 @@
+﻿group,method,feature,count,total,percent
+J,spectrum,both,99,400,24.75
+J,spectrum,NN+OO only,150,400,37.5
+J,spectrum,NO+ON only,9,400,2.25
+J,spectrum,neither,142,400,35.5
+J,spectrum,point bound,159,400,39.75
+J,spectrum,excludes zero,123,400,30.75
+J,finite,both,85,400,21.25
+J,finite,NN+OO only,128,400,32.0
+J,finite,NO+ON only,25,400,6.25
+J,finite,neither,162,400,40.5
+J,finite,point bound,157,400,39.25
+J,finite,excludes zero,137,400,34.25

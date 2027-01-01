@@ -1,0 +1,17 @@
+﻿cohort,scheme,method,additions,n,endpoint,exists,first_Nm,at_zero,anchor_Nm,previous_Nm,previous,boundary,a,b
+Z,M,spectrum,compatible,128,gap,1,4341340,0,4341340,4070370,1,0,20,20
+Z,M,spectrum,unrestricted,128,gap,1,4341340,0,4341340,4070370,1,0,20,20
+Z,M,finite,compatible,128,gap,1,6023780,0,6023780,6021420,1,0,15,15
+Z,M,finite,unrestricted,128,gap,1,6023780,0,6023780,6021420,1,0,15,15
+Z,MR,spectrum,compatible,128,gap,1,2212940,0,2212940,2122270,1,0,14,14
+Z,MR,spectrum,unrestricted,128,gap,1,2212940,0,2212940,2122270,1,0,14,14
+Z,MR,finite,compatible,128,gap,1,5229820,0,5229820,5137410,1,0,16,16
+Z,MR,finite,unrestricted,128,gap,1,5229820,0,5229820,5137410,1,0,16,16
+Z,MR_UH,spectrum,compatible,128,gap,1,742060,0,742060,696300,1,0,12,12
+Z,MR_UH,spectrum,unrestricted,128,gap,1,742060,0,742060,696300,1,0,12,12
+Z,MR_UH,finite,compatible,128,gap,1,3987230,0,3987230,3880740,1,0,15,15
+Z,MR_UH,finite,unrestricted,128,gap,1,3987230,0,3987230,3880740,1,0,15,15
+Z,MR_UH_sync,spectrum,compatible,128,gap,1,696300,0,696300,250500,1,0,11,11
+Z,MR_UH_sync,spectrum,unrestricted,128,gap,1,696300,0,696300,250500,1,0,11,11
+Z,MR_UH_sync,finite,compatible,128,gap,1,3420880,0,3420880,3110450,1,0,15,15
+Z,MR_UH_sync,finite,unrestricted,128,gap,1,3420880,0,3420880,3110450,1,0,15,15

@@ -1,0 +1,9 @@
+﻿rule,method,method_label,policy,unresolved,missed,seen,prior,paths
+edges,spectrum,Spectral,Edges,28,0,1,4,5
+edges,finite,Finite memory,Edges,27,0,1,2,3
+centre,spectrum,Spectral,Centre,5,0,1,4,5
+centre,finite,Finite memory,Centre,7,0,1,2,3
+local,spectrum,Spectral,Local,0,0,1,4,5
+local,finite,Finite memory,Local,0,0,1,2,3
+path,spectrum,Spectral,Path,0,0,1,4,5
+path,finite,Finite memory,Path,0,0,1,2,3

@@ -1,0 +1,17 @@
+﻿cohort,threshold_MNm,method,maximum,attained
+C,230,spectrum,2,91
+C,230,finite,1,91
+C,241.5,spectrum,7,54
+C,241.5,finite,9,54
+J,230,spectrum,4,243
+J,230,finite,3,243
+J,241.5,spectrum,7,178
+J,241.5,finite,5,178
+Y,230,spectrum,1,164
+Y,230,finite,3,164
+Y,241.5,spectrum,1,110
+Y,241.5,finite,2,110
+Z,230,spectrum,5,271
+Z,230,finite,5,271
+Z,241.5,spectrum,4,152
+Z,241.5,finite,4,152

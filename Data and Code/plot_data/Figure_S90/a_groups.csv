@@ -1,0 +1,6 @@
+﻿group,paths,requests,outside,outside_paths,maximum_Nm,max_tag,max_ell,job_s,spectrum_new_hits,spectrum_paths_with_hit,finite_new_hits,finite_paths_with_hit
+query,36,71,0,0,2117680,yt069,30.0,208285.17599999992,1,1,1,1
+diagnostic,8,8,0,0,2087100,yt077,22.5,27922.02999999997,0,0,0,0
+complement,75,241,0,0,2881240,yt006,30.0,757644.1680000001,0,0,0,0
+unseen_paths,40,160,0,0,2881240,yt006,30.0,501890.152,0,0,0,0
+all,80,320,0,0,2881240,yt006,30.0,993851.374,1,1,1,1

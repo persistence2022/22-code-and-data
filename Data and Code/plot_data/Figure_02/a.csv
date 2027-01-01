@@ -1,0 +1,5 @@
+﻿model,height_m,depth_m,base_diameter_m,cut_m,P4_force_m,waterline_m
+prescribed loads,107.6,20,6,10,2.5,20
+prescribed loads,107.6,20,6,10,7.5,20
+prescribed loads,107.6,20,6,10,12.5,20
+prescribed loads,107.6,20,6,10,17.5,20

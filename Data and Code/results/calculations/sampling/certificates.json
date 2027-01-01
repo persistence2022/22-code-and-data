@@ -1,0 +1,257 @@
+{
+  "beam": "92382285d9ab5da4509e32182fd54e4bdbb6d8f7d624e1b60dc99dd8d76579f3",
+  "lower": [
+    {
+      "n": 4,
+      "m_MNm": "1.05",
+      "noise_MNm": "0.00440",
+      "margin_coefficient": "11.399",
+      "high_lower_MNm": "1.100074758303950781",
+      "other_upper_MNm": "0.999844400000000001",
+      "norm_upper": "0.948193793061803163",
+      "leaves": 950,
+      "empty_boxes": 3,
+      "tree_nodes": 1905,
+      "max_depth": 23,
+      "checked_sample_endpoints": 32757,
+      "max_endpoint": "0.999799901611639",
+      "interpolation_error": "0.000147825065919",
+      "max_continuous": "0.999947726677558",
+      "source": "cb1b8fd4af47c7517e2dd3423aa3654bb1abf23eea351979aebc1afeef5715a6"
+    },
+    {
+      "n": 5,
+      "m_MNm": "1.05",
+      "noise_MNm": "0.00485",
+      "margin_coefficient": "10.359",
+      "high_lower_MNm": "1.100159879611259617",
+      "other_upper_MNm": "0.999758850000000001",
+      "norm_upper": "0.948741185806312894",
+      "leaves": 6795,
+      "empty_boxes": 44,
+      "tree_nodes": 13677,
+      "max_depth": 30,
+      "checked_sample_endpoints": 318607,
+      "max_endpoint": "0.999781780557668",
+      "interpolation_error": "0.000147825065919",
+      "max_continuous": "0.999929605623587",
+      "source": "fd04bd7e7877f9b70a6d44bfb7636501b2adfc9de5b60b2f55c5080593d0e767"
+    },
+    {
+      "n": 6,
+      "m_MNm": "1.05",
+      "noise_MNm": "0.00518",
+      "margin_coefficient": "9.689",
+      "high_lower_MNm": "1.100107435236619429",
+      "other_upper_MNm": "0.999810980000000001",
+      "norm_upper": "0.949143308006682711",
+      "leaves": 31682,
+      "empty_boxes": 198,
+      "tree_nodes": 63759,
+      "max_depth": 42,
+      "checked_sample_endpoints": 1913220,
+      "max_endpoint": "0.999797720315924",
+      "interpolation_error": "0.000147825065919",
+      "max_continuous": "0.999945545381843",
+      "source": "78caadebde5133d975e3303f5e1919d33727a229f78e93f0d9bb52a5404acef1"
+    },
+    {
+      "n": 7,
+      "m_MNm": "1.05",
+      "noise_MNm": "0.00534",
+      "margin_coefficient": "9.389",
+      "high_lower_MNm": "1.100055522812551460",
+      "other_upper_MNm": "0.999862740000000001",
+      "norm_upper": "0.949338489558023617",
+      "leaves": 201328,
+      "empty_boxes": 1480,
+      "tree_nodes": 405615,
+      "max_depth": 49,
+      "checked_sample_endpoints": 13490311,
+      "max_endpoint": "0.999798605944681",
+      "interpolation_error": "0.000147825065919",
+      "max_continuous": "0.999946431010599",
+      "source": "6be6e4121a286eb468cf6c35874a15435159c8a7b54def35e28a87f5aa1581b3"
+    }
+  ],
+  "trial": false,
+  "noiseless": {
+    "ticks": [
+      0,
+      104,
+      208,
+      416
+    ],
+    "seconds": [
+      0.0,
+      5.2,
+      10.4,
+      20.8
+    ],
+    "det_lower": "2.795084971874737120"
+  },
+  "upper": [
+    {
+      "name": "four",
+      "n": 4,
+      "ticks": [
+        0,
+        27,
+        70,
+        97
+      ],
+      "seconds": [
+        0.0,
+        1.35,
+        3.5,
+        4.85
+      ],
+      "corner_pairs": 8,
+      "retained_pairs": 8,
+      "abs_det_min": "3.271481160425910093",
+      "upper_22_5": "11.938074306858177991",
+      "upper_30": "5.540686382459742853",
+      "threshold_eta_lower": "0.004188280179431956",
+      "diameter_at_0p005_MNm": "0.119380743068581780"
+    },
+    {
+      "name": "five",
+      "n": 5,
+      "ticks": [
+        0,
+        104,
+        208,
+        312,
+        416
+      ],
+      "seconds": [
+        0.0,
+        5.2,
+        10.4,
+        15.6,
+        20.8
+      ],
+      "corner_pairs": 40,
+      "retained_pairs": 15,
+      "abs_det_min": "2.795084971874737120",
+      "upper_22_5": "10.731263134176436235",
+      "upper_30": "4.915841924132112551",
+      "threshold_eta_lower": "0.004659283755773566",
+      "diameter_at_0p005_MNm": "0.107312631341764363"
+    },
+    {
+      "name": "six",
+      "n": 6,
+      "ticks": [
+        0,
+        15,
+        32,
+        77,
+        94,
+        109
+      ],
+      "seconds": [
+        0.0,
+        0.75,
+        1.6,
+        3.85,
+        4.7,
+        5.45
+      ],
+      "corner_pairs": 120,
+      "retained_pairs": 18,
+      "abs_det_min": "0.407698023322732764",
+      "upper_22_5": "9.934068173093331156",
+      "upper_30": "4.553552947344701509",
+      "threshold_eta_lower": "0.005033184706284403",
+      "diameter_at_0p005_MNm": "0.099340681730933312"
+    },
+    {
+      "name": "six_long",
+      "n": 6,
+      "ticks": [
+        0,
+        79,
+        95,
+        141,
+        237,
+        331
+      ],
+      "seconds": [
+        0.0,
+        3.95,
+        4.75,
+        7.05,
+        11.85,
+        16.55
+      ],
+      "corner_pairs": 120,
+      "retained_pairs": 18,
+      "abs_det_min": "0.435238968885695475",
+      "upper_22_5": "9.896145439672826848",
+      "upper_30": "4.557557980022268750",
+      "threshold_eta_lower": "0.005052472228182312",
+      "diameter_at_0p005_MNm": "0.098961454396728269"
+    },
+    {
+      "name": "seven",
+      "n": 7,
+      "ticks": [
+        0,
+        14,
+        27,
+        42,
+        107,
+        121,
+        266
+      ],
+      "seconds": [
+        0.0,
+        0.7,
+        1.35,
+        2.1,
+        5.35,
+        6.05,
+        13.3
+      ],
+      "corner_pairs": 280,
+      "retained_pairs": 24,
+      "abs_det_min": "0.063032195920410857",
+      "upper_22_5": "9.566945130151330576",
+      "upper_30": "4.399818528815877151",
+      "threshold_eta_lower": "0.005226328709926352",
+      "diameter_at_0p005_MNm": "0.095669451301513306"
+    },
+    {
+      "name": "eight",
+      "n": 8,
+      "ticks": [
+        0,
+        23,
+        70,
+        81,
+        104,
+        266,
+        335,
+        358
+      ],
+      "seconds": [
+        0.0,
+        1.15,
+        3.5,
+        4.05,
+        5.2,
+        13.3,
+        16.75,
+        17.9
+      ],
+      "corner_pairs": 560,
+      "retained_pairs": 32,
+      "abs_det_min": "0.065818650835011958",
+      "upper_22_5": "9.343268345606442302",
+      "upper_30": "4.290697839782713568",
+      "threshold_eta_lower": "0.005351446426507902",
+      "diameter_at_0p005_MNm": "0.093432683456064424"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "ranges": {
+    "N": [
+      0.1,
+      1
+    ],
+    "O": [
+      0.1,
+      0.75
+    ],
+    "I": [
+      0.18,
+      1
+    ],
+    "B": [
+      0.18,
+      0.75
+    ]
+  },
+  "stations": {
+    "N": [
+      5,
+      50
+    ],
+    "O": [
+      5,
+      37
+    ],
+    "I": [
+      9,
+      50
+    ],
+    "B": [
+      9,
+      37
+    ]
+  },
+  "diagnostic": [
+    "O",
+    "I",
+    "B"
+  ],
+  "upper": 0.3,
+  "window": [
+    120,
+    390
+  ],
+  "ncal": 39,
+  "neval": 100,
+  "threshold": 230,
+  "half_band": 11.5,
+  "methods": [
+    "spectrum",
+    "finite"
+  ],
+  "bootstrap": [
+    10000,
+    711091
+  ],
+  "continuous": [
+    180,
+    300
+  ],
+  "main": "all",
+  "variants": [
+    "std",
+    "both"
+  ]
+}

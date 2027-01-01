@@ -1,0 +1,55 @@
+﻿method,masks,f_bad,failures
+spectrum,D|D|D|D,6,027 035 041 069 077 079
+finite,D|D|D|D,3,035 041 079
+spectrum,D|D|D|DH,6,027 035 041 069 077 079
+finite,D|D|D|DH,3,035 041 079
+spectrum,D|D|D|H,6,027 035 041 069 077 079
+finite,D|D|D|H,3,035 041 079
+spectrum,D|L|D|D,5,027 035 041 077 079
+finite,D|L|D|D,4,035 041 069 079
+spectrum,D|L|D|DH,5,027 035 041 077 079
+finite,D|L|D|DH,4,035 041 069 079
+spectrum,D|L|D|H,5,027 035 041 077 079
+finite,D|L|D|H,4,035 041 069 079
+spectrum,D|LD|D|D,5,027 035 041 077 079
+finite,D|LD|D|D,3,035 041 079
+spectrum,D|LD|D|DH,5,027 035 041 077 079
+finite,D|LD|D|DH,3,035 041 079
+spectrum,D|LD|D|H,5,027 035 041 077 079
+finite,D|LD|D|H,3,035 041 079
+spectrum,L|D|D|D,5,027 035 069 077 079
+finite,L|D|D|D,2,035 079
+spectrum,L|D|D|DH,5,027 035 069 077 079
+finite,L|D|D|DH,2,035 079
+spectrum,L|D|D|H,5,027 035 069 077 079
+finite,L|D|D|H,2,035 079
+spectrum,L|L|D|D,4,027 035 077 079
+finite,L|L|D|D,3,035 069 079
+spectrum,L|L|D|DH,4,027 035 077 079
+finite,L|L|D|DH,3,035 069 079
+spectrum,L|L|D|H,4,027 035 077 079
+finite,L|L|D|H,3,035 069 079
+spectrum,L|LD|D|D,4,027 035 077 079
+finite,L|LD|D|D,2,035 079
+spectrum,L|LD|D|DH,4,027 035 077 079
+finite,L|LD|D|DH,2,035 079
+spectrum,L|LD|D|H,4,027 035 077 079
+finite,L|LD|D|H,2,035 079
+spectrum,LD|D|D|D,5,027 035 069 077 079
+finite,LD|D|D|D,2,035 079
+spectrum,LD|D|D|DH,5,027 035 069 077 079
+finite,LD|D|D|DH,2,035 079
+spectrum,LD|D|D|H,5,027 035 069 077 079
+finite,LD|D|D|H,2,035 079
+spectrum,LD|L|D|D,4,027 035 077 079
+finite,LD|L|D|D,3,035 069 079
+spectrum,LD|L|D|DH,4,027 035 077 079
+finite,LD|L|D|DH,3,035 069 079
+spectrum,LD|L|D|H,4,027 035 077 079
+finite,LD|L|D|H,3,035 069 079
+spectrum,LD|LD|D|D,4,027 035 077 079
+finite,LD|LD|D|D,2,035 079
+spectrum,LD|LD|D|DH,4,027 035 077 079
+finite,LD|LD|D|DH,2,035 079
+spectrum,LD|LD|D|H,4,027 035 077 079
+finite,LD|LD|D|H,2,035 079

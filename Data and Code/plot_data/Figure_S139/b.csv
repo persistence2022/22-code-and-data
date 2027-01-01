@@ -1,0 +1,5 @@
+﻿group,method,n,rule,width_from,record,q,calibration_feasible,failed,answered,wrong,missed,tags
+Z,spectrum,128,joint,two,two,0.0019184362533005964,1,18,499,19,0,zt008 zt009 zt030 zt031 zt036 zt040 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+Z,spectrum,128,joint,two,uniform25,0.0019184362533005964,0,24,502,28,0,zt008 zt009 zt014 zt023 zt030 zt033 zt036 zt040 zt060 zt065 zt067 zt068 zt073 zt077 zt079 zt081 zt088 zt098 zt100 zt106 zt120 zt123 zt124 zt125
+Z,spectrum,128,joint,uniform25,two,0.012293242592594093,1,2,442,2,0,zt120 zt123
+Z,spectrum,128,joint,uniform25,uniform25,0.012293242592594093,1,6,441,5,1,zt009 zt030 zt106 zt120 zt123 zt124

@@ -1,0 +1,13 @@
+﻿scenario,method,full_comparison,remaining,violations,largest_Nm,admissible,ordered_lo,ordered_full,ordered_hi,ordered_contained,frozen_lo,frozen_full,frozen_hi,frozen_contained,tail_bracket,tail_lo,tail_full,tail_hi,tail_contained
+requested,spectrum,prior_four,249,0,2881240,1,18,18,22,1,5,5,5,1,1,21/1048576,1351/1048576,1351/1048576,1
+requested,finite,prior_four,249,0,2881240,1,18,18,22,1,3,3,3,1,1,3/1048576,211/1048576,211/1048576,1
+native,spectrum,prior_four,241,0,2881240,1,18,18,22,1,5,5,5,1,1,5/131072,1351/1048576,1351/1048576,1
+native,finite,prior_four,241,0,2881240,1,18,18,22,1,3,3,3,1,1,3/1048576,211/1048576,211/1048576,1
+middle,spectrum,prior_middle,241,0,2880060,1,18,18,22,1,5,5,5,1,1,5/131072,1351/1048576,1351/1048576,1
+middle,finite,prior_middle,241,0,2880060,1,18,18,22,1,3,3,3,1,1,3/1048576,211/1048576,211/1048576,1
+coarse,spectrum,prior_coarse,241,0,2716680,1,18,18,22,1,5,5,5,1,1,5/131072,1351/1048576,1351/1048576,1
+coarse,finite,prior_coarse,241,0,2716680,1,18,18,22,1,3,3,3,1,1,3/1048576,211/1048576,211/1048576,1
+expanded,spectrum,prior_both,241,0,2881240,1,18,18,22,1,5,5,5,1,1,5/131072,1351/1048576,1351/1048576,1
+expanded,finite,prior_both,241,0,2881240,1,18,18,22,1,3,3,3,1,1,3/1048576,211/1048576,211/1048576,1
+clocks,spectrum,prior_clocks,241,0,2881240,1,18,18,22,1,5,5,5,1,1,5/131072,1351/1048576,1351/1048576,1
+clocks,finite,prior_clocks,241,0,2881240,1,18,18,22,1,3,3,3,1,1,3/1048576,211/1048576,211/1048576,1

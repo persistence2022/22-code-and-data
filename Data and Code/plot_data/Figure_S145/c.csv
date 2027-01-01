@@ -1,0 +1,13 @@
+﻿group,source,target,scope,level,groups,requests,minimum_disagreements,minimum_parents,parents_at_request_minimum,requests_at_parent_minimum,first_joint_request_optimum,first_joint_parent_optimum,inverted_groups,incompatible_signs
+J,s,f,all,all,1,400,4,4,4,4,0.007223735076429309,0.007223735076429309,1,0
+J,s,f,all,sign,2,400,4,,,,,,2,0
+J,s,f,all,length,8,400,2,,,,,,2,0
+J,s,f,all,cell,32,400,1,,,,,,1,0
+Y,s,f,all,all,1,320,5,5,5,5,0.0073259801332422585,0.0073259801332422585,1,0
+Y,s,f,all,sign,2,320,5,,,,,,2,0
+Y,s,f,all,length,8,320,3,,,,,,3,0
+Y,s,f,all,cell,32,320,1,,,,,,1,0
+Z,s,f,all,all,1,512,11,10,10,11,0.00835712508450575,0.00835712508450575,1,0
+Z,s,f,all,sign,2,512,10,,,,,,2,0
+Z,s,f,all,length,8,512,7,,,,,,5,0
+Z,s,f,all,cell,32,512,5,,,,,,5,0

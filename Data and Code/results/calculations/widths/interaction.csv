@@ -1,0 +1,13 @@
+﻿group,method,n,rule,full_own,sparse_at_full,full_at_sparse,sparse_own,total,record,width,interaction,gain2,gain1,loss1,loss2,nonzero
+C,spectrum,39,joint,0,4,0,0,0,4,0,-4,0,4,0,0,jc016 jc021 jc032 jc034
+C,spectrum,39,decision,1,4,0,1,0,3,-1,-2,0,3,1,0,jc016 jc021 jc032 jc034
+C,finite,39,decision,1,5,0,1,0,4,-1,-3,0,3,0,0,jc016 jc021 jc034
+J,spectrum,100,joint,7,11,3,4,-3,4,-4,-3,0,4,1,0,jt003 jt066 jt081 jt087 jt097
+J,spectrum,100,decision,7,12,2,5,-2,5,-5,-2,0,3,1,0,jt011 jt061 jt066 jt081
+J,finite,100,decision,5,10,1,5,0,5,-4,-1,0,4,3,0,jt003 jt005 jt011 jt066 jt068 jt081 jt087
+Y,spectrum,80,joint,4,9,2,2,-2,5,-2,-5,0,5,0,0,yt002 yt034 yt040 yt044 yt054
+Y,spectrum,80,decision,4,10,2,3,-1,6,-2,-5,0,5,0,0,yt002 yt034 yt038 yt044 yt054
+Y,finite,80,decision,4,11,2,3,-1,7,-2,-6,0,6,0,0,yt002 yt035 yt040 yt044 yt069 yt075
+Z,spectrum,128,joint,18,24,2,6,-12,6,-16,-2,0,7,5,0,zt009 zt014 zt023 zt030 zt031 zt033 zt073 zt077 zt081 zt106 zt124 zt125
+Z,spectrum,128,decision,19,24,4,12,-7,5,-15,3,0,5,8,0,zt014 zt023 zt031 zt033 zt036 zt065 zt067 zt068 zt073 zt077 zt100 zt106 zt124
+Z,finite,128,decision,15,22,1,4,-11,7,-14,-4,0,9,5,0,zt008 zt009 zt014 zt033 zt036 zt040 zt068 zt074 zt077 zt088 zt100 zt106 zt124 zt125

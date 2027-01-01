@@ -1,0 +1,781 @@
+﻿setting,state,axis,nominal,count,within,concentrated,longest,first,last,t0,t1,status
+primary,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+primary,FVABCD,e,2,146,15,0,0,,,,,weak harmonic
+primary,FVABCD,e,3,146,16,0,0,,,,,weak harmonic
+primary,FVABCD,e,4,146,16,0,0,,,,,weak harmonic
+primary,FVABCD,e,5,146,17,0,0,,,,,weak harmonic
+primary,FVABCD,e,6,146,13,11,11,113,123,226.0,254.0,observed
+primary,FVABC,e,1,255,15,0,0,,,,,weak harmonic
+primary,FVABC,e,2,255,18,0,0,,,,,weak harmonic
+primary,FVABC,e,3,255,15,0,0,,,,,weak harmonic
+primary,FVABC,e,4,255,16,0,0,,,,,weak harmonic
+primary,FVABC,e,5,255,15,0,0,,,,,weak harmonic
+primary,FVABC,e,6,255,18,2,1,,,,,short
+primary,FVABC,e,7,255,15,0,0,,,,,weak harmonic
+primary,FVABC,e,8,255,18,13,13,164,176,328.0,360.0,observed
+primary,FVABC,e,9,255,17,0,0,,,,,weak harmonic
+primary,FVABC,e,10,255,15,0,0,,,,,weak harmonic
+primary,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+primary,FVAB,e,2,112,15,0,0,,,,,weak harmonic
+primary,FVAB,e,3,112,14,0,0,,,,,weak harmonic
+primary,FVAB,e,4,112,14,0,0,,,,,weak harmonic
+primary,FVAB,e,5,112,16,0,0,,,,,weak harmonic
+primary,FVAB,e,6,112,5,0,0,,,,,weak harmonic
+primary,FVAB,e,7,112,0,0,0,,,,,out of band
+primary,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+primary,FVAB,e,9,112,0,0,0,,,,,out of band
+primary,FVAB,e,10,112,0,0,0,,,,,out of band
+primary,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+primary,FVAB,e,12,112,0,0,0,,,,,out of band
+primary,FVAB,e,13,112,0,0,0,,,,,out of band
+primary,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+primary,FVAB_2,e,2,302,14,0,0,,,,,weak harmonic
+primary,FVAB_2,e,3,302,16,0,0,,,,,weak harmonic
+primary,FVAB_2,e,4,302,16,0,0,,,,,weak harmonic
+primary,FVAB_2,e,5,302,17,0,0,,,,,weak harmonic
+primary,FVAB_2,e,6,302,17,0,0,,,,,weak harmonic
+primary,FVAB_2,e,7,302,17,0,0,,,,,weak harmonic
+primary,FVAB_2,e,8,302,18,0,0,,,,,weak harmonic
+primary,FVAB_2,e,9,302,17,0,0,,,,,weak harmonic
+primary,FVAB_2,e,10,302,16,0,0,,,,,weak harmonic
+primary,FVAB_2,e,11,302,17,0,0,,,,,weak harmonic
+primary,FVAB_2,e,12,302,16,0,0,,,,,weak harmonic
+primary,FVAB_2,e,13,302,16,0,0,,,,,weak harmonic
+primary,FVABC,n,1,292,4,0,0,,,,,weak harmonic
+primary,FVABC,n,2,292,15,0,0,,,,,weak harmonic
+primary,FVABC,n,3,292,19,0,0,,,,,weak harmonic
+primary,FVABC,n,4,292,14,0,0,,,,,weak harmonic
+primary,FVABC,n,5,292,17,0,0,,,,,weak harmonic
+primary,FVABC,n,6,292,20,0,0,,,,,weak harmonic
+primary,FVABC,n,7,292,22,0,0,,,,,weak harmonic
+primary,FVABC,n,8,292,18,0,0,,,,,weak harmonic
+primary,FVABC,n,9,292,20,0,0,,,,,weak harmonic
+primary,FVABC,n,10,292,18,0,0,,,,,weak harmonic
+primary,FVAB,n,1,300,2,0,0,,,,,weak harmonic
+primary,FVAB,n,2,300,17,0,0,,,,,weak harmonic
+primary,FVAB,n,3,300,16,0,0,,,,,weak harmonic
+primary,FVAB,n,4,300,14,0,0,,,,,weak harmonic
+primary,FVAB,n,5,300,17,0,0,,,,,weak harmonic
+primary,FVAB,n,6,300,20,0,0,,,,,weak harmonic
+primary,FVAB,n,7,300,17,0,0,,,,,weak harmonic
+primary,FVAB,n,8,300,20,0,0,,,,,weak harmonic
+primary,FVAB,n,9,300,17,0,0,,,,,weak harmonic
+primary,FVAB,n,10,300,17,0,0,,,,,weak harmonic
+primary,FVAB,n,11,300,20,0,0,,,,,weak harmonic
+primary,FVAB,n,12,300,15,0,0,,,,,weak harmonic
+primary,FVAB,n,13,300,4,0,0,,,,,weak harmonic
+primary,FVAB_2,n,1,313,7,0,0,,,,,weak harmonic
+primary,FVAB_2,n,2,313,12,0,0,,,,,weak harmonic
+primary,FVAB_2,n,3,313,16,0,0,,,,,weak harmonic
+primary,FVAB_2,n,4,313,17,0,0,,,,,weak harmonic
+primary,FVAB_2,n,5,313,14,0,0,,,,,weak harmonic
+primary,FVAB_2,n,6,313,18,0,0,,,,,weak harmonic
+primary,FVAB_2,n,7,313,21,0,0,,,,,weak harmonic
+primary,FVAB_2,n,8,313,15,0,0,,,,,weak harmonic
+primary,FVAB_2,n,9,313,18,0,0,,,,,weak harmonic
+primary,FVAB_2,n,10,313,19,0,0,,,,,weak harmonic
+primary,FVAB_2,n,11,313,18,0,0,,,,,weak harmonic
+primary,FVAB_2,n,12,313,17,0,0,,,,,weak harmonic
+primary,FVAB_2,n,13,313,16,0,0,,,,,weak harmonic
+tight,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+tight,FVABCD,e,2,146,14,0,0,,,,,weak harmonic
+tight,FVABCD,e,3,146,15,0,0,,,,,weak harmonic
+tight,FVABCD,e,4,146,13,0,0,,,,,weak harmonic
+tight,FVABCD,e,5,146,15,0,0,,,,,weak harmonic
+tight,FVABCD,e,6,146,13,11,11,113,123,226.0,254.0,observed
+tight,FVABC,e,1,255,12,0,0,,,,,weak harmonic
+tight,FVABC,e,2,255,16,0,0,,,,,weak harmonic
+tight,FVABC,e,3,255,14,0,0,,,,,weak harmonic
+tight,FVABC,e,4,255,15,0,0,,,,,weak harmonic
+tight,FVABC,e,5,255,14,0,0,,,,,weak harmonic
+tight,FVABC,e,6,255,17,2,1,,,,,short
+tight,FVABC,e,7,255,15,0,0,,,,,weak harmonic
+tight,FVABC,e,8,255,16,13,13,164,176,328.0,360.0,observed
+tight,FVABC,e,9,255,15,0,0,,,,,weak harmonic
+tight,FVABC,e,10,255,12,0,0,,,,,weak harmonic
+tight,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+tight,FVAB,e,2,112,14,0,0,,,,,weak harmonic
+tight,FVAB,e,3,112,14,0,0,,,,,weak harmonic
+tight,FVAB,e,4,112,14,0,0,,,,,weak harmonic
+tight,FVAB,e,5,112,14,0,0,,,,,weak harmonic
+tight,FVAB,e,6,112,4,0,0,,,,,weak harmonic
+tight,FVAB,e,7,112,0,0,0,,,,,out of band
+tight,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+tight,FVAB,e,9,112,0,0,0,,,,,out of band
+tight,FVAB,e,10,112,0,0,0,,,,,out of band
+tight,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+tight,FVAB,e,12,112,0,0,0,,,,,out of band
+tight,FVAB,e,13,112,0,0,0,,,,,out of band
+tight,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+tight,FVAB_2,e,2,302,13,0,0,,,,,weak harmonic
+tight,FVAB_2,e,3,302,16,0,0,,,,,weak harmonic
+tight,FVAB_2,e,4,302,13,0,0,,,,,weak harmonic
+tight,FVAB_2,e,5,302,17,0,0,,,,,weak harmonic
+tight,FVAB_2,e,6,302,15,0,0,,,,,weak harmonic
+tight,FVAB_2,e,7,302,16,0,0,,,,,weak harmonic
+tight,FVAB_2,e,8,302,15,0,0,,,,,weak harmonic
+tight,FVAB_2,e,9,302,17,0,0,,,,,weak harmonic
+tight,FVAB_2,e,10,302,15,0,0,,,,,weak harmonic
+tight,FVAB_2,e,11,302,15,0,0,,,,,weak harmonic
+tight,FVAB_2,e,12,302,14,0,0,,,,,weak harmonic
+tight,FVAB_2,e,13,302,14,0,0,,,,,weak harmonic
+tight,FVABC,n,1,292,3,0,0,,,,,weak harmonic
+tight,FVABC,n,2,292,15,0,0,,,,,weak harmonic
+tight,FVABC,n,3,292,16,0,0,,,,,weak harmonic
+tight,FVABC,n,4,292,13,0,0,,,,,weak harmonic
+tight,FVABC,n,5,292,14,0,0,,,,,weak harmonic
+tight,FVABC,n,6,292,18,0,0,,,,,weak harmonic
+tight,FVABC,n,7,292,18,0,0,,,,,weak harmonic
+tight,FVABC,n,8,292,17,0,0,,,,,weak harmonic
+tight,FVABC,n,9,292,17,0,0,,,,,weak harmonic
+tight,FVABC,n,10,292,16,0,0,,,,,weak harmonic
+tight,FVAB,n,1,300,1,0,0,,,,,weak harmonic
+tight,FVAB,n,2,300,15,0,0,,,,,weak harmonic
+tight,FVAB,n,3,300,15,0,0,,,,,weak harmonic
+tight,FVAB,n,4,300,13,0,0,,,,,weak harmonic
+tight,FVAB,n,5,300,15,0,0,,,,,weak harmonic
+tight,FVAB,n,6,300,19,0,0,,,,,weak harmonic
+tight,FVAB,n,7,300,15,0,0,,,,,weak harmonic
+tight,FVAB,n,8,300,17,0,0,,,,,weak harmonic
+tight,FVAB,n,9,300,15,0,0,,,,,weak harmonic
+tight,FVAB,n,10,300,16,0,0,,,,,weak harmonic
+tight,FVAB,n,11,300,14,0,0,,,,,weak harmonic
+tight,FVAB,n,12,300,14,0,0,,,,,weak harmonic
+tight,FVAB,n,13,300,1,0,0,,,,,weak harmonic
+tight,FVAB_2,n,1,313,5,0,0,,,,,weak harmonic
+tight,FVAB_2,n,2,313,11,0,0,,,,,weak harmonic
+tight,FVAB_2,n,3,313,14,0,0,,,,,weak harmonic
+tight,FVAB_2,n,4,313,15,0,0,,,,,weak harmonic
+tight,FVAB_2,n,5,313,13,0,0,,,,,weak harmonic
+tight,FVAB_2,n,6,313,18,0,0,,,,,weak harmonic
+tight,FVAB_2,n,7,313,21,0,0,,,,,weak harmonic
+tight,FVAB_2,n,8,313,14,0,0,,,,,weak harmonic
+tight,FVAB_2,n,9,313,17,0,0,,,,,weak harmonic
+tight,FVAB_2,n,10,313,18,0,0,,,,,weak harmonic
+tight,FVAB_2,n,11,313,15,0,0,,,,,weak harmonic
+tight,FVAB_2,n,12,313,15,0,0,,,,,weak harmonic
+tight,FVAB_2,n,13,313,14,0,0,,,,,weak harmonic
+loose,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+loose,FVABCD,e,2,146,16,0,0,,,,,weak harmonic
+loose,FVABCD,e,3,146,17,0,0,,,,,weak harmonic
+loose,FVABCD,e,4,146,18,0,0,,,,,weak harmonic
+loose,FVABCD,e,5,146,18,0,0,,,,,weak harmonic
+loose,FVABCD,e,6,146,14,11,11,113,123,226.0,254.0,observed
+loose,FVABC,e,1,255,16,0,0,,,,,weak harmonic
+loose,FVABC,e,2,255,18,0,0,,,,,weak harmonic
+loose,FVABC,e,3,255,15,0,0,,,,,weak harmonic
+loose,FVABC,e,4,255,16,0,0,,,,,weak harmonic
+loose,FVABC,e,5,255,16,0,0,,,,,weak harmonic
+loose,FVABC,e,6,255,18,2,1,,,,,short
+loose,FVABC,e,7,255,16,0,0,,,,,weak harmonic
+loose,FVABC,e,8,255,18,13,13,164,176,328.0,360.0,observed
+loose,FVABC,e,9,255,17,0,0,,,,,weak harmonic
+loose,FVABC,e,10,255,17,0,0,,,,,weak harmonic
+loose,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+loose,FVAB,e,2,112,16,0,0,,,,,weak harmonic
+loose,FVAB,e,3,112,15,0,0,,,,,weak harmonic
+loose,FVAB,e,4,112,14,0,0,,,,,weak harmonic
+loose,FVAB,e,5,112,16,0,0,,,,,weak harmonic
+loose,FVAB,e,6,112,5,0,0,,,,,weak harmonic
+loose,FVAB,e,7,112,0,0,0,,,,,out of band
+loose,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+loose,FVAB,e,9,112,0,0,0,,,,,out of band
+loose,FVAB,e,10,112,0,0,0,,,,,out of band
+loose,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+loose,FVAB,e,12,112,0,0,0,,,,,out of band
+loose,FVAB,e,13,112,0,0,0,,,,,out of band
+loose,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+loose,FVAB_2,e,2,302,15,0,0,,,,,weak harmonic
+loose,FVAB_2,e,3,302,17,0,0,,,,,weak harmonic
+loose,FVAB_2,e,4,302,16,0,0,,,,,weak harmonic
+loose,FVAB_2,e,5,302,18,0,0,,,,,weak harmonic
+loose,FVAB_2,e,6,302,19,0,0,,,,,weak harmonic
+loose,FVAB_2,e,7,302,18,0,0,,,,,weak harmonic
+loose,FVAB_2,e,8,302,18,0,0,,,,,weak harmonic
+loose,FVAB_2,e,9,302,19,0,0,,,,,weak harmonic
+loose,FVAB_2,e,10,302,16,0,0,,,,,weak harmonic
+loose,FVAB_2,e,11,302,17,0,0,,,,,weak harmonic
+loose,FVAB_2,e,12,302,16,0,0,,,,,weak harmonic
+loose,FVAB_2,e,13,302,16,0,0,,,,,weak harmonic
+loose,FVABC,n,1,292,5,0,0,,,,,weak harmonic
+loose,FVABC,n,2,292,16,0,0,,,,,weak harmonic
+loose,FVABC,n,3,292,21,0,0,,,,,weak harmonic
+loose,FVABC,n,4,292,14,0,0,,,,,weak harmonic
+loose,FVABC,n,5,292,17,0,0,,,,,weak harmonic
+loose,FVABC,n,6,292,22,0,0,,,,,weak harmonic
+loose,FVABC,n,7,292,23,0,0,,,,,weak harmonic
+loose,FVABC,n,8,292,20,0,0,,,,,weak harmonic
+loose,FVABC,n,9,292,21,0,0,,,,,weak harmonic
+loose,FVABC,n,10,292,18,0,0,,,,,weak harmonic
+loose,FVAB,n,1,300,2,0,0,,,,,weak harmonic
+loose,FVAB,n,2,300,17,0,0,,,,,weak harmonic
+loose,FVAB,n,3,300,16,0,0,,,,,weak harmonic
+loose,FVAB,n,4,300,14,0,0,,,,,weak harmonic
+loose,FVAB,n,5,300,17,0,0,,,,,weak harmonic
+loose,FVAB,n,6,300,20,0,0,,,,,weak harmonic
+loose,FVAB,n,7,300,17,0,0,,,,,weak harmonic
+loose,FVAB,n,8,300,20,0,0,,,,,weak harmonic
+loose,FVAB,n,9,300,18,0,0,,,,,weak harmonic
+loose,FVAB,n,10,300,19,0,0,,,,,weak harmonic
+loose,FVAB,n,11,300,23,0,0,,,,,weak harmonic
+loose,FVAB,n,12,300,15,0,0,,,,,weak harmonic
+loose,FVAB,n,13,300,5,0,0,,,,,weak harmonic
+loose,FVAB_2,n,1,313,7,0,0,,,,,weak harmonic
+loose,FVAB_2,n,2,313,12,0,0,,,,,weak harmonic
+loose,FVAB_2,n,3,313,17,0,0,,,,,weak harmonic
+loose,FVAB_2,n,4,313,18,0,0,,,,,weak harmonic
+loose,FVAB_2,n,5,313,15,0,0,,,,,weak harmonic
+loose,FVAB_2,n,6,313,19,0,0,,,,,weak harmonic
+loose,FVAB_2,n,7,313,22,0,0,,,,,weak harmonic
+loose,FVAB_2,n,8,313,16,0,0,,,,,weak harmonic
+loose,FVAB_2,n,9,313,19,0,0,,,,,weak harmonic
+loose,FVAB_2,n,10,313,19,0,0,,,,,weak harmonic
+loose,FVAB_2,n,11,313,19,0,0,,,,,weak harmonic
+loose,FVAB_2,n,12,313,18,0,0,,,,,weak harmonic
+loose,FVAB_2,n,13,313,16,0,0,,,,,weak harmonic
+low_r2,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+low_r2,FVABCD,e,2,146,15,0,0,,,,,weak harmonic
+low_r2,FVABCD,e,3,146,16,0,0,,,,,weak harmonic
+low_r2,FVABCD,e,4,146,16,0,0,,,,,weak harmonic
+low_r2,FVABCD,e,5,146,17,1,1,,,,,short
+low_r2,FVABCD,e,6,146,13,12,12,113,124,226.0,256.0,observed
+low_r2,FVABC,e,1,255,15,0,0,,,,,weak harmonic
+low_r2,FVABC,e,2,255,18,0,0,,,,,weak harmonic
+low_r2,FVABC,e,3,255,15,0,0,,,,,weak harmonic
+low_r2,FVABC,e,4,255,16,0,0,,,,,weak harmonic
+low_r2,FVABC,e,5,255,15,0,0,,,,,weak harmonic
+low_r2,FVABC,e,6,255,18,14,14,103,116,206.0,240.0,observed
+low_r2,FVABC,e,7,255,15,13,13,133,145,266.0,298.0,observed
+low_r2,FVABC,e,8,255,18,14,14,163,176,326.0,360.0,observed
+low_r2,FVABC,e,9,255,17,13,13,194,206,388.0,420.0,observed
+low_r2,FVABC,e,10,255,15,11,11,224,234,448.0,476.0,observed
+low_r2,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+low_r2,FVAB,e,2,112,15,0,0,,,,,weak harmonic
+low_r2,FVAB,e,3,112,14,0,0,,,,,weak harmonic
+low_r2,FVAB,e,4,112,14,0,0,,,,,weak harmonic
+low_r2,FVAB,e,5,112,16,0,0,,,,,weak harmonic
+low_r2,FVAB,e,6,112,5,0,0,,,,,weak harmonic
+low_r2,FVAB,e,7,112,0,0,0,,,,,out of band
+low_r2,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+low_r2,FVAB,e,9,112,0,0,0,,,,,out of band
+low_r2,FVAB,e,10,112,0,0,0,,,,,out of band
+low_r2,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+low_r2,FVAB,e,12,112,0,0,0,,,,,out of band
+low_r2,FVAB,e,13,112,0,0,0,,,,,out of band
+low_r2,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,2,302,14,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,3,302,16,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,4,302,16,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,5,302,17,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,6,302,17,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,7,302,17,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,8,302,18,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,9,302,17,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,10,302,16,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,11,302,17,3,2,,,,,short
+low_r2,FVAB_2,e,12,302,16,0,0,,,,,weak harmonic
+low_r2,FVAB_2,e,13,302,16,12,12,267,278,534.0,564.0,observed
+low_r2,FVABC,n,1,292,4,0,0,,,,,weak harmonic
+low_r2,FVABC,n,2,292,15,0,0,,,,,weak harmonic
+low_r2,FVABC,n,3,292,19,0,0,,,,,weak harmonic
+low_r2,FVABC,n,4,292,14,0,0,,,,,weak harmonic
+low_r2,FVABC,n,5,292,17,0,0,,,,,weak harmonic
+low_r2,FVABC,n,6,292,20,13,13,119,131,238.0,270.0,observed
+low_r2,FVABC,n,7,292,22,0,0,,,,,weak harmonic
+low_r2,FVABC,n,8,292,18,10,10,181,190,362.0,388.0,observed
+low_r2,FVABC,n,9,292,20,0,0,,,,,weak harmonic
+low_r2,FVABC,n,10,292,18,0,0,,,,,weak harmonic
+low_r2,FVAB,n,1,300,2,0,0,,,,,weak harmonic
+low_r2,FVAB,n,2,300,17,0,0,,,,,weak harmonic
+low_r2,FVAB,n,3,300,16,0,0,,,,,weak harmonic
+low_r2,FVAB,n,4,300,14,0,0,,,,,weak harmonic
+low_r2,FVAB,n,5,300,17,0,0,,,,,weak harmonic
+low_r2,FVAB,n,6,300,20,0,0,,,,,weak harmonic
+low_r2,FVAB,n,7,300,17,0,0,,,,,weak harmonic
+low_r2,FVAB,n,8,300,20,13,13,165,177,330.0,362.0,observed
+low_r2,FVAB,n,9,300,17,13,13,195,207,390.0,422.0,observed
+low_r2,FVAB,n,10,300,17,11,11,226,236,452.0,480.0,observed
+low_r2,FVAB,n,11,300,20,0,0,,,,,weak harmonic
+low_r2,FVAB,n,12,300,15,0,0,,,,,weak harmonic
+low_r2,FVAB,n,13,300,4,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,1,313,7,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,2,313,12,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,3,313,16,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,4,313,17,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,5,313,14,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,6,313,18,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,7,313,21,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,8,313,15,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,9,313,18,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,10,313,19,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,11,313,18,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,12,313,17,0,0,,,,,weak harmonic
+low_r2,FVAB_2,n,13,313,16,0,0,,,,,weak harmonic
+high_r2,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+high_r2,FVABCD,e,2,146,15,0,0,,,,,weak harmonic
+high_r2,FVABCD,e,3,146,16,0,0,,,,,weak harmonic
+high_r2,FVABCD,e,4,146,16,0,0,,,,,weak harmonic
+high_r2,FVABCD,e,5,146,17,0,0,,,,,weak harmonic
+high_r2,FVABCD,e,6,146,13,0,0,,,,,weak harmonic
+high_r2,FVABC,e,1,255,15,0,0,,,,,weak harmonic
+high_r2,FVABC,e,2,255,18,0,0,,,,,weak harmonic
+high_r2,FVABC,e,3,255,15,0,0,,,,,weak harmonic
+high_r2,FVABC,e,4,255,16,0,0,,,,,weak harmonic
+high_r2,FVABC,e,5,255,15,0,0,,,,,weak harmonic
+high_r2,FVABC,e,6,255,18,0,0,,,,,weak harmonic
+high_r2,FVABC,e,7,255,15,0,0,,,,,weak harmonic
+high_r2,FVABC,e,8,255,18,0,0,,,,,weak harmonic
+high_r2,FVABC,e,9,255,17,0,0,,,,,weak harmonic
+high_r2,FVABC,e,10,255,15,0,0,,,,,weak harmonic
+high_r2,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+high_r2,FVAB,e,2,112,15,0,0,,,,,weak harmonic
+high_r2,FVAB,e,3,112,14,0,0,,,,,weak harmonic
+high_r2,FVAB,e,4,112,14,0,0,,,,,weak harmonic
+high_r2,FVAB,e,5,112,16,0,0,,,,,weak harmonic
+high_r2,FVAB,e,6,112,5,0,0,,,,,weak harmonic
+high_r2,FVAB,e,7,112,0,0,0,,,,,out of band
+high_r2,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+high_r2,FVAB,e,9,112,0,0,0,,,,,out of band
+high_r2,FVAB,e,10,112,0,0,0,,,,,out of band
+high_r2,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+high_r2,FVAB,e,12,112,0,0,0,,,,,out of band
+high_r2,FVAB,e,13,112,0,0,0,,,,,out of band
+high_r2,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,2,302,14,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,3,302,16,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,4,302,16,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,5,302,17,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,6,302,17,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,7,302,17,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,8,302,18,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,9,302,17,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,10,302,16,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,11,302,17,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,12,302,16,0,0,,,,,weak harmonic
+high_r2,FVAB_2,e,13,302,16,0,0,,,,,weak harmonic
+high_r2,FVABC,n,1,292,4,0,0,,,,,weak harmonic
+high_r2,FVABC,n,2,292,15,0,0,,,,,weak harmonic
+high_r2,FVABC,n,3,292,19,0,0,,,,,weak harmonic
+high_r2,FVABC,n,4,292,14,0,0,,,,,weak harmonic
+high_r2,FVABC,n,5,292,17,0,0,,,,,weak harmonic
+high_r2,FVABC,n,6,292,20,0,0,,,,,weak harmonic
+high_r2,FVABC,n,7,292,22,0,0,,,,,weak harmonic
+high_r2,FVABC,n,8,292,18,0,0,,,,,weak harmonic
+high_r2,FVABC,n,9,292,20,0,0,,,,,weak harmonic
+high_r2,FVABC,n,10,292,18,0,0,,,,,weak harmonic
+high_r2,FVAB,n,1,300,2,0,0,,,,,weak harmonic
+high_r2,FVAB,n,2,300,17,0,0,,,,,weak harmonic
+high_r2,FVAB,n,3,300,16,0,0,,,,,weak harmonic
+high_r2,FVAB,n,4,300,14,0,0,,,,,weak harmonic
+high_r2,FVAB,n,5,300,17,0,0,,,,,weak harmonic
+high_r2,FVAB,n,6,300,20,0,0,,,,,weak harmonic
+high_r2,FVAB,n,7,300,17,0,0,,,,,weak harmonic
+high_r2,FVAB,n,8,300,20,0,0,,,,,weak harmonic
+high_r2,FVAB,n,9,300,17,0,0,,,,,weak harmonic
+high_r2,FVAB,n,10,300,17,0,0,,,,,weak harmonic
+high_r2,FVAB,n,11,300,20,0,0,,,,,weak harmonic
+high_r2,FVAB,n,12,300,15,0,0,,,,,weak harmonic
+high_r2,FVAB,n,13,300,4,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,1,313,7,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,2,313,12,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,3,313,16,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,4,313,17,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,5,313,14,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,6,313,18,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,7,313,21,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,8,313,15,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,9,313,18,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,10,313,19,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,11,313,18,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,12,313,17,0,0,,,,,weak harmonic
+high_r2,FVAB_2,n,13,313,16,0,0,,,,,weak harmonic
+band_primary,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+band_primary,FVABCD,e,2,146,15,13,13,36,48,72.0,104.0,observed
+band_primary,FVABCD,e,3,146,16,13,13,51,63,102.0,134.0,observed
+band_primary,FVABCD,e,4,146,16,15,13,66,78,132.0,164.0,observed
+band_primary,FVABCD,e,5,146,17,15,13,81,93,162.0,194.0,observed
+band_primary,FVABCD,e,6,146,13,13,13,112,124,224.0,256.0,observed
+band_primary,FVABC,e,1,255,15,0,0,,,,,weak harmonic
+band_primary,FVABC,e,2,255,18,14,14,28,41,56.0,90.0,observed
+band_primary,FVABC,e,3,255,15,13,13,44,56,88.0,120.0,observed
+band_primary,FVABC,e,4,255,16,13,13,59,71,118.0,150.0,observed
+band_primary,FVABC,e,5,255,15,13,13,74,86,148.0,180.0,observed
+band_primary,FVABC,e,6,255,18,14,14,103,116,206.0,240.0,observed
+band_primary,FVABC,e,7,255,15,14,14,133,146,266.0,300.0,observed
+band_primary,FVABC,e,8,255,18,15,14,163,176,326.0,360.0,observed
+band_primary,FVABC,e,9,255,17,16,16,193,208,386.0,424.0,observed
+band_primary,FVABC,e,10,255,15,13,13,223,235,446.0,478.0,observed
+band_primary,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+band_primary,FVAB,e,2,112,15,11,11,36,46,72.0,100.0,observed
+band_primary,FVAB,e,3,112,14,12,12,50,61,100.0,130.0,observed
+band_primary,FVAB,e,4,112,14,13,13,64,76,128.0,160.0,observed
+band_primary,FVAB,e,5,112,16,13,13,79,91,158.0,190.0,observed
+band_primary,FVAB,e,6,112,5,3,3,109,111,218.0,230.0,observed
+band_primary,FVAB,e,7,112,0,0,0,,,,,out of band
+band_primary,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+band_primary,FVAB,e,9,112,0,0,0,,,,,out of band
+band_primary,FVAB,e,10,112,0,0,0,,,,,out of band
+band_primary,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+band_primary,FVAB,e,12,112,0,0,0,,,,,out of band
+band_primary,FVAB,e,13,112,0,0,0,,,,,out of band
+band_primary,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+band_primary,FVAB_2,e,2,302,14,0,0,,,,,weak harmonic
+band_primary,FVAB_2,e,3,302,16,0,0,,,,,weak harmonic
+band_primary,FVAB_2,e,4,302,16,9,5,63,67,126.0,142.0,observed
+band_primary,FVAB_2,e,5,302,17,1,1,,,,,short
+band_primary,FVAB_2,e,6,302,17,14,14,100,113,200.0,234.0,observed
+band_primary,FVAB_2,e,7,302,17,14,14,131,144,262.0,296.0,observed
+band_primary,FVAB_2,e,8,302,18,14,14,161,174,322.0,356.0,observed
+band_primary,FVAB_2,e,9,302,17,13,13,191,203,382.0,414.0,observed
+band_primary,FVAB_2,e,10,302,16,13,13,221,233,442.0,474.0,observed
+band_primary,FVAB_2,e,11,302,17,14,14,236,249,472.0,506.0,observed
+band_primary,FVAB_2,e,12,302,16,13,13,252,264,504.0,536.0,observed
+band_primary,FVAB_2,e,13,302,16,14,14,266,279,532.0,566.0,observed
+band_primary,FVABC,n,1,292,4,0,0,,,,,weak harmonic
+band_primary,FVABC,n,2,292,15,12,12,45,56,90.0,120.0,observed
+band_primary,FVABC,n,3,292,19,13,13,60,72,120.0,152.0,observed
+band_primary,FVABC,n,4,292,14,12,12,76,87,152.0,182.0,observed
+band_primary,FVABC,n,5,292,17,13,13,90,102,180.0,212.0,observed
+band_primary,FVABC,n,6,292,20,19,15,118,132,236.0,272.0,observed
+band_primary,FVABC,n,7,292,22,19,14,149,162,298.0,332.0,observed
+band_primary,FVABC,n,8,292,18,16,14,178,191,356.0,390.0,observed
+band_primary,FVABC,n,9,292,20,16,14,209,222,418.0,452.0,observed
+band_primary,FVABC,n,10,292,18,14,14,239,252,478.0,512.0,observed
+band_primary,FVAB,n,1,300,2,0,0,,,,,weak harmonic
+band_primary,FVAB,n,2,300,17,6,4,38,41,76.0,90.0,observed
+band_primary,FVAB,n,3,300,16,13,13,45,57,90.0,122.0,observed
+band_primary,FVAB,n,4,300,14,12,12,61,72,122.0,152.0,observed
+band_primary,FVAB,n,5,300,17,14,14,75,88,150.0,184.0,observed
+band_primary,FVAB,n,6,300,20,13,13,105,117,210.0,242.0,observed
+band_primary,FVAB,n,7,300,17,15,15,134,148,268.0,304.0,observed
+band_primary,FVAB,n,8,300,20,15,14,164,177,328.0,362.0,observed
+band_primary,FVAB,n,9,300,17,15,15,194,208,388.0,424.0,observed
+band_primary,FVAB,n,10,300,17,15,14,224,237,448.0,482.0,observed
+band_primary,FVAB,n,11,300,20,13,13,241,253,482.0,514.0,observed
+band_primary,FVAB,n,12,300,15,12,12,256,267,512.0,542.0,observed
+band_primary,FVAB,n,13,300,4,2,2,,,,,short
+band_primary,FVAB_2,n,1,313,7,0,0,,,,,weak harmonic
+band_primary,FVAB_2,n,2,313,12,0,0,,,,,weak harmonic
+band_primary,FVAB_2,n,3,313,16,0,0,,,,,weak harmonic
+band_primary,FVAB_2,n,4,313,17,0,0,,,,,weak harmonic
+band_primary,FVAB_2,n,5,313,14,12,12,78,89,156.0,186.0,observed
+band_primary,FVAB_2,n,6,313,18,14,14,106,119,212.0,246.0,observed
+band_primary,FVAB_2,n,7,313,21,16,14,136,149,272.0,306.0,observed
+band_primary,FVAB_2,n,8,313,15,13,13,167,179,334.0,366.0,observed
+band_primary,FVAB_2,n,9,313,18,14,14,196,209,392.0,426.0,observed
+band_primary,FVAB_2,n,10,313,19,14,14,226,239,452.0,486.0,observed
+band_primary,FVAB_2,n,11,313,18,13,13,242,254,484.0,516.0,observed
+band_primary,FVAB_2,n,12,313,17,13,13,257,269,514.0,546.0,observed
+band_primary,FVAB_2,n,13,313,16,13,13,273,285,546.0,578.0,observed
+band_tight,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+band_tight,FVABCD,e,2,146,14,13,13,36,48,72.0,104.0,observed
+band_tight,FVABCD,e,3,146,15,13,13,51,63,102.0,134.0,observed
+band_tight,FVABCD,e,4,146,13,12,12,67,78,134.0,164.0,observed
+band_tight,FVABCD,e,5,146,15,14,13,81,93,162.0,194.0,observed
+band_tight,FVABCD,e,6,146,13,13,13,112,124,224.0,256.0,observed
+band_tight,FVABC,e,1,255,12,0,0,,,,,weak harmonic
+band_tight,FVABC,e,2,255,16,14,14,28,41,56.0,90.0,observed
+band_tight,FVABC,e,3,255,14,13,13,44,56,88.0,120.0,observed
+band_tight,FVABC,e,4,255,15,13,13,59,71,118.0,150.0,observed
+band_tight,FVABC,e,5,255,14,13,13,74,86,148.0,180.0,observed
+band_tight,FVABC,e,6,255,17,14,14,103,116,206.0,240.0,observed
+band_tight,FVABC,e,7,255,15,14,14,133,146,266.0,300.0,observed
+band_tight,FVABC,e,8,255,16,14,14,163,176,326.0,360.0,observed
+band_tight,FVABC,e,9,255,15,14,14,194,207,388.0,422.0,observed
+band_tight,FVABC,e,10,255,12,12,12,224,235,448.0,478.0,observed
+band_tight,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+band_tight,FVAB,e,2,112,14,11,11,36,46,72.0,100.0,observed
+band_tight,FVAB,e,3,112,14,12,12,50,61,100.0,130.0,observed
+band_tight,FVAB,e,4,112,14,13,13,64,76,128.0,160.0,observed
+band_tight,FVAB,e,5,112,14,13,13,79,91,158.0,190.0,observed
+band_tight,FVAB,e,6,112,4,3,3,109,111,218.0,230.0,observed
+band_tight,FVAB,e,7,112,0,0,0,,,,,out of band
+band_tight,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+band_tight,FVAB,e,9,112,0,0,0,,,,,out of band
+band_tight,FVAB,e,10,112,0,0,0,,,,,out of band
+band_tight,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+band_tight,FVAB,e,12,112,0,0,0,,,,,out of band
+band_tight,FVAB,e,13,112,0,0,0,,,,,out of band
+band_tight,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+band_tight,FVAB_2,e,2,302,13,0,0,,,,,weak harmonic
+band_tight,FVAB_2,e,3,302,16,0,0,,,,,weak harmonic
+band_tight,FVAB_2,e,4,302,13,9,5,63,67,126.0,142.0,observed
+band_tight,FVAB_2,e,5,302,17,1,1,,,,,short
+band_tight,FVAB_2,e,6,302,15,13,13,101,113,202.0,234.0,observed
+band_tight,FVAB_2,e,7,302,16,14,14,131,144,262.0,296.0,observed
+band_tight,FVAB_2,e,8,302,15,14,14,161,174,322.0,356.0,observed
+band_tight,FVAB_2,e,9,302,17,13,13,191,203,382.0,414.0,observed
+band_tight,FVAB_2,e,10,302,15,13,13,221,233,442.0,474.0,observed
+band_tight,FVAB_2,e,11,302,15,14,14,236,249,472.0,506.0,observed
+band_tight,FVAB_2,e,12,302,14,13,13,252,264,504.0,536.0,observed
+band_tight,FVAB_2,e,13,302,14,14,14,266,279,532.0,566.0,observed
+band_tight,FVABC,n,1,292,3,0,0,,,,,weak harmonic
+band_tight,FVABC,n,2,292,15,12,12,45,56,90.0,120.0,observed
+band_tight,FVABC,n,3,292,16,13,13,60,72,120.0,152.0,observed
+band_tight,FVABC,n,4,292,13,12,12,76,87,152.0,182.0,observed
+band_tight,FVABC,n,5,292,14,13,13,90,102,180.0,212.0,observed
+band_tight,FVABC,n,6,292,18,18,15,118,132,236.0,272.0,observed
+band_tight,FVABC,n,7,292,18,17,14,149,162,298.0,332.0,observed
+band_tight,FVABC,n,8,292,17,15,13,179,191,358.0,390.0,observed
+band_tight,FVABC,n,9,292,17,16,14,209,222,418.0,452.0,observed
+band_tight,FVABC,n,10,292,16,14,14,239,252,478.0,512.0,observed
+band_tight,FVAB,n,1,300,1,0,0,,,,,weak harmonic
+band_tight,FVAB,n,2,300,15,6,4,38,41,76.0,90.0,observed
+band_tight,FVAB,n,3,300,15,13,13,45,57,90.0,122.0,observed
+band_tight,FVAB,n,4,300,13,12,12,61,72,122.0,152.0,observed
+band_tight,FVAB,n,5,300,15,14,14,75,88,150.0,184.0,observed
+band_tight,FVAB,n,6,300,19,13,13,105,117,210.0,242.0,observed
+band_tight,FVAB,n,7,300,15,14,14,135,148,270.0,304.0,observed
+band_tight,FVAB,n,8,300,17,14,14,164,177,328.0,362.0,observed
+band_tight,FVAB,n,9,300,15,14,14,195,208,390.0,424.0,observed
+band_tight,FVAB,n,10,300,16,14,13,225,237,450.0,482.0,observed
+band_tight,FVAB,n,11,300,14,12,12,242,253,484.0,514.0,observed
+band_tight,FVAB,n,12,300,14,11,11,257,267,514.0,542.0,observed
+band_tight,FVAB,n,13,300,1,1,1,,,,,short
+band_tight,FVAB_2,n,1,313,5,0,0,,,,,weak harmonic
+band_tight,FVAB_2,n,2,313,11,0,0,,,,,weak harmonic
+band_tight,FVAB_2,n,3,313,14,0,0,,,,,weak harmonic
+band_tight,FVAB_2,n,4,313,15,0,0,,,,,weak harmonic
+band_tight,FVAB_2,n,5,313,13,12,12,78,89,156.0,186.0,observed
+band_tight,FVAB_2,n,6,313,18,14,14,106,119,212.0,246.0,observed
+band_tight,FVAB_2,n,7,313,21,16,14,136,149,272.0,306.0,observed
+band_tight,FVAB_2,n,8,313,14,13,13,167,179,334.0,366.0,observed
+band_tight,FVAB_2,n,9,313,17,14,14,196,209,392.0,426.0,observed
+band_tight,FVAB_2,n,10,313,18,14,14,226,239,452.0,486.0,observed
+band_tight,FVAB_2,n,11,313,15,13,13,242,254,484.0,516.0,observed
+band_tight,FVAB_2,n,12,313,15,12,12,258,269,516.0,546.0,observed
+band_tight,FVAB_2,n,13,313,14,12,12,273,284,546.0,576.0,observed
+band_loose,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+band_loose,FVABCD,e,2,146,16,13,13,36,48,72.0,104.0,observed
+band_loose,FVABCD,e,3,146,17,13,13,51,63,102.0,134.0,observed
+band_loose,FVABCD,e,4,146,18,16,13,66,78,132.0,164.0,observed
+band_loose,FVABCD,e,5,146,18,16,13,81,93,162.0,194.0,observed
+band_loose,FVABCD,e,6,146,14,13,13,112,124,224.0,256.0,observed
+band_loose,FVABC,e,1,255,16,0,0,,,,,weak harmonic
+band_loose,FVABC,e,2,255,18,14,14,28,41,56.0,90.0,observed
+band_loose,FVABC,e,3,255,15,13,13,44,56,88.0,120.0,observed
+band_loose,FVABC,e,4,255,16,13,13,59,71,118.0,150.0,observed
+band_loose,FVABC,e,5,255,16,13,13,74,86,148.0,180.0,observed
+band_loose,FVABC,e,6,255,18,14,14,103,116,206.0,240.0,observed
+band_loose,FVABC,e,7,255,16,14,14,133,146,266.0,300.0,observed
+band_loose,FVABC,e,8,255,18,15,14,163,176,326.0,360.0,observed
+band_loose,FVABC,e,9,255,17,16,16,193,208,386.0,424.0,observed
+band_loose,FVABC,e,10,255,17,13,13,223,235,446.0,478.0,observed
+band_loose,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+band_loose,FVAB,e,2,112,16,11,11,36,46,72.0,100.0,observed
+band_loose,FVAB,e,3,112,15,12,12,50,61,100.0,130.0,observed
+band_loose,FVAB,e,4,112,14,13,13,64,76,128.0,160.0,observed
+band_loose,FVAB,e,5,112,16,13,13,79,91,158.0,190.0,observed
+band_loose,FVAB,e,6,112,5,3,3,109,111,218.0,230.0,observed
+band_loose,FVAB,e,7,112,0,0,0,,,,,out of band
+band_loose,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+band_loose,FVAB,e,9,112,0,0,0,,,,,out of band
+band_loose,FVAB,e,10,112,0,0,0,,,,,out of band
+band_loose,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+band_loose,FVAB,e,12,112,0,0,0,,,,,out of band
+band_loose,FVAB,e,13,112,0,0,0,,,,,out of band
+band_loose,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+band_loose,FVAB_2,e,2,302,15,0,0,,,,,weak harmonic
+band_loose,FVAB_2,e,3,302,17,0,0,,,,,weak harmonic
+band_loose,FVAB_2,e,4,302,16,9,5,63,67,126.0,142.0,observed
+band_loose,FVAB_2,e,5,302,18,1,1,,,,,short
+band_loose,FVAB_2,e,6,302,19,14,14,100,113,200.0,234.0,observed
+band_loose,FVAB_2,e,7,302,18,14,14,131,144,262.0,296.0,observed
+band_loose,FVAB_2,e,8,302,18,14,14,161,174,322.0,356.0,observed
+band_loose,FVAB_2,e,9,302,19,14,13,191,203,382.0,414.0,observed
+band_loose,FVAB_2,e,10,302,16,13,13,221,233,442.0,474.0,observed
+band_loose,FVAB_2,e,11,302,17,14,14,236,249,472.0,506.0,observed
+band_loose,FVAB_2,e,12,302,16,13,13,252,264,504.0,536.0,observed
+band_loose,FVAB_2,e,13,302,16,14,14,266,279,532.0,566.0,observed
+band_loose,FVABC,n,1,292,5,0,0,,,,,weak harmonic
+band_loose,FVABC,n,2,292,16,12,12,45,56,90.0,120.0,observed
+band_loose,FVABC,n,3,292,21,13,13,60,72,120.0,152.0,observed
+band_loose,FVABC,n,4,292,14,12,12,76,87,152.0,182.0,observed
+band_loose,FVABC,n,5,292,17,13,13,90,102,180.0,212.0,observed
+band_loose,FVABC,n,6,292,22,20,16,117,132,234.0,272.0,observed
+band_loose,FVABC,n,7,292,23,19,14,149,162,298.0,332.0,observed
+band_loose,FVABC,n,8,292,20,17,14,178,191,356.0,390.0,observed
+band_loose,FVABC,n,9,292,21,17,14,209,222,418.0,452.0,observed
+band_loose,FVABC,n,10,292,18,14,14,239,252,478.0,512.0,observed
+band_loose,FVAB,n,1,300,2,0,0,,,,,weak harmonic
+band_loose,FVAB,n,2,300,17,6,4,38,41,76.0,90.0,observed
+band_loose,FVAB,n,3,300,16,13,13,45,57,90.0,122.0,observed
+band_loose,FVAB,n,4,300,14,12,12,61,72,122.0,152.0,observed
+band_loose,FVAB,n,5,300,17,14,14,75,88,150.0,184.0,observed
+band_loose,FVAB,n,6,300,20,13,13,105,117,210.0,242.0,observed
+band_loose,FVAB,n,7,300,17,15,15,134,148,268.0,304.0,observed
+band_loose,FVAB,n,8,300,20,15,14,164,177,328.0,362.0,observed
+band_loose,FVAB,n,9,300,18,15,15,194,208,388.0,424.0,observed
+band_loose,FVAB,n,10,300,19,16,14,224,237,448.0,482.0,observed
+band_loose,FVAB,n,11,300,23,13,13,241,253,482.0,514.0,observed
+band_loose,FVAB,n,12,300,15,12,12,256,267,512.0,542.0,observed
+band_loose,FVAB,n,13,300,5,3,3,270,272,540.0,552.0,observed
+band_loose,FVAB_2,n,1,313,7,0,0,,,,,weak harmonic
+band_loose,FVAB_2,n,2,313,12,0,0,,,,,weak harmonic
+band_loose,FVAB_2,n,3,313,17,0,0,,,,,weak harmonic
+band_loose,FVAB_2,n,4,313,18,0,0,,,,,weak harmonic
+band_loose,FVAB_2,n,5,313,15,12,12,78,89,156.0,186.0,observed
+band_loose,FVAB_2,n,6,313,19,15,14,106,119,212.0,246.0,observed
+band_loose,FVAB_2,n,7,313,22,17,14,136,149,272.0,306.0,observed
+band_loose,FVAB_2,n,8,313,16,14,13,167,179,334.0,366.0,observed
+band_loose,FVAB_2,n,9,313,19,14,14,196,209,392.0,426.0,observed
+band_loose,FVAB_2,n,10,313,19,14,14,226,239,452.0,486.0,observed
+band_loose,FVAB_2,n,11,313,19,13,13,242,254,484.0,516.0,observed
+band_loose,FVAB_2,n,12,313,18,13,13,257,269,514.0,546.0,observed
+band_loose,FVAB_2,n,13,313,16,13,13,273,285,546.0,578.0,observed
+band_low_r2,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+band_low_r2,FVABCD,e,2,146,15,14,14,35,48,70.0,104.0,observed
+band_low_r2,FVABCD,e,3,146,16,15,14,50,63,100.0,134.0,observed
+band_low_r2,FVABCD,e,4,146,16,16,13,66,78,132.0,164.0,observed
+band_low_r2,FVABCD,e,5,146,17,17,14,81,94,162.0,196.0,observed
+band_low_r2,FVABCD,e,6,146,13,13,13,112,124,224.0,256.0,observed
+band_low_r2,FVABC,e,1,255,15,0,0,,,,,weak harmonic
+band_low_r2,FVABC,e,2,255,18,14,14,28,41,56.0,90.0,observed
+band_low_r2,FVABC,e,3,255,15,13,13,44,56,88.0,120.0,observed
+band_low_r2,FVABC,e,4,255,16,14,14,58,71,116.0,150.0,observed
+band_low_r2,FVABC,e,5,255,15,14,14,73,86,146.0,180.0,observed
+band_low_r2,FVABC,e,6,255,18,16,15,103,117,206.0,242.0,observed
+band_low_r2,FVABC,e,7,255,15,15,15,132,146,264.0,300.0,observed
+band_low_r2,FVABC,e,8,255,18,16,16,163,178,326.0,364.0,observed
+band_low_r2,FVABC,e,9,255,17,16,16,193,208,386.0,424.0,observed
+band_low_r2,FVABC,e,10,255,15,14,14,223,236,446.0,480.0,observed
+band_low_r2,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+band_low_r2,FVAB,e,2,112,15,13,13,35,47,70.0,102.0,observed
+band_low_r2,FVAB,e,3,112,14,14,14,49,62,98.0,132.0,observed
+band_low_r2,FVAB,e,4,112,14,14,14,64,77,128.0,162.0,observed
+band_low_r2,FVAB,e,5,112,16,14,14,79,92,158.0,192.0,observed
+band_low_r2,FVAB,e,6,112,5,4,4,108,111,216.0,230.0,observed
+band_low_r2,FVAB,e,7,112,0,0,0,,,,,out of band
+band_low_r2,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+band_low_r2,FVAB,e,9,112,0,0,0,,,,,out of band
+band_low_r2,FVAB,e,10,112,0,0,0,,,,,out of band
+band_low_r2,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+band_low_r2,FVAB,e,12,112,0,0,0,,,,,out of band
+band_low_r2,FVAB,e,13,112,0,0,0,,,,,out of band
+band_low_r2,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+band_low_r2,FVAB_2,e,2,302,14,0,0,,,,,weak harmonic
+band_low_r2,FVAB_2,e,3,302,16,1,1,,,,,short
+band_low_r2,FVAB_2,e,4,302,16,13,13,56,68,112.0,144.0,observed
+band_low_r2,FVAB_2,e,5,302,17,12,12,72,83,144.0,174.0,observed
+band_low_r2,FVAB_2,e,6,302,17,15,15,100,114,200.0,236.0,observed
+band_low_r2,FVAB_2,e,7,302,17,16,16,130,145,260.0,298.0,observed
+band_low_r2,FVAB_2,e,8,302,18,16,16,160,175,320.0,358.0,observed
+band_low_r2,FVAB_2,e,9,302,17,15,15,190,204,380.0,416.0,observed
+band_low_r2,FVAB_2,e,10,302,16,13,13,221,233,442.0,474.0,observed
+band_low_r2,FVAB_2,e,11,302,17,15,15,235,249,470.0,506.0,observed
+band_low_r2,FVAB_2,e,12,302,16,14,14,251,264,502.0,536.0,observed
+band_low_r2,FVAB_2,e,13,302,16,14,14,266,279,532.0,566.0,observed
+band_low_r2,FVABC,n,1,292,4,0,0,,,,,weak harmonic
+band_low_r2,FVABC,n,2,292,15,14,14,44,57,88.0,122.0,observed
+band_low_r2,FVABC,n,3,292,19,14,14,59,72,118.0,152.0,observed
+band_low_r2,FVABC,n,4,292,14,13,13,75,87,150.0,182.0,observed
+band_low_r2,FVABC,n,5,292,17,16,14,89,102,178.0,212.0,observed
+band_low_r2,FVABC,n,6,292,20,20,16,118,133,236.0,274.0,observed
+band_low_r2,FVABC,n,7,292,22,20,15,148,162,296.0,332.0,observed
+band_low_r2,FVABC,n,8,292,18,18,15,178,192,356.0,392.0,observed
+band_low_r2,FVABC,n,9,292,20,18,15,209,223,418.0,454.0,observed
+band_low_r2,FVABC,n,10,292,18,15,15,238,252,476.0,512.0,observed
+band_low_r2,FVAB,n,1,300,2,0,0,,,,,weak harmonic
+band_low_r2,FVAB,n,2,300,17,13,13,30,42,60.0,92.0,observed
+band_low_r2,FVAB,n,3,300,16,14,14,45,58,90.0,124.0,observed
+band_low_r2,FVAB,n,4,300,14,13,13,60,72,120.0,152.0,observed
+band_low_r2,FVAB,n,5,300,17,15,15,75,89,150.0,186.0,observed
+band_low_r2,FVAB,n,6,300,20,15,15,104,118,208.0,244.0,observed
+band_low_r2,FVAB,n,7,300,17,16,16,134,149,268.0,306.0,observed
+band_low_r2,FVAB,n,8,300,20,16,16,164,179,328.0,366.0,observed
+band_low_r2,FVAB,n,9,300,17,16,15,194,208,388.0,424.0,observed
+band_low_r2,FVAB,n,10,300,17,17,15,224,238,448.0,484.0,observed
+band_low_r2,FVAB,n,11,300,20,15,13,241,253,482.0,514.0,observed
+band_low_r2,FVAB,n,12,300,15,15,13,256,268,512.0,544.0,observed
+band_low_r2,FVAB,n,13,300,4,3,3,271,273,542.0,554.0,observed
+band_low_r2,FVAB_2,n,1,313,7,0,0,,,,,weak harmonic
+band_low_r2,FVAB_2,n,2,313,12,0,0,,,,,weak harmonic
+band_low_r2,FVAB_2,n,3,313,16,0,0,,,,,weak harmonic
+band_low_r2,FVAB_2,n,4,313,17,12,12,63,74,126.0,156.0,observed
+band_low_r2,FVAB_2,n,5,313,14,14,14,77,90,154.0,188.0,observed
+band_low_r2,FVAB_2,n,6,313,18,15,15,106,120,212.0,248.0,observed
+band_low_r2,FVAB_2,n,7,313,21,18,15,136,150,272.0,308.0,observed
+band_low_r2,FVAB_2,n,8,313,15,15,15,166,180,332.0,368.0,observed
+band_low_r2,FVAB_2,n,9,313,18,14,14,196,209,392.0,426.0,observed
+band_low_r2,FVAB_2,n,10,313,19,14,14,226,239,452.0,486.0,observed
+band_low_r2,FVAB_2,n,11,313,18,14,14,242,255,484.0,518.0,observed
+band_low_r2,FVAB_2,n,12,313,17,16,14,257,270,514.0,548.0,observed
+band_low_r2,FVAB_2,n,13,313,16,14,14,272,285,544.0,578.0,observed
+band_high_r2,FVABCD,e,1,146,19,0,0,,,,,weak harmonic
+band_high_r2,FVABCD,e,2,146,15,11,11,37,47,74.0,102.0,observed
+band_high_r2,FVABCD,e,3,146,16,13,13,51,63,102.0,134.0,observed
+band_high_r2,FVABCD,e,4,146,16,11,11,67,77,134.0,162.0,observed
+band_high_r2,FVABCD,e,5,146,17,11,11,82,92,164.0,192.0,observed
+band_high_r2,FVABCD,e,6,146,13,12,12,113,124,226.0,256.0,observed
+band_high_r2,FVABC,e,1,255,15,0,0,,,,,weak harmonic
+band_high_r2,FVABC,e,2,255,18,13,13,29,41,58.0,90.0,observed
+band_high_r2,FVABC,e,3,255,15,11,11,45,55,90.0,118.0,observed
+band_high_r2,FVABC,e,4,255,16,12,12,59,70,118.0,148.0,observed
+band_high_r2,FVABC,e,5,255,15,12,12,74,85,148.0,178.0,observed
+band_high_r2,FVABC,e,6,255,18,14,14,103,116,206.0,240.0,observed
+band_high_r2,FVABC,e,7,255,15,14,14,133,146,266.0,300.0,observed
+band_high_r2,FVABC,e,8,255,18,14,14,163,176,326.0,360.0,observed
+band_high_r2,FVABC,e,9,255,17,13,13,194,206,388.0,420.0,observed
+band_high_r2,FVABC,e,10,255,15,13,13,223,235,446.0,478.0,observed
+band_high_r2,FVAB,e,1,112,2,0,0,,,,,weak harmonic
+band_high_r2,FVAB,e,2,112,15,0,0,,,,,weak harmonic
+band_high_r2,FVAB,e,3,112,14,12,12,50,61,100.0,130.0,observed
+band_high_r2,FVAB,e,4,112,14,12,12,65,76,130.0,160.0,observed
+band_high_r2,FVAB,e,5,112,16,12,12,80,91,160.0,190.0,observed
+band_high_r2,FVAB,e,6,112,5,3,3,109,111,218.0,230.0,observed
+band_high_r2,FVAB,e,7,112,0,0,0,,,,,out of band
+band_high_r2,FVAB,e,8,112,2,0,0,,,,,weak harmonic
+band_high_r2,FVAB,e,9,112,0,0,0,,,,,out of band
+band_high_r2,FVAB,e,10,112,0,0,0,,,,,out of band
+band_high_r2,FVAB,e,11,112,1,0,0,,,,,weak harmonic
+band_high_r2,FVAB,e,12,112,0,0,0,,,,,out of band
+band_high_r2,FVAB,e,13,112,0,0,0,,,,,out of band
+band_high_r2,FVAB_2,e,1,302,1,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,e,2,302,14,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,e,3,302,16,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,e,4,302,16,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,e,5,302,17,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,e,6,302,17,13,13,101,113,202.0,234.0,observed
+band_high_r2,FVAB_2,e,7,302,17,13,13,131,143,262.0,294.0,observed
+band_high_r2,FVAB_2,e,8,302,18,14,14,161,174,322.0,356.0,observed
+band_high_r2,FVAB_2,e,9,302,17,13,13,191,203,382.0,414.0,observed
+band_high_r2,FVAB_2,e,10,302,16,12,12,222,233,444.0,474.0,observed
+band_high_r2,FVAB_2,e,11,302,17,13,13,236,248,472.0,504.0,observed
+band_high_r2,FVAB_2,e,12,302,16,12,12,252,263,504.0,534.0,observed
+band_high_r2,FVAB_2,e,13,302,16,13,13,267,279,534.0,566.0,observed
+band_high_r2,FVABC,n,1,292,4,0,0,,,,,weak harmonic
+band_high_r2,FVABC,n,2,292,15,11,8,45,52,90.0,112.0,observed
+band_high_r2,FVABC,n,3,292,19,12,12,60,71,120.0,150.0,observed
+band_high_r2,FVABC,n,4,292,14,11,11,76,86,152.0,180.0,observed
+band_high_r2,FVABC,n,5,292,17,12,12,90,101,180.0,210.0,observed
+band_high_r2,FVABC,n,6,292,20,15,13,119,131,238.0,270.0,observed
+band_high_r2,FVABC,n,7,292,22,15,13,149,161,298.0,330.0,observed
+band_high_r2,FVABC,n,8,292,18,14,13,179,191,358.0,390.0,observed
+band_high_r2,FVABC,n,9,292,20,13,13,209,221,418.0,450.0,observed
+band_high_r2,FVABC,n,10,292,18,14,14,239,252,478.0,512.0,observed
+band_high_r2,FVAB,n,1,300,2,0,0,,,,,weak harmonic
+band_high_r2,FVAB,n,2,300,17,0,0,,,,,weak harmonic
+band_high_r2,FVAB,n,3,300,16,12,12,46,57,92.0,122.0,observed
+band_high_r2,FVAB,n,4,300,14,12,12,61,72,122.0,152.0,observed
+band_high_r2,FVAB,n,5,300,17,12,12,76,87,152.0,182.0,observed
+band_high_r2,FVAB,n,6,300,20,13,13,105,117,210.0,242.0,observed
+band_high_r2,FVAB,n,7,300,17,13,13,135,147,270.0,302.0,observed
+band_high_r2,FVAB,n,8,300,20,14,14,164,177,328.0,362.0,observed
+band_high_r2,FVAB,n,9,300,17,13,13,195,207,390.0,422.0,observed
+band_high_r2,FVAB,n,10,300,17,13,13,225,237,450.0,482.0,observed
+band_high_r2,FVAB,n,11,300,20,12,12,241,252,482.0,512.0,observed
+band_high_r2,FVAB,n,12,300,15,12,12,256,267,512.0,542.0,observed
+band_high_r2,FVAB,n,13,300,4,2,2,,,,,short
+band_high_r2,FVAB_2,n,1,313,7,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,n,2,313,12,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,n,3,313,16,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,n,4,313,17,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,n,5,313,14,0,0,,,,,weak harmonic
+band_high_r2,FVAB_2,n,6,313,18,13,13,107,119,214.0,246.0,observed
+band_high_r2,FVAB_2,n,7,313,21,14,13,137,149,274.0,306.0,observed
+band_high_r2,FVAB_2,n,8,313,15,13,13,167,179,334.0,366.0,observed
+band_high_r2,FVAB_2,n,9,313,18,14,14,196,209,392.0,426.0,observed
+band_high_r2,FVAB_2,n,10,313,19,14,14,226,239,452.0,486.0,observed
+band_high_r2,FVAB_2,n,11,313,18,13,13,242,254,484.0,516.0,observed
+band_high_r2,FVAB_2,n,12,313,17,12,12,258,269,516.0,546.0,observed
+band_high_r2,FVAB_2,n,13,313,16,12,12,273,284,546.0,576.0,observed

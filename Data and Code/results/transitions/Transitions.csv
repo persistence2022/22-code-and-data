@@ -1,0 +1,5 @@
+Readings,Method,Paths,Both_pass,Fixed_only_fails,Full_only_fails,Both_fail,Fixed_failures,Full_failures
+3,spectrum,128,70,40,1,17,57,18
+3,finite,128,70,56,0,2,58,2
+5,spectrum,128,69,39,0,20,59,20
+5,finite,128,69,56,0,3,59,3

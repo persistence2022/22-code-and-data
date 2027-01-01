@@ -1,0 +1,6 @@
+﻿action,interval
+low allowed,P < c
+low required,P <= c - s
+defer allowed,c - s < P < c + s
+high required,P >= c + s
+high allowed,P > c

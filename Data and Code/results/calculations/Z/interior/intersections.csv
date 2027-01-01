@@ -1,0 +1,5 @@
+﻿cohort,target_m,reference,n,empty_endpoints,empty_target,conflict,nonempty_disjoint,lost_direction,lost_low,lost_high,lost_defer,ids_directions
+Z,16.25,standard,128,5,0,0,0,1,0,1,1,zt070
+Z,16.25,refined,128,6,0,0,0,1,0,1,1,zt070
+Z,16.25,native,128,6,0,0,0,1,0,1,1,zt070
+Z,16.25,three,128,6,0,0,0,1,0,1,1,zt070

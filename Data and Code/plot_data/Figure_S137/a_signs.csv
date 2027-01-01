@@ -1,0 +1,9 @@
+﻿group,method,matched_sync,mixed_sync,requests,negative,zero,positive
+J,spectrum,1,1,99,0,99,0
+J,spectrum,1,0,150,150,0,0
+J,spectrum,0,1,9,0,0,9
+J,spectrum,0,0,142,121,0,21
+J,finite,1,1,85,0,85,0
+J,finite,1,0,128,128,0,0
+J,finite,0,1,25,0,0,25
+J,finite,0,0,162,140,0,22

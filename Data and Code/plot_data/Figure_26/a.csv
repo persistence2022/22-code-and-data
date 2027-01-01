@@ -1,0 +1,7 @@
+﻿design,number,clockwise_deg,axis_deg,largest_deg,bisector_deg
+pairs,1,0,0,60,150.0
+pairs,2,30,60,60,150.0
+pairs,3,60,120,60,150.0
+pairs,4,180,0,60,150.0
+pairs,5,210,60,60,150.0
+pairs,6,240,120,60,150.0

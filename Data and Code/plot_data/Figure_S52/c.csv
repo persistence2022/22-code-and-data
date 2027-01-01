@@ -1,0 +1,7 @@
+﻿arm,grid,step_ms,used_in_pooled_calibration,evaluation_paths
+N,standard,50,1,100
+N,refined,50,0,100
+N,refined,2.5,0,100
+O,standard,50,1,100
+O,refined,50,0,100
+O,refined,2.5,0,100

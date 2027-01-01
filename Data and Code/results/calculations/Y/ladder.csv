@@ -1,0 +1,9 @@
+﻿cohort,scheme,method,n,fail,edges,self_edges,levels,g_min,gap,at_min_a,at_min_b,worst_g,a,b,p_num,p_den,p,lower_a,lower_b,lower,calls,reuse,comparable,ordered_pairs,total_pairs,gate_open,pass_step,status,lower_status
+Y,M,spectrum,80,4,180,0,4,18,0.175,15,1,19,18,3,781,1048576,0.0007448196411132812,16,2,0.011970796512922113,98,43,3160,3160,3160,,,historical primary comparison,historical simultaneous M
+Y,M,finite,80,2,180,0,2,18,0.2,17,1,19,19,2,29,262144,0.000110626220703125,19,2,0.04146415344856741,98,43,3160,3160,3160,,,historical primary comparison,historical simultaneous M
+Y,MR,spectrum,80,4,89,0,2,11,0.0875,10,3,11,10,3,189,4096,0.046142578125,10,3,-0.061569160423471006,75,32,2458,2458,3160,,,descriptive,descriptive
+Y,MR,finite,80,2,89,0,1,11,0.1125,11,2,11,11,2,23,2048,0.01123046875,11,2,-0.03400050820504573,75,32,2458,2458,3160,,,descriptive,descriptive
+Y,MR_UH,spectrum,80,4,25,0,3,8,0.05,7,3,8,7,3,11,64,0.171875,7,3,-0.08554944845631046,25,12,614,614,3160,,,descriptive,descriptive
+Y,MR_UH,finite,80,2,25,0,1,8,0.075,8,2,8,8,2,7,128,0.0546875,8,2,-0.05889996201315134,25,12,614,614,3160,,,descriptive,descriptive
+Y,MR_UH_sync,spectrum,80,4,23,0,3,7,0.0375,6,3,7,6,3,65,256,0.25390625,6,3,-0.09278566025937476,23,11,556,556,3160,,,descriptive,descriptive
+Y,MR_UH_sync,finite,80,2,23,0,1,7,0.0625,7,2,7,7,2,23,256,0.08984375,7,2,-0.0665573749072999,23,11,556,556,3160,,,descriptive,descriptive

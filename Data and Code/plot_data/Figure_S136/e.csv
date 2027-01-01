@@ -1,0 +1,9 @@
+﻿group,method,rule,family,paths,smaller,same,larger,share
+J,spectrum,matched,constant,100,48,0,52,48.0
+J,spectrum,matched,anchored,100,57,0,43,57.0
+J,spectrum,matched,affine,100,11,0,89,11.0
+J,spectrum,matched,monotone,100,2,0,98,2.0
+J,finite,matched,constant,100,37,0,63,37.0
+J,finite,matched,anchored,100,48,0,52,48.0
+J,finite,matched,affine,100,11,0,89,11.0
+J,finite,matched,monotone,100,4,0,96,4.0

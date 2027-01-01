@@ -1,0 +1,17 @@
+﻿cohort,scheme,method,n,failed,wrong,only_defer,no_more_expensive,begin,end,strict_interior,order_zero_wrong,cheapest_at_tenth,arm_tenth
+Y,M,spectrum,80,4,4,0,1,4/31,1,1,31,3.1,4.0
+Y,M,finite,80,2,2,0,1,2/31,1,1,31,3.1,2.0
+Y,MR,spectrum,80,4,4,0,1,2/13,1,1,26,2.6,4.0
+Y,MR,finite,80,2,2,0,1,1/13,1,1,26,2.6,2.0
+Y,MR_UH,spectrum,80,4,4,0,1,2/7,1,1,14,1.4,4.0
+Y,MR_UH,finite,80,2,2,0,1,1/7,1,1,14,1.4,2.0
+Y,MR_UH_sync,spectrum,80,4,4,0,1,1/3,1,1,12,1.2,4.0
+Y,MR_UH_sync,finite,80,2,2,0,1,1/6,1,1,12,1.2,2.0
+Z,M,spectrum,128,18,18,0,1,13/49,1,1,79,7.9,18.0
+Z,M,finite,128,2,2,0,1,2/79,1,1,79,7.9,2.0
+Z,MR,spectrum,128,18,18,0,1,10/31,1,1,75,7.4,18.0
+Z,MR,finite,128,2,2,0,1,2/75,1,1,75,7.4,2.0
+Z,MR_UH,spectrum,128,18,18,0,1,5/9,1,1,48,4.8,18.0
+Z,MR_UH,finite,128,2,2,0,1,1/24,1,1,48,4.8,2.0
+Z,MR_UH_sync,spectrum,128,18,18,0,1,2/3,1,1,42,4.2,18.0
+Z,MR_UH_sync,finite,128,2,2,0,1,1/21,1,1,42,4.2,2.0

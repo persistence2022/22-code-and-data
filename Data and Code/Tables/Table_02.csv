@@ -1,0 +1,7 @@
+﻿Group,Wind records,Use of the paired simulations
+Fit,64,Fit the moment increments at 15 m
+C,39,Choose one width per predictor for all four restraints
+J,100,Develop the comparison with monotone rules
+Y,80,Test the single-peak class and explore the two-peak class
+Z,128,Test the fixed predictors against four nested classes
+W,80,Test five sampling times per ranking and restraint

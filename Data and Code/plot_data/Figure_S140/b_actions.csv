@@ -1,0 +1,2 @@
+﻿cohort,tag,U,H,left_m,target_m,right_m,weight,reference,left,right,intersect,target,forbidden,common_all,empty_endpoints,empty_target,conflict,nonempty_disjoint,lost_direction,lost_low,lost_high,lost_defer
+Z,zt045,22,5,10.0,16.25,22.5,1/2,three,-1 0,-1 0,-1 0,-1,0,-1,0,0,0,0,0,0,0,1

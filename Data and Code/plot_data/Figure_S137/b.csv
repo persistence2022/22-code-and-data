@@ -1,0 +1,13 @@
+﻿group,method,feature,count,total,percent
+Z,spectrum,both,123,512,24.0234375
+Z,spectrum,NN+OO only,201,512,39.2578125
+Z,spectrum,NO+ON only,24,512,4.6875
+Z,spectrum,neither,164,512,32.03125
+Z,spectrum,point bound,196,512,38.28125
+Z,spectrum,excludes zero,142,512,27.734375
+Z,finite,both,120,512,23.4375
+Z,finite,NN+OO only,145,512,28.3203125
+Z,finite,NO+ON only,37,512,7.2265625
+Z,finite,neither,210,512,41.015625
+Z,finite,point bound,209,512,40.8203125
+Z,finite,excludes zero,169,512,33.0078125

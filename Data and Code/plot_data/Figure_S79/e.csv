@@ -1,0 +1,5 @@
+﻿method,reference,radius_Nm,added_f,affected,conflict,p_observed,gap_observed,tail_first_Nm,tail_first_k,tail_radius_alone,tail_budget_alone,gap_first_Nm,gap_first_k,gap_radius_alone,gap_budget_alone,p_bound_all,p_bound_k,gap_bound_all,gap_bound_k,p_protected_k,gap_protected_k
+spectrum,four,1360670,0,,0,781/1048576,14,957500,4,0,1,2516660,14,1,1,10949/131072,781/1048576,7,14,1,1
+spectrum,six,1360670,0,,0,781/1048576,14,957500,4,0,1,2516660,14,1,1,10949/131072,781/1048576,7,14,1,1
+finite,four,1360670,0,,0,29/262144,16,2108510,6,1,1,4237040,16,1,1,145/65536,29/262144,13,16,1,1
+finite,six,1360670,0,,0,29/262144,16,2108510,6,1,1,4237040,16,1,1,145/65536,29/262144,13,16,1,1

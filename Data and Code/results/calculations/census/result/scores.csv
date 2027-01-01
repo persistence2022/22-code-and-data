@@ -1,0 +1,25 @@
+﻿scope,clock,method,requests,wrong,deferred,failures,added,new_ids,failed_ids
+original,common,spectrum,19,19,0,18,0,,zt008 zt009 zt030 zt031 zt036 zt040 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+original,common,finite,2,2,0,2,0,,zt009 zt123
+allocated,common,spectrum,22,22,0,20,2,zt026 zt047,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+allocated,common,finite,3,3,0,3,1,zt026,zt009 zt026 zt123
+extended,common,spectrum,22,22,0,20,2,zt026 zt047,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+extended,common,finite,3,3,0,3,1,zt026,zt009 zt026 zt123
+complete,common,spectrum,22,22,0,20,2,zt026 zt047,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+complete,common,finite,3,3,0,3,1,zt026,zt009 zt026 zt123
+original,native,spectrum,19,19,0,18,0,,zt008 zt009 zt030 zt031 zt036 zt040 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+original,native,finite,2,2,0,2,0,,zt009 zt123
+allocated,native,spectrum,22,22,0,20,2,zt026 zt047,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+allocated,native,finite,3,3,0,3,1,zt026,zt009 zt026 zt123
+extended,native,spectrum,22,22,0,20,2,zt026 zt047,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+extended,native,finite,3,3,0,3,1,zt026,zt009 zt026 zt123
+complete,native,spectrum,22,22,0,20,2,zt026 zt047,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+complete,native,finite,3,3,0,3,1,zt026,zt009 zt026 zt123
+original,joint,spectrum,19,19,0,18,0,,zt008 zt009 zt030 zt031 zt036 zt040 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+original,joint,finite,2,2,0,2,0,,zt009 zt123
+allocated,joint,spectrum,22,22,0,20,2,zt026 zt047,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+allocated,joint,finite,3,3,0,3,1,zt026,zt009 zt026 zt123
+extended,joint,spectrum,22,22,0,20,2,zt026 zt047,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+extended,joint,finite,3,3,0,3,1,zt026,zt009 zt026 zt123
+complete,joint,spectrum,22,22,0,20,2,zt026 zt047,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124
+complete,joint,finite,3,3,0,3,1,zt026,zt009 zt026 zt123

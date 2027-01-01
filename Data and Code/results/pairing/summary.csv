@@ -1,0 +1,5 @@
+﻿group,method,n,requests,crossed,reversed,both,affected,path_nonzero,extreme,sum_local,overlap_contrast,path_contrast,created,hidden
+J,spectrum,100,400,4,0,0,1,1,0,-1,0,-1,0,0
+J,finite,100,400,4,0,0,1,1,0,-1,0,-1,0,0
+Z,spectrum,128,512,11,3,2,4,4,2,-6,-2,-4,1,1
+Z,finite,128,512,11,0,0,2,2,0,-2,0,-2,0,0

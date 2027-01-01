@@ -1,0 +1,8 @@
+﻿Quantity,Beam,Coupled turbine
+Height above mudline,10 m,15.001 m
+Target,Amplitude or absolute peak,Peak absolute elastic moment
+Forcing,Bounded harmonic loads,Turbulent wind and waves
+Evaluation interval,Specified cycles,120 to 390 s
+Original record,Section and reaction data,Histories or ordered summaries
+Threshold $c$,1 MN m,230 MN m
+Half-width $s_{\mathrm{c}}$,0.1 MN m,11.5 MN m

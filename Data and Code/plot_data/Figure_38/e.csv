@@ -1,0 +1,11 @@
+﻿cohort,scope,method,n,request_fail,answers,wrong,wrong_paths,violated,missed_defer,failed,originally,extra,failed_ids,new_ids
+Z,primary,spectrum,128,19,499,19,18,0,0,18,18,0,zt008 zt009 zt030 zt031 zt036 zt040 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124,
+Z,primary,finite,128,2,456,2,2,0,0,2,2,0,zt009 zt123,
+Z,allocated_common,spectrum,128,22,499,22,20,0,0,20,18,2,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124,zt026 zt047
+Z,allocated_common,finite,128,3,456,3,3,0,0,3,2,1,zt009 zt026 zt123,zt026
+Z,allocated_native,spectrum,128,22,499,22,20,0,0,20,18,2,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124,zt026 zt047
+Z,allocated_native,finite,128,3,456,3,3,0,0,3,2,1,zt009 zt026 zt123,zt026
+Z,allocated_joint,spectrum,128,22,499,22,20,0,0,20,18,2,zt008 zt009 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124,zt026 zt047
+Z,allocated_joint,finite,128,3,456,3,3,0,0,3,2,1,zt009 zt026 zt123,zt026
+Z,unqueried_envelope,spectrum,128,23,499,23,21,1,0,21,18,3,zt008 zt009 zt018 zt026 zt030 zt031 zt036 zt040 zt047 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt120 zt123 zt124,zt018 zt026 zt047
+Z,unqueried_envelope,finite,128,5,456,4,4,1,1,5,2,3,zt009 zt018 zt026 zt120 zt123,zt018 zt026 zt120

@@ -1,0 +1,12 @@
+{
+  "seed": 2260127,
+  "bounds": {
+    "arithmetic": 9,
+    "max_member_MNm": "20",
+    "max_norm_MNm": 101,
+    "projection_err_MNm": 0.005003430514281681,
+    "reading_separation_MNm": 0.01000106,
+    "combined_width_MNm": 0.09998760784856336,
+    "minimum_clearance_MNm": 7.3720976274653845e-06
+  }
+}

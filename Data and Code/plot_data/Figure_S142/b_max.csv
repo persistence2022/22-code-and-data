@@ -1,0 +1,2 @@
+﻿tag,ell_m,start_tick,end_tick,validated_rows,inputs_compared,original_Nm,held_Nm,new_Nm,gain_Nm,original_tick,new_tick,peak_shift_s,nearest_tick,earliest_distance_s,original_sha,changed_sha,peak_radius_us,first_hit_us
+yt024,30.0,96000,312000,320001,1280004,2.5293838E+8,2.5216806E+8,2.5492931E+8,2.76125E+6,214372,214436,0.08,214372,0,6d26cf275c5bbe45289544c780a162ab46f19361905c9ca610f9a57fb35918ab,3fcb1cd1921a952b4ae5e12526c4b9a72fa7f3901650ef2ffae3f68eeec0c18a,80000,0

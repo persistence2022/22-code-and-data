@@ -1,0 +1,17 @@
+﻿bin,method,policy,failed,total
+0,spectrum,at_old,35,232
+1,spectrum,at_old,23,60
+2,spectrum,at_old,14,54
+3,spectrum,at_old,51,166
+0,spectrum,frozen,5,232
+1,spectrum,frozen,2,60
+2,spectrum,frozen,3,54
+3,spectrum,frozen,9,166
+0,finite,at_old,36,232
+1,finite,at_old,23,60
+2,finite,at_old,15,54
+3,finite,at_old,51,166
+0,finite,frozen,0,232
+1,finite,frozen,0,60
+2,finite,frozen,0,54
+3,finite,frozen,2,166

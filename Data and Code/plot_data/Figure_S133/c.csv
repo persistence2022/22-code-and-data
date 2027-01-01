@@ -1,0 +1,17 @@
+﻿cohort,threshold_MNm,method,maximum,attained
+C,230,old,106,91
+C,230,reaction,139,91
+C,241.5,old,142,54
+C,241.5,reaction,190,54
+J,230,old,164,243
+J,230,reaction,255,243
+J,241.5,old,337,178
+J,241.5,reaction,632,178
+Y,230,old,1202,164
+Y,230,reaction,1978,164
+Y,241.5,old,112,110
+Y,241.5,reaction,169,110
+Z,230,old,605,271
+Z,230,reaction,616,271
+Z,241.5,old,406,152
+Z,241.5,reaction,363,152

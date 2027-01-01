@@ -1,0 +1,16 @@
+﻿clock,policy,denominator,used,inspected_parents,affected,affected_parents,found,missed,found_parents,missed_parents,missed_on_flagged,missed_on_unflagged
+common,boundary,512,112,65,9,9,9,0,9,0,0,0
+common,allocated,512,128,77,9,9,9,0,9,0,0,0
+common,inside,512,120,69,9,9,9,0,9,0,0,0
+common,extended,512,136,81,9,9,9,0,9,0,0,0
+common,all,512,512,128,9,9,9,0,9,0,0,0
+native,boundary,512,112,65,9,9,9,0,9,0,0,0
+native,allocated,512,128,77,9,9,9,0,9,0,0,0
+native,inside,512,120,69,9,9,9,0,9,0,0,0
+native,extended,512,136,81,9,9,9,0,9,0,0,0
+native,all,512,512,128,9,9,9,0,9,0,0,0
+joint,boundary,512,112,65,9,9,9,0,9,0,0,0
+joint,allocated,512,128,77,9,9,9,0,9,0,0,0
+joint,inside,512,120,69,9,9,9,0,9,0,0,0
+joint,extended,512,136,81,9,9,9,0,9,0,0,0
+joint,all,512,512,128,9,9,9,0,9,0,0,0

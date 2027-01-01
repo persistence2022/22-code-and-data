@@ -1,0 +1,4 @@
+﻿instrument,paths,order,per_list,targets,lower_Nm,upper_Nm
+standard,80,section,5,4,230000000,241500000
+standard,80,spectral,5,4,230000000,241500000
+standard,80,finite memory,5,4,230000000,241500000

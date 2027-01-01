@@ -1,0 +1,9 @@
+﻿ell,method,n,new,rescued
+7.5,spectrum,128,0,0
+10.0,spectrum,128,0,0
+22.5,spectrum,128,1,1
+30.0,spectrum,128,2,1
+7.5,finite,128,0,0
+10.0,finite,128,0,0
+22.5,finite,128,1,0
+30.0,finite,128,1,0

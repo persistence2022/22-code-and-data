@@ -1,0 +1,8 @@
+{
+  "requests": 512,
+  "grid": {
+    "designs": 3008,
+    "allocations": 12288,
+    "margin_boxes": 2025
+  }
+}

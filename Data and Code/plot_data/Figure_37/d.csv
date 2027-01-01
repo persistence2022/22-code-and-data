@@ -1,0 +1,13 @@
+﻿cohort,target_m,reference,n,empty_endpoints,empty_target,conflict,nonempty_disjoint,lost_direction,lost_low,lost_high,lost_defer,ids_directions
+Y,10.0,standard,80,5,0,0,0,0,0,0,1,
+Y,10.0,refined,80,5,0,0,0,0,0,0,1,
+Y,10.0,native,80,5,0,0,0,0,0,0,1,
+Y,10.0,three,80,5,0,0,0,0,0,0,1,
+Y,22.5,standard,80,7,0,0,0,2,1,1,0,yt002 yt044
+Y,22.5,refined,80,7,0,0,0,2,1,1,0,yt002 yt044
+Y,22.5,native,80,6,0,0,0,2,1,1,0,yt002 yt044
+Y,22.5,three,80,7,0,0,0,2,1,1,0,yt002 yt044
+Z,16.25,standard,128,5,0,0,0,1,0,1,1,zt070
+Z,16.25,refined,128,6,0,0,0,1,0,1,1,zt070
+Z,16.25,native,128,6,0,0,0,1,0,1,1,zt070
+Z,16.25,three,128,6,0,0,0,1,0,1,1,zt070

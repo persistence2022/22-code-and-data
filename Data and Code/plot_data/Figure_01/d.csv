@@ -1,0 +1,5 @@
+﻿benchmark,task
+beam,continuous equation and Hermite elements
+OpenFAST,"time step, modal order, midpoint, event time and channels"
+AeroDyn,UAEndRad 1.00 versus 0.75
+FBG,peak retention at two levels

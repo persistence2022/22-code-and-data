@@ -1,0 +1,10 @@
+﻿U,H,rule,method,style,budget,paths,eligible,lower_targets,upper_targets,lower_missed,upper_missed,failed_targets,failed_paths,conditional,unconditional
+all,all,old_top_5,old,top,5,80,53,174,107,41,23,51,32,0.6037735849056604,0.4
+all,all,reaction_top_5,reaction,top,5,80,53,174,107,52,25,63,32,0.6037735849056604,0.4
+all,all,spectrum_top_5,spectrum,top,5,80,53,174,107,1,0,1,1,0.018867924528301886,0.0125
+all,all,finite_top_5,finite,top,5,80,53,174,107,2,1,3,3,0.05660377358490566,0.0375
+all,all,old_window_5,old,window,5,80,53,174,107,43,29,56,32,0.6037735849056604,0.4
+all,all,reaction_window_5,reaction,window,5,80,53,174,107,81,39,90,36,0.6792452830188679,0.45
+all,all,spectrum_window_5,spectrum,window,5,80,53,174,107,2,0,2,2,0.03773584905660377,0.025
+all,all,finite_window_5,finite,window,5,80,53,174,107,1,0,1,1,0.018867924528301886,0.0125
+all,all,uniform_spread_5,uniform,spread,5,80,53,174,107,168,101,168,52,0.9811320754716981,0.65

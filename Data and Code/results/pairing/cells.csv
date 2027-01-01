@@ -1,0 +1,37 @@
+﻿group,method,matched,crossed,n,ids
+J,spectrum,0,0,93,jt001 jt002 jt003 jt004 jt005 jt006 jt007 jt008 jt009 jt010 jt012 jt013 jt014 jt015 jt016 jt017 jt018 jt020 jt021 jt022 jt023 jt024 jt025 jt026 jt027 jt028 jt031 jt032 jt034 jt035 jt036 jt037 jt038 jt039 jt040 jt041 jt042 jt043 jt044 jt045 jt046 jt047 jt048 jt049 jt050 jt051 jt052 jt053 jt054 jt055 jt056 jt057 jt058 jt059 jt060 jt061 jt062 jt063 jt064 jt065 jt066 jt067 jt068 jt070 jt071 jt072 jt073 jt074 jt075 jt076 jt077 jt078 jt079 jt080 jt081 jt082 jt083 jt084 jt085 jt086 jt087 jt088 jt089 jt090 jt091 jt092 jt093 jt094 jt095 jt096 jt098 jt099 jt100
+J,spectrum,0,1,1,jt019
+J,spectrum,0,2,0,
+J,spectrum,1,0,0,
+J,spectrum,1,1,4,jt011 jt029 jt069 jt097
+J,spectrum,1,2,0,
+J,spectrum,2,0,0,
+J,spectrum,2,1,0,
+J,spectrum,2,2,2,jt030 jt033
+J,finite,0,0,99,jt001 jt002 jt003 jt004 jt005 jt006 jt007 jt008 jt009 jt010 jt011 jt012 jt013 jt014 jt015 jt016 jt017 jt018 jt019 jt020 jt021 jt022 jt023 jt024 jt025 jt026 jt027 jt028 jt029 jt030 jt031 jt032 jt033 jt034 jt035 jt036 jt037 jt038 jt039 jt040 jt041 jt042 jt043 jt044 jt045 jt046 jt047 jt048 jt049 jt050 jt051 jt052 jt053 jt054 jt055 jt056 jt057 jt058 jt059 jt060 jt061 jt062 jt063 jt064 jt065 jt066 jt067 jt068 jt069 jt070 jt071 jt072 jt073 jt074 jt075 jt076 jt077 jt078 jt079 jt080 jt081 jt082 jt083 jt084 jt085 jt086 jt087 jt088 jt089 jt090 jt091 jt092 jt093 jt094 jt095 jt096 jt098 jt099 jt100
+J,finite,0,1,1,jt097
+J,finite,0,2,0,
+J,finite,1,0,0,
+J,finite,1,1,0,
+J,finite,1,2,0,
+J,finite,2,0,0,
+J,finite,2,1,0,
+J,finite,2,2,0,
+Z,spectrum,0,0,105,zt001 zt002 zt003 zt004 zt005 zt006 zt007 zt010 zt011 zt012 zt013 zt014 zt015 zt016 zt017 zt018 zt019 zt020 zt021 zt022 zt024 zt025 zt027 zt028 zt029 zt032 zt033 zt034 zt035 zt037 zt038 zt039 zt041 zt042 zt043 zt044 zt045 zt046 zt047 zt048 zt049 zt050 zt051 zt052 zt053 zt054 zt055 zt056 zt057 zt058 zt059 zt061 zt063 zt064 zt066 zt069 zt070 zt071 zt072 zt074 zt075 zt076 zt077 zt078 zt080 zt082 zt083 zt084 zt085 zt086 zt087 zt089 zt090 zt092 zt093 zt094 zt095 zt096 zt097 zt099 zt101 zt102 zt103 zt104 zt105 zt107 zt108 zt109 zt110 zt111 zt112 zt113 zt114 zt115 zt116 zt117 zt118 zt119 zt121 zt122 zt124 zt125 zt126 zt127 zt128
+Z,spectrum,0,1,1,zt040
+Z,spectrum,0,2,2,zt023 zt091
+Z,spectrum,1,0,0,
+Z,spectrum,1,1,12,zt009 zt026 zt030 zt031 zt062 zt067 zt068 zt073 zt079 zt081 zt098 zt100
+Z,spectrum,1,2,0,
+Z,spectrum,2,0,0,
+Z,spectrum,2,1,1,zt088
+Z,spectrum,2,2,7,zt008 zt036 zt060 zt065 zt106 zt120 zt123
+Z,finite,0,0,124,zt001 zt002 zt003 zt004 zt005 zt006 zt007 zt008 zt010 zt011 zt012 zt013 zt014 zt015 zt016 zt017 zt018 zt019 zt020 zt021 zt022 zt024 zt025 zt026 zt027 zt028 zt029 zt030 zt031 zt032 zt033 zt034 zt035 zt036 zt037 zt038 zt039 zt040 zt041 zt042 zt043 zt044 zt045 zt046 zt047 zt048 zt049 zt050 zt051 zt052 zt053 zt054 zt055 zt056 zt057 zt058 zt059 zt060 zt061 zt062 zt063 zt064 zt065 zt066 zt067 zt068 zt069 zt070 zt071 zt072 zt073 zt074 zt075 zt076 zt077 zt078 zt079 zt080 zt081 zt082 zt083 zt084 zt085 zt086 zt087 zt088 zt089 zt090 zt092 zt093 zt094 zt095 zt096 zt097 zt098 zt099 zt100 zt101 zt102 zt103 zt104 zt105 zt106 zt107 zt108 zt109 zt110 zt111 zt112 zt113 zt114 zt115 zt116 zt117 zt118 zt119 zt120 zt121 zt122 zt124 zt125 zt126 zt127 zt128
+Z,finite,0,1,2,zt023 zt091
+Z,finite,0,2,0,
+Z,finite,1,0,0,
+Z,finite,1,1,1,zt009
+Z,finite,1,2,0,
+Z,finite,2,0,0,
+Z,finite,2,1,0,
+Z,finite,2,2,1,zt123

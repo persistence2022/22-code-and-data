@@ -1,0 +1,65 @@
+﻿group,method,n,rule,contrast,recovered,added,net,added_tags,recovered_tags
+C,spectrum,39,joint,record_full_q,0,4,4,jc016 jc021 jc032 jc034,
+C,spectrum,39,joint,record_sparse_q,0,0,0,,
+C,spectrum,39,joint,width_full_record,0,0,0,,
+C,spectrum,39,joint,width_sparse_record,4,0,-4,,jc016 jc021 jc032 jc034
+C,spectrum,39,joint,both,0,0,0,,
+C,spectrum,39,decision,record_full_q,0,3,3,jc021 jc032 jc034,
+C,spectrum,39,decision,record_sparse_q,0,1,1,jc016,
+C,spectrum,39,decision,width_full_record,1,0,-1,,jc016
+C,spectrum,39,decision,width_sparse_record,3,0,-3,,jc021 jc032 jc034
+C,spectrum,39,decision,both,0,0,0,,
+C,finite,39,joint,record_full_q,0,2,2,jc015 jc032,
+C,finite,39,decision,record_full_q,0,4,4,jc015 jc016 jc021 jc034,
+C,finite,39,decision,record_sparse_q,0,1,1,jc015,
+C,finite,39,decision,width_full_record,1,0,-1,,jc032
+C,finite,39,decision,width_sparse_record,4,0,-4,,jc016 jc021 jc032 jc034
+C,finite,39,decision,both,1,1,0,jc015,jc032
+J,spectrum,100,joint,record_full_q,0,4,4,jt003 jt066 jt081 jt089,
+J,spectrum,100,joint,record_sparse_q,1,2,1,jt087 jt089,jt097
+J,spectrum,100,joint,width_full_record,5,1,-4,jt003,jt011 jt029 jt033 jt057 jt069
+J,spectrum,100,joint,width_sparse_record,8,1,-7,jt087,jt011 jt029 jt033 jt057 jt066 jt069 jt081 jt097
+J,spectrum,100,joint,both,6,3,-3,jt003 jt087 jt089,jt011 jt029 jt033 jt057 jt069 jt097
+J,spectrum,100,decision,record_full_q,0,5,5,jt003 jt061 jt066 jt081 jt089,
+J,spectrum,100,decision,record_sparse_q,0,3,3,jt003 jt011 jt089,
+J,spectrum,100,decision,width_full_record,5,0,-5,,jt011 jt029 jt033 jt057 jt069
+J,spectrum,100,decision,width_sparse_record,7,0,-7,,jt029 jt033 jt057 jt061 jt066 jt069 jt081
+J,spectrum,100,decision,both,4,2,-2,jt003 jt089,jt029 jt033 jt057 jt069
+J,finite,100,joint,record_full_q,0,4,4,jt003 jt030 jt068 jt089,
+J,finite,100,decision,record_full_q,0,5,5,jt005 jt011 jt066 jt081 jt089,
+J,finite,100,decision,record_sparse_q,0,4,4,jt003 jt068 jt087 jt089,
+J,finite,100,decision,width_full_record,4,0,-4,,jt029 jt030 jt069 jt097
+J,finite,100,decision,width_sparse_record,8,3,-5,jt003 jt068 jt087,jt005 jt011 jt029 jt030 jt066 jt069 jt081 jt097
+J,finite,100,decision,both,4,4,0,jt003 jt068 jt087 jt089,jt029 jt030 jt069 jt097
+Y,spectrum,80,joint,record_full_q,0,5,5,yt002 yt034 yt040 yt044 yt054,
+Y,spectrum,80,joint,record_sparse_q,0,0,0,,
+Y,spectrum,80,joint,width_full_record,2,0,-2,,yt027 yt077
+Y,spectrum,80,joint,width_sparse_record,7,0,-7,,yt002 yt027 yt034 yt040 yt044 yt054 yt077
+Y,spectrum,80,joint,both,2,0,-2,,yt027 yt077
+Y,spectrum,80,decision,record_full_q,0,6,6,yt002 yt034 yt038 yt040 yt044 yt054,
+Y,spectrum,80,decision,record_sparse_q,0,1,1,yt040,
+Y,spectrum,80,decision,width_full_record,2,0,-2,,yt027 yt077
+Y,spectrum,80,decision,width_sparse_record,7,0,-7,,yt002 yt027 yt034 yt038 yt044 yt054 yt077
+Y,spectrum,80,decision,both,2,1,-1,yt040,yt027 yt077
+Y,finite,80,joint,record_full_q,0,4,4,yt018 yt040 yt054 yt077,
+Y,finite,80,decision,record_full_q,0,7,7,yt002 yt018 yt040 yt044 yt054 yt069 yt075,
+Y,finite,80,decision,record_sparse_q,1,2,1,yt018 yt054,yt035
+Y,finite,80,decision,width_full_record,2,0,-2,,yt027 yt077
+Y,finite,80,decision,width_sparse_record,8,0,-8,,yt002 yt027 yt035 yt040 yt044 yt069 yt075 yt077
+Y,finite,80,decision,both,3,2,-1,yt018 yt054,yt027 yt035 yt077
+Z,spectrum,128,joint,record_full_q,1,7,6,zt014 zt023 zt033 zt073 zt077 zt081 zt125,zt031
+Z,spectrum,128,joint,record_sparse_q,0,4,4,zt009 zt030 zt106 zt124,
+Z,spectrum,128,joint,width_full_record,16,0,-16,,zt008 zt009 zt030 zt031 zt036 zt040 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100 zt106 zt124
+Z,spectrum,128,joint,width_sparse_record,18,0,-18,,zt008 zt014 zt023 zt033 zt036 zt040 zt060 zt065 zt067 zt068 zt073 zt077 zt079 zt081 zt088 zt098 zt100 zt125
+Z,spectrum,128,joint,both,12,0,-12,,zt008 zt031 zt036 zt040 zt060 zt065 zt067 zt068 zt079 zt088 zt098 zt100
+Z,spectrum,128,decision,record_full_q,1,6,5,zt014 zt023 zt033 zt073 zt077 zt125,zt031
+Z,spectrum,128,decision,record_sparse_q,0,8,8,zt036 zt065 zt067 zt068 zt100 zt106 zt124 zt125,
+Z,spectrum,128,decision,width_full_record,15,0,-15,,zt008 zt031 zt036 zt040 zt060 zt065 zt067 zt068 zt079 zt081 zt088 zt098 zt100 zt106 zt124
+Z,spectrum,128,decision,width_sparse_record,12,0,-12,,zt008 zt014 zt023 zt033 zt040 zt060 zt073 zt077 zt079 zt081 zt088 zt098
+Z,spectrum,128,decision,both,8,1,-7,zt125,zt008 zt031 zt040 zt060 zt079 zt081 zt088 zt098
+Z,finite,128,joint,record_full_q,1,6,5,zt014 zt067 zt106 zt120 zt124 zt125,zt009
+Z,finite,128,decision,record_full_q,2,9,7,zt014 zt033 zt036 zt068 zt074 zt077 zt088 zt100 zt125,zt008 zt040
+Z,finite,128,decision,record_sparse_q,0,3,3,zt009 zt106 zt124,
+Z,finite,128,decision,width_full_record,14,0,-14,,zt008 zt009 zt023 zt030 zt040 zt060 zt065 zt067 zt072 zt079 zt081 zt106 zt120 zt124
+Z,finite,128,decision,width_sparse_record,18,0,-18,,zt014 zt023 zt030 zt033 zt036 zt060 zt065 zt067 zt068 zt072 zt074 zt077 zt079 zt081 zt088 zt100 zt120 zt125
+Z,finite,128,decision,both,11,0,-11,,zt008 zt023 zt030 zt040 zt060 zt065 zt067 zt072 zt079 zt081 zt120

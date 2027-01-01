@@ -1,0 +1,89 @@
+{
+  "seed": 927289061,
+  "sampler": "PCG64",
+  "calibration": 39,
+  "assessment": 100,
+  "normal_UH": [
+    [
+      20,
+      4
+    ],
+    [
+      20,
+      5
+    ],
+    [
+      22,
+      4
+    ],
+    [
+      22,
+      5
+    ]
+  ],
+  "base": [
+    10,
+    22.5
+  ],
+  "extended": [
+    7.5,
+    30
+  ],
+  "solver": [
+    "std",
+    "both"
+  ],
+  "labels": [
+    "std_common",
+    "both_common",
+    "both_native"
+  ],
+  "main": 230,
+  "band": 11.5,
+  "family": [
+    180,
+    200,
+    210,
+    220,
+    225,
+    229,
+    230,
+    231,
+    235,
+    240,
+    250,
+    260,
+    280,
+    300
+  ],
+  "continuous": [
+    180,
+    300
+  ],
+  "score_alpha": 0.05,
+  "pivot": 0.02,
+  "bootstrap": 10000,
+  "bootstrap_seed": 461070,
+  "primary": "spectrum",
+  "control": "finite",
+  "resolution": "coarse_archive_fixed",
+  "models": [
+    "keep",
+    "ratio",
+    "spectrum_scaled",
+    "spectrum",
+    "finite_scaled",
+    "finite",
+    "centered",
+    "matrix_scaled",
+    "matrix",
+    "linear",
+    "gaussian"
+  ],
+  "phases": [
+    "trial",
+    "reference",
+    "development",
+    "evaluation"
+  ]
+}

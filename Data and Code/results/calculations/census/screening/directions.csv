@@ -1,0 +1,13 @@
+clock,batch,total,active,expanded,above_3,radial,opposite,removed,by_up,by_down,both
+common,first,128,128,107,1,22,13,9,5,4,0
+common,extra,8,8,7,0,0,0,0,0,0,0
+common,last,376,376,324,0,0,0,0,0,0,0
+common,all,512,512,438,1,22,13,9,5,4,0
+native,first,128,128,108,1,19,10,9,5,4,0
+native,extra,8,8,8,0,0,0,0,0,0,0
+native,last,376,376,325,0,0,0,0,0,0,0
+native,all,512,512,441,1,19,10,9,5,4,0
+joint,first,128,128,112,1,23,14,9,5,4,0
+joint,extra,8,8,8,0,0,0,0,0,0,0
+joint,last,376,376,340,0,0,0,0,0,0,0
+joint,all,512,512,460,1,23,14,9,5,4,0

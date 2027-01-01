@@ -1,0 +1,2 @@
+﻿section_n,reaction_design,offset,phase_period,scale,clock_low,clock_high,lower,upper,phase,grid,action,period_queries,max_depth,splits,tree_low,tree_high
+40,13,0,520,1000000000,9999893696,9999893699,10000017355,10000017403,4557,33280,incompatible,23,7,8 4 2 2 2 3 2 0,10000017355,10000017403

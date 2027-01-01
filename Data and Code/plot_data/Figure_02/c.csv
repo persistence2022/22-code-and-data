@@ -1,0 +1,11 @@
+﻿model,boundary,parameter,value
+planar,translation with rotation,p,0.9
+planar,transverse rotation,ell_m,7.5
+planar,transverse rotation,ell_m,10.0
+planar,transverse rotation,ell_m,22.5
+planar,transverse rotation,ell_m,30.0
+15 MW,transverse rotation,ell_m,7.5
+15 MW,transverse rotation,ell_m,10.0
+15 MW,transverse rotation,ell_m,22.5
+15 MW,transverse rotation,ell_m,30.0
+15 MW,"transverse rotation, extra target",ell_m,16.25

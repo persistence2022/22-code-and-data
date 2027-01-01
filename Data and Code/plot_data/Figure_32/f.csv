@@ -1,0 +1,11 @@
+﻿method,ell,n,wrong,defer_only,failure
+spectrum,any,128,18,0,18
+spectrum,7.5,128,1,0,1
+spectrum,10.0,128,4,0,4
+spectrum,22.5,128,6,0,6
+spectrum,30.0,128,8,0,8
+finite,any,128,2,0,2
+finite,7.5,128,0,0,0
+finite,10.0,128,1,0,1
+finite,22.5,128,1,0,1
+finite,30.0,128,0,0,0

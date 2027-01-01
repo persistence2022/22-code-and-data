@@ -1,0 +1,4 @@
+﻿Action,New peak preserving the action,First outward distance
+Low,$p<c$,$c-H_{ij}$
+Defer,$c-s_{\mathrm{c}}<p<c+s_{\mathrm{c}}$,"$\min(L_{ij}-c+s_{\mathrm{c}},c+s_{\mathrm{c}}-H_{ij})$"
+High,$p>c$,$L_{ij}-c$

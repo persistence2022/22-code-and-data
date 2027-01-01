@@ -1,0 +1,11 @@
+﻿group,method,unit,n,old1,target1,old2,target2,before,after,rescued,added,both,neither,net,pos
+Z,spectrum,paths,128,N,N1,O,N1,15,19,2,6,13,107,4,0
+Z,finite,paths,128,N,N1,O,N1,2,3,0,1,2,125,1,0
+Z,spectrum,paths,128,N,N1,N,O1,15,13,6,4,9,109,-2,1
+Z,finite,paths,128,N,N1,N,O1,2,2,1,1,1,125,0,1
+Z,spectrum,paths,128,N,N1,O,O1,15,13,7,5,8,108,-2,2
+Z,finite,paths,128,N,N1,O,O1,2,1,1,0,1,126,-1,2
+Z,spectrum,paths,128,N,N1,N,N3,15,18,0,3,15,110,3,3
+Z,finite,paths,128,N,N1,N,N3,2,2,0,0,2,126,0,3
+Z,spectrum,paths,128,N,N3,N,N3O1,18,20,0,2,18,108,2,4
+Z,finite,paths,128,N,N3,N,N3O1,2,3,0,1,2,125,1,4

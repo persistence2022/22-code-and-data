@@ -1,0 +1,5 @@
+﻿cohort,kind,method,n,shifts,minimum,maximum,median,q05,q95,aligned,better,same,worse,error_aligned,error_better,always_same_request,always_same_path,always_fail,always_pass,ever_gain,ever_lost,median_span
+Z,circle,spectrum,128,5401,18,81,68.0,61.0,74.0,18,0,0,5400,1.863973616548122,0,68,12,1,12,17,98,74.37854573398666
+Z,context,spectrum,128,401,18,80,69.0,52.0,77.0,18,0,0,400,1.863973616548122,0,101,18,2,18,16,92,61.81722368841328
+Z,circle,finite,128,5401,2,80,67.0,61.0,73.0,2,0,0,5400,1.7042378776686928,0,54,8,0,8,2,118,74.65969489317652
+Z,context,finite,128,401,2,80,69.0,51.0,77.0,2,0,0,400,1.7042378776686928,0,85,13,0,13,2,113,61.7669937154928

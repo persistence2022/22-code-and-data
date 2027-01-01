@@ -1,0 +1,9 @@
+﻿cohort,comparison,nominal,trinomial_sums,intervals,lower_check,upper_check
+Z,M.spectrum,128,130,7,1,1
+Z,M.finite,128,130,1,1,1
+Z,MR.spectrum,128,130,6,1,1
+Z,MR.finite,128,130,1,1,1
+Z,MR_UH.spectrum,128,130,8,1,1
+Z,MR_UH.finite,128,130,1,1,1
+Z,MR_UH_sync.spectrum,128,130,1,1,1
+Z,MR_UH_sync.finite,128,130,1,1,1

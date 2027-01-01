@@ -1,0 +1,4 @@
+﻿clock,observed,paths,changed,altered_parents,low_lost,deferral_lost,high_lost,empty,beyond,beyond_and_changed,largest_Nm,last_lost_Nm,positive_sampling,largest_sampling_Nm
+common,512,128,9,9,4,5,0,0,1,0,3703140,1430350,499,789600
+native,512,128,9,9,4,5,0,0,1,0,3841960,1430350,499,789600
+joint,512,128,9,9,4,5,0,0,1,0,3841960,1430350,499,789600

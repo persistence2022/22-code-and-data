@@ -1,0 +1,17 @@
+﻿cohort,scheme,endpoint,method,case,contrast,possible,distance_Nm,previous_Nm,used_Nm,min_paths,min_readings,fail_f,fail_g,a,b,tail
+Z,M,tail,common,boundary,spectrum,1,4792620,4751010,4792620,25,25,35,39,18,14,1281220733/4294967296
+Z,M,tail,common,boundary,finite,1,4792620,4751010,4792620,25,25,27,39,22,10,107594213/4294967296
+Z,M,tail,common,three_MNm,spectrum,0,3000000,2966350,,,,,,,,
+Z,M,tail,common,three_MNm,finite,0,3000000,2966350,,,,,,,,
+Z,MR,tail,common,boundary,spectrum,1,2966350,2966000,2966350,18,18,32,33,18,17,1/2
+Z,MR,tail,common,boundary,finite,1,2966350,2966000,2966350,18,18,20,33,26,13,457430459/17179869184
+Z,MR,tail,common,three_MNm,spectrum,1,3000000,2966350,2966350,18,18,32,33,18,17,1/2
+Z,MR,tail,common,three_MNm,finite,1,3000000,2966350,2966350,18,18,20,33,26,13,457430459/17179869184
+Z,MR_UH,tail,common,boundary,spectrum,1,1852560,1824750,1852560,9,9,25,22,12,15,6534439/8388608
+Z,MR_UH,tail,common,boundary,finite,1,1852560,1824750,1852560,9,9,11,22,19,8,3505699/134217728
+Z,MR_UH,tail,common,three_MNm,spectrum,1,3000000,2966350,2966350,9,9,25,22,12,15,6534439/8388608
+Z,MR_UH,tail,common,three_MNm,finite,1,3000000,2966350,2966350,9,9,11,22,19,8,3505699/134217728
+Z,MR_UH_sync,tail,common,boundary,spectrum,1,1765900,1741600,1765900,9,9,24,22,11,13,6118415/8388608
+Z,MR_UH_sync,tail,common,boundary,finite,1,1765900,1741600,1765900,9,9,11,22,19,8,3505699/134217728
+Z,MR_UH_sync,tail,common,three_MNm,spectrum,1,3000000,2966350,2524820,8,8,26,21,11,16,117588919/134217728
+Z,MR_UH_sync,tail,common,three_MNm,finite,1,3000000,2966350,2524820,8,8,10,21,19,8,3505699/134217728

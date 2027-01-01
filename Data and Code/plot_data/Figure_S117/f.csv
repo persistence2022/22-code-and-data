@@ -1,0 +1,9 @@
+﻿method,U,H,paths,requests,event,count,total_deferred
+spectrum,20,4,32,128,miss_defer,0,2
+spectrum,20,5,30,120,miss_defer,0,3
+spectrum,22,4,39,156,miss_defer,0,2
+spectrum,22,5,27,108,miss_defer,0,6
+finite,20,4,32,128,miss_defer,0,13
+finite,20,5,30,120,miss_defer,0,13
+finite,22,4,39,156,miss_defer,0,11
+finite,22,5,27,108,miss_defer,0,19
