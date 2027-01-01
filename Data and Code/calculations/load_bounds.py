@@ -1,8 +1,3 @@
-"""Bounds on admissible wave and thrust coefficients in Sections S1.5, S1.6 and S2.1.
-
-Use the outward enclosures from the beam calculation. Moments use MN m.
-The amplitudes in the clock calculation are normalised by the channel tolerance.
-"""
 from itertools import combinations, product
 from math import comb
 from pathlib import Path
@@ -23,12 +18,6 @@ def magnitude(x, y):
 
 
 def amplitudes(count, ticks):
-    """Exhaust the normalised polytope defined by signed reaction readings.
-
-    Every vertex has four independent active rows. Opposite vertices have
-    the same amplitudes. Fix the first sign and use all other sign choices.
-    Each retained vertex satisfies every inactive slab strictly.
-    """
     rows = []
     for t in ticks:
         a, b = cs(3*t, count)

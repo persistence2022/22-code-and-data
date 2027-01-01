@@ -2,11 +2,11 @@
 
 ## Reproducing the calculations
 
-The calculation folder can run alone. When the complete Figures tree is beside it, the program verifies those files as well. When that tree is absent it compares regenerated exports directly with the recorded SHA-256 values. Use a local copy with enough space for the input signals and the requested outputs. Run the commands below from Data and Code. Choose a new destination outside the article folder for every run. The commands use a local Python environment with assertions enabled.
+Run the commands in this guide from the Data and Code directory. For each run, choose a new output directory outside the article directory. Use a local Python environment with assertions enabled. With the complete Figures directory alongside Data and Code, the program checks the supplied figures directly. Otherwise it compares regenerated exports with their SHA-256 digests.
 
-The reference environment uses 64-bit CPython 3.12.16 on Windows 11. The numerical libraries and their releases appear in [requirements.txt](requirements.txt). NumPy and SciPy support the calculations, mpmath supports the high precision beam and interval calculations, and NetworkX supports the graph routines. The quantitative graphics use Matplotlib and Times New Roman. DuckDB reads the two compressed strain files. The launcher runs one step at a time, limits numerical thread pools to one thread and uses a fixed Python hash seed. The calculations run offline with all inputs present. The [source guide](Sources.md) gives the dataset terms, selected channels, solver builds and retrieval procedure. The two frame arrays are reconstructed locally when absent.
+The calculations use 64-bit CPython on Windows. The [dependency file](requirements.txt) specifies the numerical libraries. NumPy and SciPy support the calculations, mpmath supplies high precision arithmetic for the beam and interval calculations, and NetworkX implements the graph routines. Quantitative plots use Matplotlib and Times New Roman. DuckDB reads the two compressed strain files. The launcher executes one step at a time, uses a single thread for numerical libraries and fixes the Python hash seed. Once the inputs are in place, all calculations run offline. The [source guide](Sources.md) gives the terms of use, selected channels, solver builds and retrieval procedure.
 
-Use a 64-bit Python environment. The following commands set up a virtual environment on Windows. Use a system with Times New Roman installed for figure comparisons.
+Create an environment with the following commands on Windows. Install the plotting font locally before comparing figure exports.
 
 ~~~powershell
 py -3.12 -m venv "../../paper-env"
@@ -14,7 +14,7 @@ py -3.12 -m venv "../../paper-env"
 python -m pip install -r requirements.txt
 ~~~
 
-The numerical pass uses the distributed tables and simulation data. For the full measurement pass, check the [sources and terms](Sources.md). The following commands retrieve and verify the four public collections and extract the frame records directly from SHMTools for research or education. Omit the retrieval commands when the records are present. A full measurement pass uses 576 inputs totalling about 5.44 GB. The acquisition commands preserve files that already match their recorded digests.
+The numerical analysis uses the supplied tables and simulation responses. To process the measured signals, first check the [sources and terms](Sources.md). The commands below retrieve and check the four public collections and extract the frame records from SHMTools for research or education. Skip these commands if the 576 input files are in place. The scripts preserve files that match the recorded digests.
 
 ~~~powershell
 python -B fetch_measurements.py
@@ -23,13 +23,13 @@ python -B restore_frame.py --fetch
 
 To retrieve an individual collection use --study with WILLOW, ERIES, HBTA or Orion. For offline extraction use --bundles followed by a directory containing the [ZIP files](https://github.com/persistence2022/22-code-and-data/releases/tag/measurements). The [archive index](Measurement_bundles.csv) gives each archive, size, digest and member path. The option --check verifies the four public collections in place. The frame extraction also accepts a local MAT file as described in the source guide.
 
-Start with the short pass. This exercises the mechanical and decision modules, the predictor fits, selected paths and eleven quantitative figures.
+Start with the short run. It tests the mechanics, decision rules, predictor fits, selected paths and eleven quantitative figures.
 
 ~~~powershell
 python -B run.py --quick --plots --out "../../short-run"
 ~~~
 
-Run the full analysis, including the measured signals and all quantitative graphics, with the following command.
+Run the full analysis with the measured signals and all quantitative figures.
 
 ~~~powershell
 python -B run.py --out "../../article-run" --plots --measurements
@@ -50,7 +50,7 @@ Omit the graphics option to run without plotting. Omit the measurement option to
 | Z | 128 | Primary paired evaluation |
 | W | 80 | Evaluation of times selected for crossing detection |
 
-The four prescribed equivalent lengths are 7.5, 10, 22.5 and 30 m. The clamped state has zero equivalent length. The comparison at 16.25 m probes the interval between supports. A stiffness multiplier in the coupled translation and rotation model is a different parameter. The two frequencies in the sampling problem are 3/26 and 3/13 Hz. The assigned phases and measurement error budgets determine which clocks apply. The files in config describe individual calculation families. Use the realised paths and the deck index for the group sizes and solver settings of each comparison.
+The four prescribed equivalent lengths are 7.5, 10, 22.5 and 30 m. The clamped state has zero equivalent length. The comparison at 16.25 m probes the interval between the specified restraints. A stiffness multiplier in the coupled translation and rotation model is a different parameter. The two frequencies in the sampling problem are 3/26 and 3/13 Hz. The assigned phases and measurement error budgets determine which clocks apply. The files in config describe individual calculation families. Use the realised paths and the deck index for the group sizes and solver settings of each comparison.
 
 The suffixes Nm, kNm and MNm denote newton metres, kilonewton metres and meganewton metres. The suffixes s and ms denote seconds and milliseconds. Keep the signs of both time histories until the peak operation. The turbine comparison uses absolute extrema from 120 to 390 s inclusive. The 50 ms grid gives 5,401 instants in this window. Finer solver output provides separate native readings. Thresholds of 1 MN m and 230 MN m refer to the beam and coupled turbine problems, respectively. The associated deferral half widths are 0.1 and 11.5 MN m.
 
@@ -67,6 +67,8 @@ The suffixes Nm, kNm and MNm denote newton metres, kilonewton metres and meganew
 | [Tables](Tables) | Ten data tables corresponding to the editable tables in the article and supplement |
 
 The beam calculations evaluate continuous boundary maps against Hermite finite elements. Two Taylor integration step sizes enclose the transfer coefficients with integer bounds. The lower sampling bounds use the compressed covers in results/calculations/sampling. The program reads every branch of each cover and checks endpoint and interpolation inequalities. Each upper schedule is tested by its signed bases. The module tests include finite enumeration on small cases. Full runs evaluate the ordered rule classes on C, J, Y and Z. A single failure on a path counts once across all requested restraints. The paired path bootstrap in Section S8.5 uses 10,000 resamples of 100 paths with seed 240812. The separate angular unit tests use seed 22511.
+
+For group W, the time origin is the instant at which the selected times were fixed. In results/calculations/timing, the column ordered_rel_ms in recovered.csv gives the time at which each ordering became available. The columns start_rel_ms and end_rel_ms in records.csv give the simulation intervals on the same clock. All three columns use signed integer milliseconds. Negative values precede the time origin. The seconds column measures computational cost.
 
 ## Harmonic loads and clock amplitudes
 
@@ -162,9 +164,9 @@ python -B analysis/airfoil_events.py --case Diagnostic_shift001_N_L0_std --log o
 
 ## Figures and tables
 
-[Figure_sources.csv](Figure_sources.csv) maps each printed figure number to its program, source, data folder and exports. Paths beginning with Figures are relative to the article directory. Other paths in this mapping are relative to Data and Code. The column Original identifies the calculation used for each figure. Its number can differ from the number printed in the article. [Panel_sources.csv](Panel_sources.csv) maps the graphical evidence to 524 data tables, including shared tables where several panels use the same quantities. Table labels in [Tables](Tables) follow the manuscript and supplement.
+[Figure_sources.csv](Figure_sources.csv) maps each printed figure number to its program, source, data folder and exports. Paths beginning with Figures are relative to the article directory. Other paths in this mapping are relative to Data and Code. The column Original identifies the calculation used for each figure. Its number can differ from the number printed in the article. [Panel_sources.csv](Panel_sources.csv) maps the graphical evidence to 524 data tables, including shared tables where several panels use the same quantities. Table labels in [Tables](Tables) follow the manuscript and supplement. [Table 5](Tables/Table_05.csv) gives the critical excursions in newton metres at the integer resolution of the threshold search.
 
-The graphics option rebuilds the 78 quantitative figures and compares the SVG, PDF, EMF and data outputs. Ten diagrams have native PowerPoint files with editable text and shapes. These are Figs. 1 and 2 and Figs. S1, S8, S12, S20, S30, S32, S59 and S70. Their SVG exports preserve the vector outlines of the corresponding PowerPoint PDFs. Use the PowerPoint originals for text editing. The quantitative graphics use the Python programs and data listed in the two mappings.
+The graphics option rebuilds the 78 quantitative figures and compares the SVG, PDF, EMF and data outputs. The article graphics include ten diagrams with editable text and shapes in the accompanying PowerPoint files. These are Figs. 1 and 2 and Figs. S1, S8, S12, S20, S30, S32, S59 and S70. Their SVG exports preserve the vector outlines of the corresponding PowerPoint PDFs. The numerical distribution uses the figure identifiers to link the calculations to these diagrams. The quantitative graphics use the Python programs and data listed in the two mappings.
 
 ## Reading the outputs
 
@@ -193,4 +195,4 @@ The transitions calculation groups the four requests on each path in Z. Fixed ev
 
 [Files.csv](Files.csv) identifies the calculation inputs and the reference figure exports. Measurement digests refer to the populated tree. Figure digests also apply to a stand-alone analysis archive. [Reference_outputs.csv](Reference_outputs.csv) identifies comparison tables by relative path and digest. The full pass compares 32 reference tables and the measurement option adds six. The mechanical pass compares a further 72 numerical tables. The ordered comparisons rebuild and compare seven certificate tables. The five [signal summaries](results/measurements) and the [clock table](results/clocks/Schedules.csv) are included for reading alongside the underlying data. An exact digest match checks byte identity. The mechanical comparison also reports numerical differences scaled by the larger of one and the two absolute values. Integer and categorical values must agree. The scaled numerical tolerance is 0.00000000001. Different fonts, numerical environments or line endings can affect export hashes.
 
-Run.json in the chosen output directory records the computing environment, step duration, input digests, checks and any differences. Each step writes a separate log there. No existing result cache is required. After an interruption choose a new directory or repeat the affected module with a new output path.
+Run.json records the computing environment, duration, input digests and comparison results in the output directory. Each step writes its own log there. The calculation starts from the supplied inputs. After an interruption choose a fresh output directory or rerun the affected module with a new output path.

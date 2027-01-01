@@ -13,13 +13,13 @@ The following four records carry the [Creative Commons Attribution 4.0 Internati
 
 The Los Alamos National Laboratory [experimental report](https://doi.org/10.2172/961604) describes the three-storey structure. The [source terms](https://github.com/ebpfly/shmtools/blob/747392d82d17e5ef8d1bbe31bbd696894151b0e5/examples/data/data_files/README.md#original-source) specify research and educational use. Obtain [data3SS.mat](https://github.com/ebpfly/shmtools/blob/747392d82d17e5ef8d1bbe31bbd696894151b0e5/examples/data/data_files/data3SS.mat) from SHMTools for those purposes. The public distribution includes the extraction procedure. The two arrays are constructed locally from the pinned source.
 
-Run the following command inside the analysis directory to use a local copy. The relative path assumes the MAT file is in the parent directory.
+Run the following command inside the Data and Code directory to use a local copy. The relative path assumes the MAT file is in the parent directory.
 
 ~~~powershell
 python -B restore_frame.py --source "../data3SS.mat"
 ~~~
 
-Alternatively, the following explicit request retrieves the same file over HTTPS for research or education.
+For research or education, the following command retrieves the file over HTTPS.
 
 ~~~powershell
 python -B restore_frame.py --fetch

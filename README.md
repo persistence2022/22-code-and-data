@@ -2,19 +2,20 @@
 
 Reproduction materials for *Which bending moment records suffice for threshold decisions after a change in monopile restraint?*
 
-## Start here
+## Reproduce the analysis
 
-[Data and Code](Data%20and%20Code/README.md) contains the analysis programs, input definitions, simulation responses, fitted quantities, order certificates, tables and scripts for the quantitative figures. The [source guide](Data%20and%20Code/Sources.md) identifies the external datasets, their terms and the native solver builds.
+The [analysis guide](Data%20and%20Code/README.md) describes the mechanics, paired simulations, peak decisions and sampling calculations. The [source guide](Data%20and%20Code/Sources.md) identifies the external inputs and their terms of use.
 
-Run from the Data and Code directory in a local copy. Use a 64-bit Python environment with the packages in requirements.txt. The numerical run below uses the retained simulation responses. Choose a fresh output directory for every command.
+Run the following commands from the Data and Code directory with the [required Python packages](Data%20and%20Code/requirements.txt) installed. Choose a fresh output directory outside the repository for each run. The short run checks the core calculations. The full numerical run uses the archived simulation responses. To solve new cases, follow the OpenFAST procedure in the analysis guide.
 
 ~~~powershell
+python -B run.py --quick --out "../../short-run"
 python -B run.py --out "../../calculation"
 ~~~
 
-## Measurements
+## Process measurements and regenerate plots
 
-The [measurement archives](https://github.com/persistence2022/22-code-and-data/releases/tag/measurements) contain the selected WILLOW, ERIES, Hell Bridge and Orion records. Each file and bundle has a SHA-256 digest in the analysis directory. For research or education, obtain the frame records separately from SHMTools using the instructions and checks in [Sources.md](Data%20and%20Code/Sources.md).
+The [measurement archives](https://github.com/persistence2022/22-code-and-data/releases/tag/measurements) supply the selected WILLOW, ERIES, Hell Bridge and Orion records. The [archive index](Data%20and%20Code/Measurement_bundles.csv) and [signal index](Data%20and%20Code/Measurement_files.csv) give the SHA-256 digests. For research or education, the frame extraction script obtains the inputs directly from SHMTools under the terms in the source guide.
 
 ~~~powershell
 python -B fetch_measurements.py
@@ -22,4 +23,4 @@ python -B restore_frame.py --fetch
 python -B run.py --measurements --plots --out "../../study"
 ~~~
 
-The complete signal tree occupies approximately 5.44 GB. The plotting step uses Times New Roman. Output digests distinguish differences in regenerated values and graphic exports. For a new simulation, see the separate OpenFAST workflow in the analysis guide.
+The complete measurement tree occupies about 5.44 GB. The plotting routines use Times New Roman. The [figure index](Data%20and%20Code/Figure_sources.csv) links the analysis to the article and supplement. The [table directory](Data%20and%20Code/Tables) contains the values used in the article and supplement.
