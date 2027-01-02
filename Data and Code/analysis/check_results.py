@@ -378,7 +378,7 @@ for group in ['J','Z']:
   dec=by('rotor/'+group+'/decomposition','method',method)
   coeff=[sum(int(q[k])for q in dec)for k in ['NN','ON','NO','OO']]
   for u in dec:assert int(u['NN'])+int(u['OO'])-int(u['NO'])-int(u['ON'])==int(u['interaction'])
-  check('4.4',group+' '+method+' Eq. (28) terms',[coeff[1]-coeff[0],coeff[2]-coeff[0],coeff[3]-coeff[2]-coeff[1]+coeff[0]],{'J':[[-1,-2,-1],[1,0,-1]],'Z':[[4,-2,-4],[1,0,-2]]}[group][j])
+  check('4.4',group+' '+method+' Eq. (S36) terms',[coeff[1]-coeff[0],coeff[2]-coeff[0],coeff[3]-coeff[2]-coeff[1]+coeff[0]],{'J':[[-1,-2,-1],[1,0,-1]],'Z':[[4,-2,-4],[1,0,-2]]}[group][j])
   cr=by('transmission/'+group+'/corners','method',method)
   ls={rkey(z):z for z in by('common_time/'+group+'/losses','method',method)}
   split=Counter();sy=Counter();accuracy=defaultdict(dict);nlow=0
@@ -413,7 +413,7 @@ for group in ['J','Z']:
   assert len(cr)==len(ls)==4*n0
   check('4.4',group+' '+method+' Eq. (27) shared matched only, crossed only, both, neither',[sy[i]for i in [(1,0),(0,1),(1,1),(0,0)]])
   assert [sy[1,0],sy[0,1]]=={'J':[[150,9],[128,25]],'Z':[[201,24],[145,37]]}[group][j]
-  check('4.4',group+' '+method+' Eq. (30) strict opposite signs',[split[1],split[-1]],{'J':[[109,30],[93,30]],'Z':[[160,33],[138,27]]}[group][j])
+  check('4.4',group+' '+method+' Eq. (28) strict opposite signs',[split[1],split[-1]],{'J':[[109,30],[93,30]],'Z':[[160,33],[138,27]]}[group][j])
   if group=='Z':assert nlow==[159,127][j]
   A=[];B=[];exact=Counter()
   for tag,cm in accuracy.items():
@@ -518,7 +518,7 @@ for rec in ['P','R']:
    summary=next(x for x in rows('field/summary')if x['scope']=='all' and x['record']==rec and x['relation'].startswith(rel) and x['budget']=='8' and x['scheme']==s)
    vals=[min(F(x,'ratio')for x in sub),mean(F(x,'ratio')for x in sub),min(F(x,'d10_min')for x in sub),mean(F(x,'circle_mean')for x in sub)]
    for a,k in zip(vals,['worst','mean','worst100_min','mean_control']):testclose(a,float(summary[k]),1e-12)
-   check('4.6','Eq. (35) '+rec+' '+rel+' '+s+' exact, min, mean, min under offsets, mean of circular controls',[tot(sub,'exact'),*map(fmt,vals)])
+   check('4.6','Eq. (32) '+rec+' '+rel+' '+s+' exact, min, mean, min under offsets, mean of circular controls',[tot(sub,'exact'),*map(fmt,vals)])
 pile=rows('!pile/summary')
 for mode,n0 in [('primary',[0,0]),('band_primary',[19,10])]:
  z=[next(int(x['pairs'])for x in pile if x['mount']==mount and x['location']=='depth'and x['axes']=='both' and x['setting']==mode and x['tolerance']=='0.1')for mount in ('cap','shaker')]
