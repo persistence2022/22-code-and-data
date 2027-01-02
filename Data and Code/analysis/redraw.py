@@ -48,7 +48,9 @@ for j,info in enumerate(todo):
     spec=importlib.util.spec_from_file_location('redraw_'+str(j),prog)
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
     k=num.replace('Figure_','')
-    if key in ('S02','S03','S28','S29','S31','S33'):
+    if prog.name=='effects.py':
+        label={'16':'comparison','S74':'calibration','S75':'stability'}[key]
+    elif key in ('S02','S03','S28','S29','S31','S33'):
         label={'S02':'f4','S03':'f6','S28':'pole','S29':'compare','S31':'witness_figure','S33':'design'}[key]
     elif prog.parent.name=='visual':
         label=re.search("[\"']"+k+r"""["']\s*:\s*(\w+)""",prog.read_text('utf-8-sig')).group(1)

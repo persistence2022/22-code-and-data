@@ -23,7 +23,7 @@ python -B restore_frame.py --fetch
 
 To retrieve an individual collection use --study with WILLOW, ERIES, HBTA or Orion. For offline extraction use --bundles followed by a directory containing the [ZIP files](https://github.com/persistence2022/22-code-and-data/releases/tag/measurements). The [archive index](Measurement_bundles.csv) gives each archive, size, digest and member path. The option --check verifies the four public collections in place. The frame extraction also accepts a local MAT file as described in the source guide.
 
-Start with the short run. It tests the mechanics, decision rules, predictor fits, selected paths and eleven quantitative figures.
+Start with the short run. It tests the mechanics, decision rules, predictor fits, selected paths and fourteen quantitative figures.
 
 ~~~powershell
 python -B run.py --quick --plots --out "../../short-run"
@@ -162,11 +162,32 @@ The [event reader](analysis/airfoil_events.py) reproduces the extraction from th
 python -B analysis/airfoil_events.py --case Diagnostic_shift001_N_L0_std --log openfast_x64.txt
 ~~~
 
+## Sensitivity of decisions and feedback
+
+Both launcher modes reproduce the exploratory comparisons from the archived fits and the paired C and Z histories. The primary target stays at 230 MN m with an 11.5 MN m half-band. C supplies calibration widths. Z supplies paired outcomes. Each path contributes four requests.
+
+To reproduce only the two sets of numerical results, use separate output directories.
+
+~~~powershell
+python -B analysis/decision_sensitivity.py --out "../../sensitivity"
+python -B analysis/broadband_stability.py --out "../../broadband"
+~~~
+
+[Threshold and feedback results](results/sensitivity) use MN m throughout. Thresholds.csv and Bands.csv distinguish the minimum feasible score width from the strict infimum of the physical half-band. Empty forecast fields mean that no width met every calibration constraint. Deletion.csv removes one whole path from C. Coverage.csv matches the number of answered requests and records the overlap. Feasibility.csv checks directional conflicts in C. Feedback.csv and OffsetMatched.csv compare the fitted prediction against proportional scaling and the control with the same zero-input response. PairedPaths.csv gives individual predictions and path summaries. The aggregate rows report mean error over four lengths and failure on any length. Peak and direction columns apply to individual requests. The paired bootstrap uses 20,000 draws of 128 paths with replacement and the PCG64 seed 129473.
+
+[Broadband results](results/broadband) use a separate bound for each recording channel at every time sample. Gains.csv describes the finite record operators. Requests.csv gives the reference intervals and unperturbed actions. Summary.csv tabulates unchanged actions proved by the margin or a convex combination, changes demonstrated by perturbation and unresolved cases. Add certified and mix_certified for the full invariant count. Trials.csv details requests left open by the margin. Each perturbation targets one request. An action change can retain admissibility. The newly_wrong column counts the exhibited changes that violate the reference action set after an admissible decision. Example.csv traces the spectral decision on Z081. Column suffixes MNm and kNm denote MN m and kN m.
+
+Figure 16 and Figures S74 and S75 use [these tables](figures/effects.py). The launcher compares recomputed tables with the archived inputs to the plots. For just these exports, run the following command.
+
+~~~powershell
+python -B analysis/redraw.py --only 16 S74 S75 --out "../../decision-plots"
+~~~
+
 ## Figures and tables
 
 [Figure_sources.csv](Figure_sources.csv) maps each printed figure number to its program, source, data folder and exports. Paths beginning with Figures are relative to the article directory. Other paths in this mapping are relative to Data and Code. The column Original identifies the calculation used for each figure. Its number can differ from the number printed in the article. [Panel_sources.csv](Panel_sources.csv) maps the graphical evidence to 524 data tables, including shared tables where several panels use the same quantities. Table labels in [Tables](Tables) follow the manuscript and supplement. [Table 5](Tables/Table_05.csv) gives the critical excursions in newton metres at the integer resolution of the threshold search.
 
-The graphics option rebuilds the 78 quantitative figures and compares the SVG, PDF, EMF and data outputs. The article graphics include ten diagrams with editable text and shapes in the accompanying PowerPoint files. These are Figs. 1 and 2 and Figs. S1, S8, S12, S20, S30, S32, S59 and S70. Their SVG exports preserve the vector outlines of the corresponding PowerPoint PDFs. The numerical distribution uses the figure identifiers to link the calculations to these diagrams. The quantitative graphics use the Python programs and data listed in the two mappings.
+The graphics option rebuilds the 81 quantitative figures and compares the SVG, PDF, EMF and data outputs. The article graphics include ten diagrams with editable text and shapes in the accompanying PowerPoint files. These are Figs. 1 and 2 and Figs. S1, S8, S12, S20, S30, S32, S59 and S70. Their SVG exports preserve the vector outlines of the corresponding PowerPoint PDFs. The numerical distribution uses the figure identifiers to link the calculations to these diagrams. The quantitative graphics use the Python programs and data listed in the two mappings.
 
 ## Reading the outputs
 

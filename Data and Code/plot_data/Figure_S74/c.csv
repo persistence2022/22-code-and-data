@@ -1,0 +1,11 @@
+﻿half_band,method,feasible,comparator_min,failed_paths
+5.75,spectrum,0,33,
+5.75,finite,0,33,
+8.625,spectrum,1,32,18
+8.625,finite,0,32,
+11.5,spectrum,1,31,18
+11.5,finite,1,31,2
+14.375,spectrum,1,28,18
+14.375,finite,1,28,2
+17.25,spectrum,1,25,18
+17.25,finite,1,25,2

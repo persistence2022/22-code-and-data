@@ -1,0 +1,15 @@
+﻿threshold,method,half_band,feasible,comparator_min,failed_paths
+220,spectrum,11.5,1,25,9
+220,finite,11.5,1,25,13
+225,spectrum,11.5,1,27,3
+225,finite,11.5,1,27,1
+229,spectrum,11.5,1,30,11
+229,finite,11.5,1,30,8
+230,spectrum,11.5,1,31,18
+230,finite,11.5,1,31,2
+231,spectrum,11.5,1,29,3
+231,finite,11.5,1,29,2
+235,spectrum,11.5,1,29,4
+235,finite,11.5,0,29,
+240,spectrum,11.5,0,24,
+240,finite,11.5,0,24,

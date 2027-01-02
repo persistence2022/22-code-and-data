@@ -47,7 +47,7 @@ def archive():
     global F
     F=[row for row in records("Figure_sources.csv") if row["Figure"].startswith("Fig. S")]
     inputs=[row for row in records("Panel_sources.csv") if row["Figure"].startswith("Fig. S")]
-    assert len(inputs)==436 and len(F)==73
+    assert len(inputs)==444 and len(F)==75
     listed={r["File"]:r["SHA256"]for r in records("Files.csv")}
     attached=(ROOT.parent/"Figures").exists()
     for i,x in enumerate(F,1):
@@ -68,7 +68,7 @@ def archive():
                 assert source.is_relative_to(ROOT.parent) and source.is_file()
                 with source.open("rb")as stream:
                     assert hashlib.file_digest(stream,"sha256").hexdigest()==listed[key]
-    check("S1-S8","Figure folders and associated CSV files",[len(F),len(inputs)],[73,436])
+    check("S1-S9","Figure folders and associated CSV files",[len(F),len(inputs)],[75,444])
 def panel(n,p):
     return records(F[n-1]["TableFolder"]+"/"+p+".csv")
 def actions(lo,hi):
@@ -474,16 +474,37 @@ def physical():
     check("S8","Bootstrap limits from paired means",list(quant),[6.5748,9.1149],5e-5)
 
 
+def decisions():
+    estimates=result('sensitivity/OffsetMatched')
+    table=result('sensitivity/Thresholds')
+    bands=panel(74,'a')
+    counts=panel(75,'b')
+    checks=result('broadband/Summary')
+    for i,method in enumerate(['spectrum','finite']):
+        effect=unique(estimates,method=method,length_m='all')
+        check('S9','All restraints '+method,num(effect,'matched_offset_failed','feedback_failed'),[60,[21,19][i]])
+        quarter=unique(bands,method=method,threshold='230')
+        check('S9','Critical half-band '+method,float(quarter['min_half_band']),[6.1237,9.8781][i],1e-8)
+        check('S9','Feasible thresholds '+method,sum(int(x['feasible']) for x in table if x['method']==method),12)
+        channel=['spectral','finite'][i]
+        for e,expected in [('5',1),('100',[14,6][i]),('1000',[75,90][i])]:
+            obs=unique(counts,method=channel,epsilon_kNm=e)
+            check('S9','Changes at '+e+' kN m '+method,int(obs['changed']),expected)
+    total=[sum(int(r[n]) for r in checks) for n in ['certified','mix_certified','changed','unresolved']]
+    check('S9','Pointwise margin, mixture, witnesses and unclassified',total,[36116,3,745,0])
+    assert all(sum(int(r[n]) for n in ['certified','mix_certified','changed','unresolved'])==512 for r in checks)
+
+
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--out',type=Path,required=True)
-    ap.add_argument('--until',type=int,choices=range(1,9),default=8)
+    ap.add_argument('--until',type=int,choices=range(1,10),default=9)
     opt=ap.parse_args()
     if opt.out.resolve().is_relative_to(ROOT):
         raise ValueError('Choose an output directory outside Data and Code.')
     opt.out.mkdir(parents=True,exist_ok=False)
     print("Starting",flush=True)
-    for n,func in [(0,archive),(1,mechanics),(3,paths),(5,refinements),(6,rotor),(7,retrieval),(8,physical)]:
+    for n,func in [(0,archive),(1,mechanics),(3,paths),(5,refinements),(6,rotor),(7,retrieval),(8,physical),(9,decisions)]:
         if n<=opt.until:
             func()
             print(func.__name__,len(REPORT),flush=True)
