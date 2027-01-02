@@ -115,9 +115,9 @@ def run():
                       ('intro', 'check_intro', []),
                       ('discussion', 'check_discussion', ['all']),
                       ('supplement', 'supplement', [])])
-    steps.extend([('sensitivity','decision_sensitivity',[]),('broadband','broadband_stability',[])])
+    steps.extend([('sensitivity','decision_sensitivity',[]),('broadband','broadband_stability',[]),('interactions','interactions',[])])
     if arg.plots:
-        steps.append(('figures','redraw',['--only','03','05','09','14','15','S02','S03','S14','S28','S49','S73','16','S74','S75'] if arg.quick else []))
+        steps.append(('figures','redraw',['--only','03','05','09','14','15','S02','S03','S14','S28','S49','S73','16','S74','S75','17','S76','S77'] if arg.quick else []))
     if data:
         steps.append(('measurements','measured_records',['--data', str(data)]))
     for alias, name, args in steps:
@@ -139,9 +139,9 @@ def run():
             save()
             raise SystemExit(f'{alias} failed. Inspect {alias}.log.')
         task['reports'] = {f.name:digest(f) for f in dest.iterdir() if f.is_file()}
-        if alias in ('sensitivity','broadband'):
+        if alias in ('sensitivity','broadband','interactions'):
             files = sorted((ROOT / 'results' / alias).glob('*.csv'))
-            if len(files) != (8 if alias == 'sensitivity' else 5):
+            if len(files) != {'sensitivity':8,'broadband':5,'interactions':9}[alias]:
                 raise AssertionError('Missing decision outputs')
             task['compared'] = len(files)
             task['identical'] = sum(digest(v) == digest(dest / v.name) for v in files)
@@ -153,7 +153,7 @@ def run():
         if alias == 'figures':
             stats = json.loads((dest / 'Run.json').read_text(encoding='utf-8'))
             task.update(figures=stats['count'], compared=stats['compared'], identical=stats['match'])
-            if stats['count'] != (14 if arg.quick else 81):
+            if stats['count'] != (17 if arg.quick else 84):
                 raise AssertionError('Unexpected figure count')
             if stats['match'] != stats['compared']:
                 print('Export differences. Assess figures/Comparison.csv for rendering or data differences.')

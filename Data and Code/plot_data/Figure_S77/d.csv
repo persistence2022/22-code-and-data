@@ -1,0 +1,13 @@
+﻿cohort,n,method,policy,guard,available,answer,wrong,omitted,bad_paths
+Z,128,keep,none,0.0,1,512,119,0,47
+Z,128,keep,joint,,0,,,,
+Z,128,spectrum,none,0.0,1,512,24,0,21
+Z,128,spectrum,joint,0.0019184362533005964,1,499,19,0,18
+Z,128,finite,none,0.0,1,512,20,0,19
+Z,128,finite,joint,0.009123122048806954,1,456,2,0,2
+Z,128,centered,none,0.0,1,512,25,0,21
+Z,128,centered,joint,0.0020720215981543627,1,498,19,0,18
+Z,128,matrix,none,0.0,1,512,27,0,25
+Z,128,matrix,joint,0.005283930539477603,1,480,13,0,12
+Z,128,finite_centered,none,0.0,1,512,19,0,18
+Z,128,finite_centered,joint,0.009010851968616044,1,456,2,0,2

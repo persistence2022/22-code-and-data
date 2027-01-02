@@ -1,0 +1,9 @@
+﻿cohort,paths,requests,threshold,method,search,feedback,failed_paths
+Z,128,512,230,spectrum,0,0,62
+Z,128,512,230,spectrum,1,0,60
+Z,128,512,230,spectrum,0,1,58
+Z,128,512,230,spectrum,1,1,21
+Z,128,512,230,finite,0,0,63
+Z,128,512,230,finite,1,0,60
+Z,128,512,230,finite,0,1,59
+Z,128,512,230,finite,1,1,19

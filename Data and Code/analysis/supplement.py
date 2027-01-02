@@ -47,7 +47,7 @@ def archive():
     global F
     F=[row for row in records("Figure_sources.csv") if row["Figure"].startswith("Fig. S")]
     inputs=[row for row in records("Panel_sources.csv") if row["Figure"].startswith("Fig. S")]
-    assert len(inputs)==444 and len(F)==75
+    assert len(inputs)==452 and len(F)==77
     listed={r["File"]:r["SHA256"]for r in records("Files.csv")}
     attached=(ROOT.parent/"Figures").exists()
     for i,x in enumerate(F,1):
@@ -68,7 +68,7 @@ def archive():
                 assert source.is_relative_to(ROOT.parent) and source.is_file()
                 with source.open("rb")as stream:
                     assert hashlib.file_digest(stream,"sha256").hexdigest()==listed[key]
-    check("S1-S9","Figure folders and associated CSV files",[len(F),len(inputs)],[75,444])
+    check("S1-S9","Figure folders and associated CSV files",[len(F),len(inputs)],[77,452])
 def panel(n,p):
     return records(F[n-1]["TableFolder"]+"/"+p+".csv")
 def actions(lo,hi):
@@ -492,6 +492,18 @@ def decisions():
             check('S9','Changes at '+e+' kN m '+method,int(obs['changed']),expected)
     total=[sum(int(r[n]) for r in checks) for n in ['certified','mix_certified','changed','unresolved']]
     check('S9','Pointwise margin, mixture, witnesses and unclassified',total,[36116,3,745,0])
+    contrasts=result('interactions/Contrasts')
+    matched=result('interactions/Coverage')
+    cal=result('interactions/Calibration')
+    for method,expected in [('spectrum',35),('finite',37)]:
+        row=unique(contrasts,cohort='Z',threshold=230,method=method)
+        check('S9','Additional paths gained under reselection '+method,int(row['interaction_count']),expected)
+    check('S9','Matched totals and conflicting directions',[len(matched),sum(int(q['opposite']) for q in matched)],[53,0])
+    q=unique(matched,answers=456)
+    check('S9','Common requests, wrong answers and complete paths',[int(q[field]) for field in ('shared_answers','shared_wrong','spectrum_four','finite_four','shared_four')],[449,2,90,88,86])
+    for design,expected in [('20_5+22_4',[502.4,15.8]),('20_4+22_5',[467.2,5.4]),('all4',[486.72,11.24])]:
+        q=unique(cal,design=design,method='finite')
+        check('S9','Equal calibration size '+design,num(q,'mean_answers','mean_failed'),expected,1e-10)
     assert all(sum(int(r[n]) for n in ['certified','mix_certified','changed','unresolved'])==512 for r in checks)
 
 

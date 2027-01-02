@@ -50,6 +50,8 @@ for j,info in enumerate(todo):
     k=num.replace('Figure_','')
     if prog.name=='effects.py':
         label={'16':'comparison','S74':'calibration','S75':'stability'}[key]
+    elif prog.name=='interaction_plots.py':
+        label={'17':'interaction','S76':'resampling','S77':'coverage'}[key]
     elif key in ('S02','S03','S28','S29','S31','S33'):
         label={'S02':'f4','S03':'f6','S28':'pole','S29':'compare','S31':'witness_figure','S33':'design'}[key]
     elif prog.parent.name=='visual':

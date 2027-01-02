@@ -87,6 +87,14 @@ Fig. 15,(e),plot_data/Figure_49/e.csv,12,9d22736de5140bf6e1d9508c1ff4a7d04de0799
 Fig. 15,(e),plot_data/Figure_49/e_paths.csv,636,0ced69e30ac098427f0a192e16719b59dd2c5e05d87a2db0a7f15d72198e796e
 Fig. 15,(f),plot_data/Figure_49/f.csv,24,0e7008bb125580616b33ed80c2b55fabb4ce88aee09224482dff7b1c417f2953
 Fig. 15,(f),plot_data/Figure_49/f_positions.csv,320,c53a529c5198544a9b8f972b44668d936ad9f313890f2e8faa2ab2cfa450c196
+Fig. 16,(a),plot_data/Figure_16/a.csv,8,5e36d570973e130f7602f4bb76c7104bda38c31919b87de21b3c02e5b648f592
+Fig. 16,(b),plot_data/Figure_16/b.csv,14,6a05f31ce5c30341ce7270f90c7c3d3a1ce4163993cc8c02b7b7576818d1147d
+Fig. 16,(c),plot_data/Figure_16/c.csv,53,919862b29b13234c9d99e794eda2d6f6ccc7c2188ff547418f165deb8ff6aba6
+Fig. 16,(d),plot_data/Figure_16/d.csv,22,79c2acf71e6c344759b53eb88be1c4329575ee2128cd84880b250eb6f06911ba
+Fig. 17,(a),plot_data/Figure_17/a.csv,8,1cecad7f9791f000fcc4e3e95ca8a75f32c76441c19bb824f1095f2543ae7643
+Fig. 17,(b),plot_data/Figure_17/b.csv,6,5f09dfa1cd871940156a49f6838d84d6ad5e605eb4864b187cfb5360caa92367
+Fig. 17,(c),plot_data/Figure_17/c.csv,53,1aaa9fde746884d4c74b2cacc7eec6fe3588a9f654372ef32c731579b1b0817d
+Fig. 17,(d),plot_data/Figure_17/d.csv,14,54d56ace0afbe8dc0826e1eba32e93fe019e85cf7b53346da7ba46fa37a2d082
 Fig. S1,(a),plot_data/Figure_S01/a.csv,5,ffead4edb6617f62a1740e560701379b9385bad534154caf0fe835e000063da9
 Fig. S1,(b),plot_data/Figure_S01/b.csv,1,b52b1d47a6eee03fe9356c3dea79311a084cac623645e05c0b88efb74b1f0b43
 Fig. S1,(c),plot_data/Figure_S01/c.csv,1,be9b495eab90b10023d05757c13fb03414557271e68b805e306f85d0ed9013ea
@@ -523,10 +531,6 @@ Fig. S73,(a),plot_data/Figure_19/a.csv,400,4c8dfa7bc337a5d82295304dbc8876c0118b0
 Fig. S73,(b),plot_data/Figure_19/b.csv,400,4c8dfa7bc337a5d82295304dbc8876c0118b09e6d774a64289380b38758de2c4
 Fig. S73,(c),plot_data/Figure_19/c.csv,4,886629a620554b7444ea9a07673b5e60c76ba726d7b03ca83f35e434e42eff00
 Fig. S73,(d),plot_data/Figure_19/d.csv,18,e9f295983cfc7aa107a5cbe2713f47db3010ab33f53e0990928580b874541a6f
-Fig. 16,(a),plot_data/Figure_16/a.csv,8,5e36d570973e130f7602f4bb76c7104bda38c31919b87de21b3c02e5b648f592
-Fig. 16,(b),plot_data/Figure_16/b.csv,14,6a05f31ce5c30341ce7270f90c7c3d3a1ce4163993cc8c02b7b7576818d1147d
-Fig. 16,(c),plot_data/Figure_16/c.csv,53,919862b29b13234c9d99e794eda2d6f6ccc7c2188ff547418f165deb8ff6aba6
-Fig. 16,(d),plot_data/Figure_16/d.csv,22,79c2acf71e6c344759b53eb88be1c4329575ee2128cd84880b250eb6f06911ba
 Fig. S74,(a),plot_data/Figure_S74/a.csv,28,fa5b2b8a7993ca33b6b644f0e0962222881c0287e88eb60d33162603aec8b83b
 Fig. S74,(b),plot_data/Figure_S74/b.csv,28,ec52e4396f5f6b23dd056e88d48746da05a16c9ce3b31939b261271231a5b0a9
 Fig. S74,(c),plot_data/Figure_S74/c.csv,10,c532fe736f8911c2f732c1a35d61d885d79039aa68b192165c1db73a769e726b
@@ -535,3 +539,11 @@ Fig. S75,(a),plot_data/Figure_S75/a.csv,8,c8ade5892baf6184bf41d0fef49076207cd009
 Fig. S75,(b),plot_data/Figure_S75/b.csv,22,2358feed4d776352932ef37d9cd1f20e4153c931801bb9723074917d78e8367e
 Fig. S75,(c),plot_data/Figure_S75/c.csv,22,090b5ab46a467a2933463226fab3f73414a02fc0b22b77510659e139de411190
 Fig. S75,(d),plot_data/Figure_S75/d.csv,21,fe40b27d08b0c0af8726ca2feb427a1cee616b7e5e62737521c80a7de7360cf8
+Fig. S76,(a),plot_data/Figure_S76/a.csv,28,64f1658e5de3f51f5dd1cc9d51e1e18a8f1c43e8a4a8bc5dca5ec66d0a977188
+Fig. S76,(b),plot_data/Figure_S76/b.csv,21,65c779fb3fd0f9aa5bc0f8c9a2f98cd187dfc601f625eedcd819cb5e46de0303
+Fig. S76,(c),plot_data/Figure_S76/c.csv,7,e4a741223be34351acb3181952d038c0fc05ab91175e05d24fd3d3f781e5cb97
+Fig. S76,(d),plot_data/Figure_S76/d.csv,14,27748c621fd1759dbe61b4fb7fba0373d0cd5ae152047ff321a6071c7c696912
+Fig. S77,(a),plot_data/Figure_S77/a.csv,53,4045ad7a60a883ce2744d53d8d629a3c9e762c9d4f8311c5f802305d097e9576
+Fig. S77,(b),plot_data/Figure_S77/b.csv,53,17ec4e046420ecd4b3d867b6aa790b405c3f0d4a4e76a96acb97225f409f2a44
+Fig. S77,(c),plot_data/Figure_S77/c.csv,53,a43e018548c1255d52ddf0910a25b5e02e9ec0b644728ef5003c47d2f8143455
+Fig. S77,(d),plot_data/Figure_S77/d.csv,12,0e76e3b90d063477ac3bbcfe4a60ee1c74e0c16557d7374d373cd7266df26ff3

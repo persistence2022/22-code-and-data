@@ -104,7 +104,7 @@ def comparison():
         b.plot(xx[no],np.full(no.sum(),-3.7),marker='x',ls='none',ms=4.4,color=COLORS[k],mew=1.15)
     b.axhline(0,color=GREY,lw=.6)
     b.set(xticks=x,xticklabels=[r['threshold'] for r in base],yticks=range(0,31,10),ylim=(-6.6,35),
-          xlabel='Threshold (MN m)',ylabel='Failed paths',xlim=(-.45,len(base)-.55))
+          xlabel='Threshold category (MN m)',ylabel='Failed paths',xlim=(-.45,len(base)-.55))
     key(b,[(GREY,'s','Peak rules'),(BLUE,'o','Spectral'),(RED,'^','Finite memory')],8.3)
     cov=rows('Coverage')
     for k,m in enumerate(['spectrum','finite']):
@@ -200,6 +200,13 @@ def stability():
                xlabel='Error bound per channel (kN m)',ylabel=label)
         ax.minorticks_off()
         key(ax)
+    pairs={int(e):[int(next(r['changed'] for r in group(data,k) if float(r['epsilon_kNm'])==e))
+                   for k in range(2)] for e in (200,500)}
+    assert pairs[200][0]>pairs[200][1] and pairs[500][0]<pairs[500][1]
+    b.axvspan(200,500,color=FAWN,zorder=0)
+    for e,y,relation in [(200,.755,'>'),(500,.55,'<')]:
+        for x,text,tone in [(.18,f'{e} kN m',INK),(.365,pairs[e][0],BLUE),(.435,relation,INK),(.505,pairs[e][1],RED)]:
+            b.text(x,y,str(text),color=tone,va='center',ha='center',transform=b.transAxes,fontsize=8.75)
     example=rows('Example')
     d.axhspan(-6,0,color=FAWN,zorder=0)
     d.axhline(0,color=GREY,lw=.8,ls='--')

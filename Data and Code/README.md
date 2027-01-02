@@ -23,7 +23,7 @@ python -B restore_frame.py --fetch
 
 To retrieve an individual collection use --study with WILLOW, ERIES, HBTA or Orion. For offline extraction use --bundles followed by a directory containing the [ZIP files](https://github.com/persistence2022/22-code-and-data/releases/tag/measurements). The [archive index](Measurement_bundles.csv) gives each archive, size, digest and member path. The option --check verifies the four public collections in place. The frame extraction also accepts a local MAT file as described in the source guide.
 
-Start with the short run. It tests the mechanics, decision rules, predictor fits, selected paths and fourteen quantitative figures.
+Start with the short run. It tests the mechanics, decision rules, predictor fits, selected paths and seventeen quantitative figures.
 
 ~~~powershell
 python -B run.py --quick --plots --out "../../short-run"
@@ -183,11 +183,23 @@ Figure 16 and Figures S74 and S75 use [these tables](figures/effects.py). The la
 python -B analysis/redraw.py --only 16 S74 S75 --out "../../decision-plots"
 ~~~
 
+## Paired feedback, answer sets and calibration composition
+
+[The interaction analysis](analysis/interactions.py) runs in both passes. To run it alone use the command below. It reads the fitted coefficients and the same paired histories as the decision analysis. No predictor is refitted.
+
+~~~powershell
+python -B analysis/interactions.py --out "../../interaction-results"
+~~~
+
+[Nine tables](results/interactions) define the evidence for Fig. 17 and Figs. S76 and S77. Predictions.csv stores signed moments in MN m at the original peak time and at the first largest predicted magnitude. Ticks start at zero at 120 s and advance by 0.05 s. In PathEffects.csv the two digits indicate feedback and peak search, respectively. The path error averages the four distances to the farther reference endpoint. For each loss, subtract the feedback gain at the original time from that after peak search. Cells.csv reports the four conditions and Contrasts.csv reports the paired effects. Reinitialise PCG64 with seed 20270102 for each cohort and use 20,000 paired draws of whole paths. The intervals are marginal percentile intervals. For the decomposition in Eq. (S62), rise is the increase in peak magnitude after reselection. Excess is the part above the midpoint of the extreme references. The rise effect is the difference with feedback minus without. The excess effect is minus twice that difference in excess.
+
+CoverageRequests.csv lists the actions at every matched count. Minus one, zero and one denote low, defer and high. Coverage.csv distinguishes jointly answered requests from paths with all four directions returned. A compulsory omission is a deferral outside the allowed interval. CalibrationPaths.csv gives the individual lower bounds on width. CalibrationStates.csv counts equal states under sampling without replacement. In Calibration.csv each mean is weighted by the number of subsets giving that state. The cell label joins wind speed in m/s and significant wave height in m. Keep eight records from each of two cells or four from each of four cells. The 128 evaluation paths are fixed throughout.
+
 ## Figures and tables
 
-[Figure_sources.csv](Figure_sources.csv) maps each printed figure number to its program, source, data folder and exports. Paths beginning with Figures are relative to the article directory. Other paths in this mapping are relative to Data and Code. The column Original identifies the calculation used for each figure. Its number can differ from the number printed in the article. [Panel_sources.csv](Panel_sources.csv) maps the graphical evidence to 524 data tables, including shared tables where several panels use the same quantities. Table labels in [Tables](Tables) follow the manuscript and supplement. [Table 5](Tables/Table_05.csv) gives the critical excursions in newton metres at the integer resolution of the threshold search.
+[Figure_sources.csv](Figure_sources.csv) maps each printed figure number to its program, source, data folder and exports. Paths beginning with Figures are relative to the article directory. Other paths in this mapping are relative to Data and Code. The column Original identifies the calculation used for each figure. Its number can differ from the number printed in the article. [Panel_sources.csv](Panel_sources.csv) maps the graphical evidence to 548 data tables, including shared tables where several panels use the same quantities. Table labels in [Tables](Tables) follow the manuscript and supplement. [Table 5](Tables/Table_05.csv) gives the critical excursions in newton metres at the integer resolution of the threshold search.
 
-The graphics option rebuilds the 81 quantitative figures and compares the SVG, PDF, EMF and data outputs. The article graphics include ten diagrams with editable text and shapes in the accompanying PowerPoint files. These are Figs. 1 and 2 and Figs. S1, S8, S12, S20, S30, S32, S59 and S70. Their SVG exports preserve the vector outlines of the corresponding PowerPoint PDFs. The numerical distribution uses the figure identifiers to link the calculations to these diagrams. The quantitative graphics use the Python programs and data listed in the two mappings.
+The graphics option rebuilds the 84 quantitative figures and compares the SVG, PDF, EMF and data outputs. The article graphics include ten diagrams with editable text and shapes in the accompanying PowerPoint files. These are Figs. 1 and 2 and Figs. S1, S8, S12, S20, S30, S32, S59 and S70. Their SVG exports preserve the vector outlines of the corresponding PowerPoint PDFs. The numerical distribution uses the figure identifiers to link the calculations to these diagrams. The quantitative graphics use the Python programs and data listed in the two mappings.
 
 ## Reading the outputs
 
@@ -207,6 +219,7 @@ The graphics option rebuilds the 81 quantitative figures and compares the SVG, P
 | witnesses and certificates | Verification and independent reconstruction of the finite bounds for Z | Coverage.json, groups.csv, retained.csv and five other decision tables |
 | intro and discussion | Numerical comparisons and mechanism calculations | Comparisons.json and the discussion tables |
 | supplement | Additional analytical and experimental results | Checks.csv and Supplement.json |
+| interactions | Feedback and peak search, answer sets and stratified calibration | [Nine tables](results/interactions) |
 | figures | Quantitative plots and plotted values | Comparison.csv and Programs.csv |
 | measurements | Signal processing and residuals | Measurement_files.csv, Residuals.csv and five experiment tables |
 
